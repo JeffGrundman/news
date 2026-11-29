@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29T02:02:22.653135+00:00",
+ "built": "2026-11-29T03:44:56.130811+00:00",
  "window_hours": 24,
  "part": "briefing-input.json",
  "all_parts": [
@@ -16,7 +16,6 @@
   "DW News",
   "Fortune",
   "Good Good Good",
-  "Good News Network",
   "Inside Climate News",
   "National Review",
   "NPR",
@@ -27,7 +26,7 @@
   "The Guardian",
   "The Intercept"
  ],
- "story_count": 127,
+ "story_count": 126,
  "feeds_with_problems": [
   "https://san.com/feed/: no items (page began: <!doctype html> <html lang=\"en\"> <head> \t<meta charset=\"utf-8\"> \t<meta name=\"vie)",
   "https://www.positive.news/feed/: HTTP 403",
@@ -109,6 +108,13 @@
   },
   {
    "outlet": "Associated Press, via ABC News",
+   "headline": "Taiwan's opposition keeps control of Taipei in local elections watched by China",
+   "summary": "Taiwan's ruling party has conceded defeat in the Taipei mayoral election.",
+   "link": "https://abcnews.com/International/wireStory/taiwan-holds-elections-choose-mayors-local-leaders-138489345",
+   "published": "2026-11-28T17:47:50+00:00"
+  },
+  {
+   "outlet": "Associated Press, via ABC News",
    "headline": "Rivers overflow in Peru and Ecuador as a powerful El Niño drenches the region",
    "summary": "Rivers are overflowing across northern Peru and coastal Ecuador",
    "link": "https://abcnews.com/International/wireStory/rivers-overflow-peru-ecuador-powerful-el-nio-drenches-138502483",
@@ -134,20 +140,6 @@
    "summary": "An investigation into the incident was underway.",
    "link": "https://abcnews.com/International/wireStory/explosion-middle-school-eastern-afghanistan-kills-wounds-students-138493977",
    "published": "2026-11-29T01:34:34+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-   "summary": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government.",
-   "link": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-28T04:13:45+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Eight killed in Peruvian military helicopter crash",
-   "summary": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
-   "link": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-28T04:19:16+00:00"
   },
   {
    "outlet": "BBC News",
@@ -235,10 +227,52 @@
   },
   {
    "outlet": "BBC News",
+   "headline": "Costa Rica bars UN Special Rapporteur from entering country for award",
+   "summary": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport.",
+   "link": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-28T20:57:51+00:00"
+  },
+  {
+   "outlet": "BBC News",
    "headline": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
    "summary": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers.",
    "link": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
    "published": "2026-11-28T21:24:22+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+   "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
+   "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-28T23:14:55+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+   "summary": "Eisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel.",
+   "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-29T00:00:53+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Watch: Flight aborts landing at LAX due to earthquake",
+   "summary": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
+   "link": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-29T00:15:37+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+   "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
+   "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-29T02:17:31+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Google halts 'illegal construction' of Belgian AI data centre",
+   "summary": "The legal row comes as global backlash against data centres grows over environmental concerns.",
+   "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-29T02:28:05+00:00"
   },
   {
    "outlet": "BNO News",
@@ -309,13 +343,6 @@
    "summary": "In the build-up to this weekend’s Nations Championship final the British press turned its gaze on rugby’s doping programme, specifically focusing on South Africa.",
    "link": "https://www.dailymaverick.co.za/article/2026-11-29-springboks-hit-by-drug-testing-scrutiny-despite-no-evidence-of-cheating/",
    "published": "2026-11-29T00:14:52+00:00"
-  },
-  {
-   "outlet": "DW News",
-   "headline": "Taiwan election: DPP gains ground but loses Taipei race",
-   "summary": "Taiwan's ruling DPP has made gains in local elections, winning nine of 22 local governments. But it failed to win Taipei, where incumbent KMT Mayor Chiang Wan-an defeated challenge",
-   "link": "https://www.dw.com/en/taiwan-election-dpp-gains-ground-but-loses-taipei-race/a-80083086?maca=en-rss-en-all-1573-rdf",
-   "published": "2026-11-28T02:37:00+00:00"
   },
   {
    "outlet": "DW News",
@@ -493,41 +520,6 @@
    "published": "2026-11-28T13:00:00+00:00"
   },
   {
-   "outlet": "Good News Network",
-   "headline": "Good News in History, November 28",
-   "summary": "Happy 83rd Birthday to singer-songwriter and composer Randy Newman. Best known for his distinctive voice and film scores for 8 Pixar films—as well as Ragtime, Meet the Parents, and",
-   "link": "https://www.goodnewsnetwork.org/events061128/",
-   "published": "2026-11-28T08:00:00+00:00"
-  },
-  {
-   "outlet": "Good News Network",
-   "headline": "Your Positive Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
-   "summary": "Our partner Rob Brezsny, whose latest book is Enlightenment for Rebels: Celebrating Our Wild and Sacred Earthly Selves, provides his weekly wisdom to enlighten our thinking and mot",
-   "link": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-11-28-2026/",
-   "published": "2026-11-28T11:00:56+00:00"
-  },
-  {
-   "outlet": "Good News Network",
-   "headline": "Small Town Gets a Superhero: ‘Banana Man’ Peels Around on a Bike Leaving Smiles in His Wake",
-   "summary": "Baltimore has a Batman. Long Beach has a Spiderman. Now, Linton, Indiana, has a Banana Man—and his greatest appeal is bringing the town together. Banana Man began popping up around",
-   "link": "https://www.goodnewsnetwork.org/small-town-gets-a-superhero-banana-man-peels-around-on-bike-leaving-smiles-in-his-wake/",
-   "published": "2026-11-28T13:19:37+00:00"
-  },
-  {
-   "outlet": "Good News Network",
-   "headline": "Nanoscale ‘Robots’ Deliver Lifesaving Treatments to the Brain –Then Biodegrade Afterward",
-   "summary": "Tiny “robots” that can deliver lifesaving treatments to the brain have been developed. The bots—which look like miniature asymmetric balloons—can treat neurological disorders as we",
-   "link": "https://www.goodnewsnetwork.org/nanoscale-robots-deliver-lifesaving-treatments-to-brain/",
-   "published": "2026-11-28T16:30:11+00:00"
-  },
-  {
-   "outlet": "Good News Network",
-   "headline": "‘Worthless’ Chinese Coins in Shoebox Sell for $36k After Plumed Hat is Spotted – ‘The Ultimate Sleeper’",
-   "summary": "A collection of “worthless” Chinese coins kept in a plastic bag and dumped in a shoebox has sold for a staggering $36,000 (£28k) after a bidding war was sparked by an elaborate plu",
-   "link": "https://www.goodnewsnetwork.org/worthless-chinese-coins-kept-in-shoebox-sell-for-36k/",
-   "published": "2026-11-28T18:34:09+00:00"
-  },
-  {
    "outlet": "Inside Climate News",
    "headline": "The Climate Hero Hiding Beneath the Ocean’s Surface",
    "summary": "From our collaborating partner “Living on Earth,” public radio’s environmental news magazine, an interview by host Steve Curwood with author David Helvarg. Kelp forests are one of ",
@@ -568,6 +560,13 @@
    "summary": "Spaniards go to the polls on Sunday in one of most contested – and polarized – elections in recent memory.",
    "link": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world",
    "published": "2026-11-28T22:31:17+00:00"
+  },
+  {
+   "outlet": "NPR",
+   "headline": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+   "summary": "United Fidelity Bank is the seventh U.S. bank to fail this year, according to the FDIC.",
+   "link": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+   "published": "2026-11-29T02:03:19+00:00"
   },
   {
    "outlet": "PBS NewsHour",
@@ -645,13 +644,6 @@
    "summary": "Nicole Hockley was still in a fog of grief when she carried a photo of her 6-year-old son Dylan to the Connecticut Capitol. The image of his bright blue eyes and sweep of brown hai",
    "link": "https://www.pbs.org/newshour/politics/the-supreme-court-will-decide-whether-assault-weapons-bans-violate-the-second-amendment",
    "published": "2026-11-28T22:57:54+00:00"
-  },
-  {
-   "outlet": "Politico Europe",
-   "headline": "9 things you need to read ahead of the Spanish election",
-   "summary": "From understanding the key players to watching Sunday’s results like a pro, here’s everything you need to know.",
-   "link": "https://www.politico.eu/article/nine-things-you-need-to-read-spanish-election/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "published": "2026-11-28T03:00:00+00:00"
   },
   {
    "outlet": "Politico Europe",
@@ -781,13 +773,6 @@
   },
   {
    "outlet": "The Guardian",
-   "headline": "Wilson vows to ‘bring back hope’ after historic victory in Vic election – as it happened",
-   "summary": "This blog is now closed. Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat coun",
-   "link": "https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb",
-   "published": "2026-11-28T12:38:46+00:00"
-  },
-  {
-   "outlet": "The Guardian",
    "headline": "Victorian election 2026: Coalition wins majority government as Labor suffers historic defeat",
    "summary": "Jess Wilson to become state’s first popularly elected female premier as Ben Carroll loses seat in 2026 state election, and Greens and One Nation surge Live votes tracker, map and s",
    "link": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results",
@@ -907,17 +892,24 @@
   },
   {
    "outlet": "The Guardian",
-   "headline": "Victorian election 2026 live results: Greens leader says ‘historic’ result could make them opposition; Labor brand ‘damaged’ by federal budget, Paterson says",
-   "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone fea",
-   "link": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
-   "published": "2026-11-29T01:36:17+00:00"
-  },
-  {
-   "outlet": "The Guardian",
    "headline": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
    "summary": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing Taiwan’s ruling party secured its best result in a decade in Saturday’s local electi",
    "link": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
    "published": "2026-11-29T01:41:18+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Greens could become Victoria’s official opposition, leader says, as party doubles its numbers",
+   "summary": "Combined statewide vote of Greens and Victorian Socialists currently slightly higher than Labor and just below One Nation Live votes tracker, map and seat counts Victorian election",
+   "link": "https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing",
+   "published": "2026-11-29T02:22:50+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Victorian election 2026 live results: NSW Labor reacts to Victorian ‘wake up call’ as treasurer says ‘any government can go from landside to landfill in short time’",
+   "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone fea",
+   "link": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
+   "published": "2026-11-29T03:30:19+00:00"
   },
   {
    "outlet": "The Intercept",
