@@ -1,5 +1,5 @@
 {
- "built": "2026-11-28T04:43:45.828514+00:00",
+ "built": "2026-11-29T02:02:22.653135+00:00",
  "window_hours": 24,
  "part": "briefing-input.json",
  "all_parts": [
@@ -11,18 +11,23 @@
   "Associated Press, via ABC News",
   "BBC News",
   "BNO News",
-  "Carbon Brief",
   "CBC",
-  "Christian Science Monitor",
-  "CNBC",
   "Daily Maverick",
   "DW News",
-  "Foreign Policy",
   "Fortune",
+  "Good Good Good",
+  "Good News Network",
   "Inside Climate News",
-  "National Review"
+  "National Review",
+  "NPR",
+  "PBS NewsHour",
+  "Politico Europe",
+  "Reason",
+  "The Dispatch",
+  "The Guardian",
+  "The Intercept"
  ],
- "story_count": 134,
+ "story_count": 127,
  "feeds_with_problems": [
   "https://san.com/feed/: no items (page began: <!doctype html> <html lang=\"en\"> <head> \t<meta charset=\"utf-8\"> \t<meta name=\"vie)",
   "https://www.positive.news/feed/: HTTP 403",
@@ -34,353 +39,101 @@
  "stories": [
   {
    "outlet": "Ars Technica",
-   "headline": "Volvo's big batteries: We drive its updated 2028 plug-in hybrids",
-   "summary": "There’s just one thing we still don’t know: How much will they cost?",
-   "link": "https://arstechnica.com/cars/2026/11/volvos-big-batteries-we-drive-its-updated-2028-plug-in-hybrids/",
-   "published": "2026-11-27T08:00:53+00:00"
-  },
-  {
-   "outlet": "Ars Technica",
-   "headline": "Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026",
-   "summary": "We polled the Ars staff about their favorite pickups this year; here's the list.",
-   "link": "https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/",
-   "published": "2026-11-27T11:30:04+00:00"
-  },
-  {
-   "outlet": "Ars Technica",
-   "headline": "Intel faced a choice: Give Trump 10% or face the consequences",
-   "summary": "Intel faced pressure to surrender a 10% stake to unlock billions in promised grants.",
-   "link": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
-   "published": "2026-11-27T12:05:01+00:00"
-  },
-  {
-   "outlet": "Ars Technica",
-   "headline": "The best Black Friday deals Ars could find",
-   "summary": "Perhaps some commerce, to help all the Turkey Day leftovers go down easier?",
-   "link": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
-   "published": "2026-11-27T17:05:37+00:00"
+   "headline": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
+   "summary": "Kindles are getting costlier faster than they're getting better.",
+   "link": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
+   "published": "2026-11-28T12:00:20+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "As Google threatens to cut schools' search access, Los Angeles blocks AI features",
-   "summary": "Los Angeles school officials have disabled AI-generated summaries in Google searches on school-issued devices",
-   "link": "https://abcnews.com/Business/wireStory/google-threatens-cut-schools-search-access-los-angeles-138476434",
-   "published": "2026-11-27T05:10:25+00:00"
+   "headline": "Zapatistas begin a 'Tour for Life' from Chiapas to Mexico City to meet with families of disappeared",
+   "summary": "More than 1,500 members of Mexico’s Zapatista movement will travel from the southern state of Chiapas to Mexico City to meet with families of the disappeared and join forces to add",
+   "link": "https://abcnews.com/International/wireStory/zapatistas-begin-tour-life-chiapas-mexico-city-meet-138493688",
+   "published": "2026-11-28T06:44:14+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "South Korea lets a North Korean fisherman resettle in South and returns six others",
-   "summary": "Seoul says that one of seven North Koreans rescued off a fishing boat drifting near a South Korean island earlier this month chose to resettle in the South",
-   "link": "https://abcnews.com/International/wireStory/south-korea-lets-north-korean-fisherman-resettle-south-138475962",
-   "published": "2026-11-27T07:20:23+00:00"
+   "headline": "How moneymaxxing can help you manage your finances",
+   "summary": "A new social media trend called moneymaxxing is encouraging people to focus on their finances",
+   "link": "https://abcnews.com/Business/wireStory/moneymaxxing-manage-finances-138494804",
+   "published": "2026-11-28T11:46:15+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "Zelenskyy warns of imminent major Russian attack on Ukraine’s power grid",
-   "summary": "Ukrainian President Volodymyr Zelenskyy says that Russia is preparing a major attack on Ukraine’s energy infrastructure as crews race to repair damage from earlier strikes",
-   "link": "https://abcnews.com/International/wireStory/zelenskyy-warns-imminent-major-russian-attack-ukraines-power-138468250",
-   "published": "2026-11-27T07:21:00+00:00"
+   "headline": "UK charity honoring WWII veteran who raised millions during pandemic to be disbanded",
+   "summary": "Capt. Tom Moore was knighted by Queen Elizabeth II in July 2020.",
+   "link": "https://abcnews.com/International/wireStory/uk-charity-honoring-wwii-veteran-raised-millions-pandemic-138495081",
+   "published": "2026-11-28T13:46:30+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "What to know about North Korean move to shut down Swiss diplomatic office",
-   "summary": "North Korea has shut down a Swiss diplomatic office in Pyongyang and expelled its head, signaling a more assertive foreign policy",
-   "link": "https://abcnews.com/International/wireStory/north-korean-move-shut-swiss-diplomatic-office-138475957",
-   "published": "2026-11-27T07:23:27+00:00"
+   "headline": "At least 9 reported killed across Ukraine, while Russia downs near-record number of drones",
+   "summary": "At least nine civilians across Ukraine were reported killed on Saturday, while Russia said it downed a near-record number of Ukrainian drones during the night",
+   "link": "https://abcnews.com/International/wireStory/9-reported-killed-ukraine-russia-downs-record-number-138495462",
+   "published": "2026-11-28T15:46:40+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "Pakistan set to host talks with Saudi Arabia and Turkey under trilateral defense pact",
-   "summary": "Officials say Pakistan is set to host talks with Saudi Arabia and Turkey under a trilateral defense pact that treats an attack on any member as an attack on all three",
-   "link": "https://abcnews.com/International/wireStory/pakistan-set-host-talks-saudi-arabia-turkey-trilateral-138477505",
-   "published": "2026-11-27T09:06:58+00:00"
+   "headline": "Clashes erupt in Albania's capital as protesters call for Prime Minister Edi Rama to resign",
+   "summary": "Police in Albania have clashed with protesters during a demonstration by thousands who are demanding Prime Minister Edi Rama's resignation",
+   "link": "https://abcnews.com/International/wireStory/clashes-erupt-albanias-capital-protesters-call-prime-minister-138495276",
+   "published": "2026-11-28T15:47:01+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "Here are the main issues driving Spain's national election",
-   "summary": "Spain is to elect a new government on Sunday in a snap election that could unseat Prime Minister Pedro Sánchez",
-   "link": "https://abcnews.com/Business/wireStory/main-issues-driving-spains-national-election-matter-europe-138476511",
-   "published": "2026-11-27T11:14:26+00:00"
+   "headline": "Argentina loses bid to halt oil drilling off nearby UK-held Falkland Islands",
+   "summary": "An international tribunal has rejected Argentina's bid to block oil drilling off the U.K.-held Falkland Islands",
+   "link": "https://abcnews.com/International/wireStory/argentina-loses-bid-halt-oil-drilling-off-nearby-138495184",
+   "published": "2026-11-28T15:47:45+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "UN warns hunger will deepen in the Middle East",
-   "summary": "The United Nations warns that hunger is expected to worsen in 16 countries over the next six months, with Sudan and Yemen facing the gravest risks",
-   "link": "https://abcnews.com/International/wireStory/warns-hunger-deepen-middle-east-war-fuel-costs-138477712",
-   "published": "2026-11-27T13:22:28+00:00"
+   "headline": "Armed men hijack UAE-owned cargo ship off Somali coast heightening tensions",
+   "summary": "The ship was carrying containers of undisclosed cargo.",
+   "link": "https://abcnews.com/International/wireStory/armed-men-hijack-uae-owned-cargo-ship-off-138500176",
+   "published": "2026-11-28T17:37:54+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "Death toll in Pakistan building collapse rises to 8 with about 10 missing",
-   "summary": "The death toll from the collapse of a six-story building under construction in southern Pakistan has risen to eight",
-   "link": "https://abcnews.com/International/wireStory/death-toll-pakistan-building-collapse-rises-8-10-138480840",
-   "published": "2026-11-27T15:06:19+00:00"
+   "headline": "United Fidelity Bank seized in biggest US bank failure since 2024",
+   "summary": "The bank has branches in four states and the U.S. Virgin Islands.",
+   "link": "https://abcnews.com/Business/wireStory/united-fidelity-bank-seized-biggest-us-bank-failure-138501489",
+   "published": "2026-11-28T17:46:26+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "Houthis report 11 killed, including children, in an airstrike, and other Mideast news",
-   "summary": "Houthi rebels say an airstrike in southwestern Yemen has killed at least 11 people, including children",
-   "link": "https://abcnews.com/International/wireStory/houthis-report-11-killed-including-children-airstrike-mideast-138478032",
-   "published": "2026-11-27T15:14:20+00:00"
+   "headline": "More than 1,200 migrants reach the Greek islands of Crete and Gavdos in 2 days, with 2 reported dead",
+   "summary": "More than 1,200 migrants traveling from North Africa have reached the Greek islands of Crete and Gavdos in the past two days",
+   "link": "https://abcnews.com/International/wireStory/1100-migrants-reach-greek-islands-crete-gavdos-2-138499138",
+   "published": "2026-11-28T17:46:59+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "Armed group kills 13 soldiers in western Niger attack, defense ministry says",
-   "summary": "Armed men killed 13 members of Niger’s National Guard and wounded 20 others in an attack on an outpost in western Niger, the country’s defense ministry said",
-   "link": "https://abcnews.com/International/wireStory/armed-group-kills-13-soldiers-western-niger-attack-138477943",
-   "published": "2026-11-27T15:22:46+00:00"
+   "headline": "Rivers overflow in Peru and Ecuador as a powerful El Niño drenches the region",
+   "summary": "Rivers are overflowing across northern Peru and coastal Ecuador",
+   "link": "https://abcnews.com/International/wireStory/rivers-overflow-peru-ecuador-powerful-el-nio-drenches-138502483",
+   "published": "2026-11-28T19:36:00+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "Schizophrenic man found guilty of attempted murders of 14, including 10 on train",
-   "summary": "A schizophrenic man has been found guilty of the attempted murders of 14 people over three separate incidents over a 24-hour period that culminated with the stabbing of 10 people o",
-   "link": "https://abcnews.com/International/wireStory/schizophrenic-man-found-guilty-attempted-murders-14-people-138470756",
-   "published": "2026-11-27T15:40:04+00:00"
+   "headline": "UN expert Albanese leaves Costa Rica after being denied entry, stuck at airport for 2 days",
+   "summary": "A U.N. expert on the Palestinian territories has left Costa Rica after being barred from entering the country",
+   "link": "https://abcnews.com/International/wireStory/expert-albanese-leaves-costa-rica-after-denied-entry-138502310",
+   "published": "2026-11-28T19:36:20+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "Zelenskyy urges the US to pressure Putin, calling Trump’s 'my friend' remark strange",
-   "summary": "Ukrainian President Volodymyr Zelenskyy has expressed frustration with the U.S. approach to Russian leader Vladimir Putin",
-   "link": "https://abcnews.com/International/wireStory/zelenskyy-urges-us-pressure-putin-calling-trumps-friend-138478386",
-   "published": "2026-11-27T15:46:16+00:00"
+   "headline": "UK's biggest-spending government department hit by a cyberattack",
+   "summary": "The cyber incident prompted it to take its systems offline the past couple days.",
+   "link": "https://abcnews.com/Business/wireStory/uks-biggest-spending-government-department-confirms-hit-cyberattack-138501313",
+   "published": "2026-11-28T19:37:41+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "A Ukraine loan is in limbo after EU budget talks stall. Leaders will try again in 3 weeks",
-   "summary": "European Council President António Costa says European Union leaders have failed to agree on the 2028-2034 budget",
-   "link": "https://abcnews.com/International/wireStory/ukraine-loan-limbo-after-eu-budget-talks-stall-138478913",
-   "published": "2026-11-27T15:54:17+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "UN peacekeepers are preparing to leave southern Lebanon. There’s no plan for what comes next",
-   "summary": "The U.N. peacekeeping force in southern Lebanon is preparing to end a 50-year mission as tensions between Israel and Hezbollah remain high",
-   "link": "https://abcnews.com/International/wireStory/peacekeepers-preparing-leave-southern-lebanon-plan-138476701",
-   "published": "2026-11-27T16:10:23+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "Republicans rethink tariffs, giving Democrats an opening to challenge Trump",
-   "summary": "Democrats are looking to blunt some of President Donald Trump's tariffs as they take control of Congress",
-   "link": "https://abcnews.com/Business/wireStory/republicans-rethink-tariffs-giving-democrats-opening-challenge-trump-138479009",
-   "published": "2026-11-27T16:10:28+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "Canada’s Supreme Court largely upholds Quebec ban on religious symbols for public servants",
-   "summary": "Canada’s Supreme Court upheld most of a Quebec law banning schoolteachers, police officers and other public employees in positions of authority from wearing religious symbols at wo",
-   "link": "https://abcnews.com/International/wireStory/canadas-supreme-court-largely-upholds-quebec-ban-religious-138482310",
-   "published": "2026-11-27T17:30:22+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "Lula’s choice of Bradesco banker as Brazil’s finance minister lifts markets",
-   "summary": "Brazilian markets have rallied after President Luiz Inácio Lula da Silva confirmed that veteran banker Luiz Carlos Trabuco would lead his finance ministry in 2027, a move seen as a",
-   "link": "https://abcnews.com/International/wireStory/lulas-choice-bradesco-banker-brazils-finance-minister-lifts-138482032",
-   "published": "2026-11-27T17:30:27+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "Mexico files formal complaint to US over DEA tip line",
-   "summary": "Mexican President Claudia Sheinbaum says the country is filing a formal complaint with the U.S. over a Drug Enforcement Agency tip line for anonymous reports about criminals and co",
-   "link": "https://abcnews.com/International/wireStory/mexico-files-formal-complaint-us-dea-tip-line-138484649",
-   "published": "2026-11-27T19:00:27+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "UN rapporteur Albanese in limbo at airport after being denied entry to Costa Rica",
-   "summary": "Francesca Albanese, the U.N. special rapporteur on human rights in the occupied Palestinian territories, is stranded at Costa Rica’s main airport awaiting for a court to decide whe",
-   "link": "https://abcnews.com/International/wireStory/rapporteur-albanese-limbo-airport-after-denied-entry-costa-138484778",
-   "published": "2026-11-27T19:14:29+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "Norwegian budget airline Norse Atlantic files for bankruptcy after halting flights",
-   "summary": "A Norwegian budget airline has filed for bankruptcy after halting flights and ticket sales",
-   "link": "https://abcnews.com/Business/wireStory/norwegian-budget-airline-norse-atlantic-files-bankruptcy-after-138484676",
-   "published": "2026-11-27T22:02:27+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "Prosecutors ask for 25 years for man who sold products used by 93 to kill themselves",
-   "summary": "Prosecutors sought a 25-year prison sentence for a Canadian man who sold products online knowing buyers were likely to use them to kill themselves",
-   "link": "https://abcnews.com/International/wireStory/prosecutors-25-years-canadian-man-sold-products-93-138487262",
-   "published": "2026-11-27T22:26:26+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "Polls open across Taiwan in closely watched local elections",
-   "summary": "Polls open across Taiwan in closely watched local elections",
-   "link": "https://abcnews.com/International/wireStory/taiwan-holds-elections-choose-mayors-local-leaders-138489345",
-   "published": "2026-11-28T00:18:40+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Watch: Truck hangs in the balance after losing control in wet conditions",
-   "summary": "A semi-truck carrying mail was left straddling an off-ramp and an overpass in Toledo, Ohio on Thanksgiving Day during severe weather in the US.",
-   "link": "https://www.bbc.co.uk/news/videos/cq9vwdjp7kw3o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-27T04:43:49+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Major Thanksgiving storm brings flooding, flight delays across US",
-   "summary": "Almost one million customers in the US had no power on Thursday evening as storms descended on both US coasts, bringing wind gusts, heavy rain and flooding.",
-   "link": "https://www.bbc.co.uk/news/articles/ckm2mz3prq77o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-27T05:15:26+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "'It's impossible': Spain's young people on housing ahead of Sunday's election",
-   "summary": "Europe correspondent Nick Beake speaks to one couple kept apart by high rents in Valencia.",
-   "link": "https://www.bbc.co.uk/news/videos/cm9w9y8947xqo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-27T06:09:31+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Council to set London's highest littering fines",
-   "summary": "Fines for littering will rise from £500 to £750 in Harrow, while fly-tipping will see a £5,000 penalty.",
-   "link": "https://www.bbc.co.uk/news/articles/ckj0590g84nno?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-27T06:11:37+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Floating nature islands installed in parks as Glasgow Games legacy",
-   "summary": "The islands, being planted in five Glasgow parks, are designed to encourage wildlife and help clean the water.",
-   "link": "https://www.bbc.co.uk/news/articles/cwe9kxdm1k4lo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-27T06:19:13+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Italy's former police chief rejected mafia inquiry allegations before death",
-   "summary": "The contents of an eight-page letter by Gianni De Gennaro have been revealed days after his body was found at his Tuscany home.",
-   "link": "https://www.bbc.co.uk/news/articles/c69q8yjj1v0po?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-27T07:28:10+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Millions of wives in South Asia unprotected from marital rape - study",
-   "summary": "More than 100 countries have outlawed marital rape, but a large part of South Asia has not.",
-   "link": "https://www.bbc.co.uk/news/articles/cw074p95ye5do?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-27T08:13:43+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Rare turtles found inside baggage at Amsterdam airport",
-   "summary": "The endangered reptiles were bound with duct tape to prevent them moving, officials say.",
-   "link": "https://www.bbc.co.uk/news/articles/cm5y1380q3vgo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-27T13:38:07+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "'Can't control the weather': Sadness as Macy's Thanksgiving parade postponed",
-   "summary": "Macy's postpones its 100th annual Thanksgiving Day Parade in New York because of severe weather.",
-   "link": "https://www.bbc.co.uk/news/videos/cmx29qd8ew4xo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-27T15:27:00+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Severe Thanksgiving storms leave roads flooded and trees fallen",
-   "summary": "Hundreds of thousands of people were without power after severe weather hit both coasts of the United States during the Thanksgiving holiday.",
-   "link": "https://www.bbc.co.uk/news/videos/ckvg20y511p4o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-27T16:46:47+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
-   "summary": "The law faced legal challenges from a range of groups, including female Muslim, Sikh and Catholic teachers, who argued it violated their fundamental rights.",
-   "link": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-27T16:53:46+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Kenyan doomsday cult leader convicted over further 123 deaths",
-   "summary": "Paul Mackenzie is found guilty of killing his followers, weeks after being jailed for the mass murder of children.",
-   "link": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-27T17:19:31+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-   "summary": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
-   "link": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-27T18:00:40+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-   "summary": "Ukraine settles in for another devastating winter as the questions persists: how will it all end?",
-   "link": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-27T18:42:50+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "New satellite data shows how fast some African cities are sinking",
-   "summary": "Cities including Lagos and Alexandria are sinking faster than previously thought, a new study shows.",
-   "link": "https://www.bbc.co.uk/news/articles/cq074p95z4llo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-27T19:03:18+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "'We couldn't give up that easily': Marching bands scramble to cover costs after Thanksgiving parade rearranged",
-   "summary": "Stormy weather in New York City prompted organisers to push back the Macy's parade by two days - leaving some musicians stuck.",
-   "link": "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-27T20:06:31+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Capsized tanker carrying 7,000 tonnes of diesel to be towed away from Ibiza",
-   "summary": "There are fears of a major oil spillage off Ibiza but the ship's fuel tanks are so far intact.",
-   "link": "https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-27T20:34:45+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Spanish PM and rivals rally supporters in final pitch for votes",
-   "summary": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\".",
-   "link": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-27T21:55:53+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Behind China's spectacular rise, voices who defied it say they are being drowned out",
-   "summary": "China's immense clout now also has the flex of soft power. Critics and dissidents say their voices are being drowned out.",
-   "link": "https://www.bbc.co.uk/news/articles/cme3d4y094x7o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-27T23:02:35+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "A clinic is reassessing people with ADHD and autism diagnoses - but critics fear it could deepen stigma",
-   "summary": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
-   "link": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-28T00:05:17+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
-   "summary": "A new Bollywood flim spotlights the remarkable life of dancer and singer Vithabhai Narayangaonkar.",
-   "link": "https://www.bbc.co.uk/news/articles/cj20q9pw0116o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-28T00:50:11+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
-   "summary": "The Canadian man, who pleaded guilty to 14 counts of aiding and abetting suicide earlier this year, said he was remorseful for his actions.",
-   "link": "https://www.bbc.co.uk/news/articles/cmx2898wq2qjo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-28T00:56:55+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Nigeria's 'ultimate hard man' who become an online meme",
-   "summary": "Before becoming a household name in the Nigerian film industry, Edochie built a career in broadcasting.",
-   "link": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-28T01:20:35+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
-   "summary": "Pennsylvania and neighbouring states remained badly affected on Friday after both coasts were lashed with wind and rain.",
-   "link": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-28T01:55:33+00:00"
+   "headline": "Explosion at a school in eastern Afghanistan kills 10, wounds 110",
+   "summary": "An investigation into the incident was underway.",
+   "link": "https://abcnews.com/International/wireStory/explosion-middle-school-eastern-afghanistan-kills-wounds-students-138493977",
+   "published": "2026-11-29T01:34:34+00:00"
   },
   {
    "outlet": "BBC News",
@@ -397,263 +150,151 @@
    "published": "2026-11-28T04:19:16+00:00"
   },
   {
-   "outlet": "BNO News",
-   "headline": "How to Prepare for Sudden Weather Changes on a Winter Hiking Trail",
-   "summary": "Four hours. That’s about how often a winter forecast flips on you in the mountains, and I’ve been on the wrong side of that flip more than once. A bluebird morning turns into sidew",
-   "link": "https://bnonews.com/index.php/2026/11/how-to-prepare-for-sudden-weather-changes-on-a-winter-hiking-trail/",
-   "published": "2026-11-27T14:28:50+00:00"
+   "outlet": "BBC News",
+   "headline": "Viaduct gardens vision on show as group gets access",
+   "summary": "Plans to create five community garden spaces on a disused viaduct in Leamington have been published.",
+   "link": "https://www.bbc.co.uk/news/articles/cw4gnd2gkmzko?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-28T07:22:22+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Australian wrestler Bronson Reed dies aged 38, WWE says",
+   "summary": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter.",
+   "link": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-28T07:31:14+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Tribute to farmer who 'saved rare cattle breed'",
+   "summary": "Eric Freeman was a pioneering advocate for local rare breeds on his farm in Gloucestershire.",
+   "link": "https://www.bbc.co.uk/news/articles/cv0l36eeky32o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-28T07:44:51+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "First hippo born at safari park in more than 40 years",
+   "summary": "A hippo calf is born at Longleat Safari Park as part of a European breeding programme.",
+   "link": "https://www.bbc.co.uk/news/videos/cm0qjlv9lelzo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-28T07:57:30+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+   "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+   "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-28T10:34:58+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+   "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+   "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-28T11:35:34+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+   "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
+   "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-28T14:10:01+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
+   "summary": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
+   "link": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-28T16:18:58+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Dozens killed in Myanmar military strikes on wedding venue and school",
+   "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+   "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-28T16:53:20+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "'Companies shouldn't need a child to tell them they're wrong' says girl on plastic toys in magazines",
+   "summary": "Skye Neville was just 10 when she started campaigning against single-use plastic in comics.",
+   "link": "https://www.bbc.co.uk/news/articles/c9p83xpeegz8o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-28T17:30:49+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Argentina's bid to stop Falklands oil drilling rejected",
+   "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+   "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-28T18:01:05+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+   "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+   "link": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-28T19:54:16+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+   "summary": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers.",
+   "link": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-28T21:24:22+00:00"
   },
   {
    "outlet": "BNO News",
-   "headline": "How Businesses Can Get More Value From Their Corporate Events",
-   "summary": "Corporate events are often seen as just an opportunity to bring everyone together for a few hours, outside of the normal working environment. While this in itself is important, the",
-   "link": "https://bnonews.com/index.php/2026/11/how-businesses-can-get-more-value-from-their-corporate-events/",
-   "published": "2026-11-27T15:28:59+00:00"
-  },
-  {
-   "outlet": "BNO News",
-   "headline": "How RTK Surveying Technology Reduces Delays and Improves Fieldwork Efficiency",
-   "summary": "Missing control checks or extra setups can send survey crews back to a site. Each unplanned visit also disrupts office processing and the next assignment. Real-time kinematic surve",
-   "link": "https://bnonews.com/index.php/2026/11/how-rtk-surveying-technology-reduces-delays-and-improves-fieldwork-efficiency/",
-   "published": "2026-11-27T20:45:53+00:00"
-  },
-  {
-   "outlet": "Carbon Brief",
-   "headline": "‘Sinking’ African megacities will expose seven million people to flooding by 2050",
-   "summary": "Sinking land and rising seas could expose more than seven million people living in Africa’s coastal “megacities” to flooding by… The post ‘Sinking’ African megacities will expose s",
-   "link": "https://www.carbonbrief.org/sinking-african-megacities-will-expose-seven-million-people-to-flooding-by-2050",
-   "published": "2026-11-27T19:00:00+00:00"
+   "headline": "Rare Coin Auctions Set Records in 2026: How to Tell if Your Coin Is Worth Money",
+   "summary": "Rare coin auctions broke records again in 2026. Stack’s Bowers Galleries’ Summer Global Showcase brought in $70,011,421, the largest total in the firm’s more than 90 year history, ",
+   "link": "https://bnonews.com/index.php/2026/11/rare-coin-auctions-set-records-in-2026-how-to-tell-if-your-coin-is-worth-money/",
+   "published": "2026-11-28T13:48:33+00:00"
   },
   {
    "outlet": "CBC",
-   "headline": "This suspected North Korean operative said he had an IT company in Toronto. It wasn't real",
-   "summary": "For the last year, the fifth estate has investigated multiple suspected North Korean operatives posing online as Canadian residents. They have been able to secure remote jobs in Ca",
-   "link": "https://www.cbc.ca/news/canada/suspected-north-korean-operative-software-company-9.7437137?cmp=rss",
-   "published": "2026-11-27T09:00:00+00:00"
+   "headline": "Melania Trump says she helped another group of children return to Ukraine. The reality is more complicated",
+   "summary": "Nine children and a 29-year-old woman with disabilites returned to Ukraine on Friday via Belarus, part of a reunification mission to unite families separated by Russia's war with U",
+   "link": "https://www.cbc.ca/news/world/ukraine-russia-children-return-9.7438984?cmp=rss",
+   "published": "2026-11-28T09:00:00+00:00"
   },
   {
    "outlet": "CBC",
-   "headline": "The corruption case against Benjamin Netanyahu just suffered a serious blow. What comes next?",
-   "summary": "Israeli Prime Minister Benjamin Netanyahu was handed a major legal victory this week when the judges in the years-long corruption trial against him suggested the prosecution recons",
-   "link": "https://www.cbc.ca/news/world/benjamin-netanyahu-corruption-trial-9.7437235?cmp=rss",
-   "published": "2026-11-27T09:00:00+00:00"
+   "headline": "Explosion at a middle school in Afghanistan kills at least 10, injures 110",
+   "summary": "An explosion at a primary and middle school in the eastern Afghan province of Kunar Saturday killed 10 people and wounded another 110, most of them children, officials said, adding",
+   "link": "https://www.cbc.ca/news/world/afghanistan-school-explosion-9.7440205?cmp=rss",
+   "published": "2026-11-28T10:29:19+00:00"
   },
   {
    "outlet": "CBC",
-   "headline": "Thanksgiving storm on U.S. East Coast knocks out power, disrupts flights",
-   "summary": "A powerful storm disrupted the Thanksgiving holiday along much of the U.S. East Coast on Thursday, knocking out power to nearly one million customers at one point as wind gusts of ",
-   "link": "https://www.cbc.ca/news/world/u-s-thanksgiving-storm-power-flight-delays-9.7438358?cmp=rss",
-   "published": "2026-11-27T09:57:50+00:00"
+   "headline": "Israeli strike kills 2 staff outside Gaza medical clinic, MSF says",
+   "summary": "Medical charity Médecins Sans Frontières has voiced outrage after an Israeli strike killed two of its staff outside a medical clinic in Gaza ‌late on Friday.",
+   "link": "https://www.cbc.ca/news/world/israeli-strike-killed-two-msf-staff-9.7440201?cmp=rss",
+   "published": "2026-11-28T13:32:40+00:00"
   },
   {
    "outlet": "CBC",
-   "headline": "War, fuel costs and aid cuts raise famine risk across 16 hotspots, UN agencies warn",
-   "summary": "United Nations' food agencies are warning that hunger is set to deepen across 16 countries over the next six months, as conflict, soaring fuel costs linked to the war in the Middle",
-   "link": "https://www.cbc.ca/news/world/united-nations-food-report-hunger-warning-sudan-yemen-9.7438374?cmp=rss",
-   "published": "2026-11-27T13:01:42+00:00"
+   "headline": "Indian police disperse protest outside Meta offices amid concern the company is censoring political opposition",
+   "summary": "Police in the northern Indian state of Haryana used water cannon to disperse activists from the main opposition Congress party protesting outside Meta's offices over allegations th",
+   "link": "https://www.cbc.ca/news/world/india-modi-meta-protest-9.7440253?cmp=rss",
+   "published": "2026-11-28T13:56:15+00:00"
   },
   {
    "outlet": "CBC",
-   "headline": "Zelenskyy criticizes Trump for cozying up to Putin as EU kicks Ukraine funding down the road",
-   "summary": "Ukrainian President Volodymyr Zelenskyy criticized Donald Trump for cozying up to Russian President Vladimir Putin, delaying delivery of promised Patriot missiles and not paying en",
-   "link": "https://www.cbc.ca/news/world/zelensky-eu-ukraine-funding-9.7438377?cmp=rss",
-   "published": "2026-11-27T17:41:21+00:00"
+   "headline": "World Aquatics moving 2 World Cup events out of Canada over stance on Russia, Belarus in international sports",
+   "summary": "The world governing body for aquatic sports has decided to move a pair of events out of Canada due to the federal government's stance that Russian and Belarusian athletes can't ent",
+   "link": "https://www.cbc.ca/sports/olympics/summer/aquatics/world-cup-aquatics-diving-artistic-swimming-montreal-9.7438213?cmp=rss",
+   "published": "2026-11-28T15:17:12+00:00"
   },
   {
    "outlet": "CBC",
-   "headline": "'Breast bowl' from Marie-Antoinette's pleasure dairy sets new record at auction",
-   "summary": "A rare porcelain \"breast bowl\" — an unconventionally shaped drinking vessel that Louis XVI commissioned for Marie-Antoinette — has sold for a record-setting price at auction in Par",
-   "link": "https://www.cbc.ca/news/entertainment/auction-breast-bowl-jatte-teton-marie-antoinette-9.7438830?cmp=rss",
-   "published": "2026-11-27T18:55:55+00:00"
+   "headline": "Student-led protests in Albania turn violent as thousands call for prime minister to resign",
+   "summary": "Clashes broke out Saturday between police and protesters in the Albanian capital, Tirana, as thousands of people called for the resignation of Prime Minister Edi Rama, the latest i",
+   "link": "https://www.cbc.ca/news/world/albania-student-protest-violence-9.7440320?cmp=rss",
+   "published": "2026-11-28T16:08:54+00:00"
   },
   {
-   "outlet": "Christian Science Monitor",
-   "headline": "Why the US military struggles to heed warnings from the past",
-   "summary": "U.S. planes were removed from airbases in England after security incidents. It's highlighted a potential blind spot for the military.",
-   "link": "https://www.csmonitor.com/World/2026/1127/hybrid-war-russia-us-raf-fairford-iran?icid=rss",
-   "published": "2026-11-27T10:00:10+00:00"
-  },
-  {
-   "outlet": "Christian Science Monitor",
-   "headline": "How the Iran war ripples unexpectedly out to rolling English farm country",
-   "summary": "Home to a military airfield, this rural community has seen repeated disruptions due to threats arising from conflict in the Middle East.",
-   "link": "https://www.csmonitor.com/World/Europe/2026/1127/iran-war-fairford-england-farm-country?icid=rss",
-   "published": "2026-11-27T10:00:17+00:00"
-  },
-  {
-   "outlet": "CNBC",
-   "headline": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
-   "summary": "Even as consumers face macroeconomic headwinds, retailers are expecting robust holiday spending through Black Friday and beyond.",
-   "link": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
-   "published": "2026-11-27T22:00:57+00:00"
-  },
-  {
-   "outlet": "Daily Maverick",
-   "headline": "AMBIGUOUS LOSS: ‘These questions still burn’ — deaths at sea and corporate cover-ups, a decade later",
-   "summary": "In 2016, Daily Maverick published an investigative series on the probable fate of three South African sailors who had gone missing in the Southern Ocean. The evidence pointed to fo",
-   "link": "https://www.dailymaverick.co.za/article/2026-11-27-these-questions-still-burn-deaths-at-sea-and-corporate-cover-ups-a-decade-later/",
-   "published": "2026-11-27T05:30:00+00:00"
-  },
-  {
-   "outlet": "Daily Maverick",
-   "headline": "TONGUE-LASHINGS: Kunene vs Malema: ‘Mazzotti’ and ‘cocaine’ defamation claims go to trial",
-   "summary": "While Julius Malema waits until 15 March 2027 to learn whether the appeal against his five-year prison sentence for discharging a firearm in public will succeed, the Economic Freed",
-   "link": "https://www.dailymaverick.co.za/article/2026-11-27-kunene-vs-malema-mazzotti-and-cocaine-defamation-claims-go-to-trial/",
-   "published": "2026-11-27T05:30:00+00:00"
-  },
-  {
-   "outlet": "Daily Maverick",
-   "headline": "THE BIG STINK: ‘Sea of sewage’ — NMB in hot water over unauthorised effluent discharge",
-   "summary": "Four years of sewage pollution, the death of a young otter and now water tests showing E. coli levels 40 times above the coastal guideline have exposed the scale of Nelson Mandela ",
-   "link": "https://www.dailymaverick.co.za/article/2026-11-27-sea-of-sewage-nmb-in-hot-water-over-unauthorised-effluent-discharge/",
-   "published": "2026-11-27T05:50:50+00:00"
-  },
-  {
-   "outlet": "Daily Maverick",
-   "headline": "Baboons are safe for now — but the sanctuary debate is far from over",
-   "summary": "Cape Town’s Waterfall baboons are safe in a sanctuary for now, but welfare, electric fences and the fraught politics of coexistence remain in dispute.",
-   "link": "https://www.dailymaverick.co.za/opinionista/2026-11-27-baboons-are-safe-for-now-but-the-sanctuary-debate-is-far-from-over/",
-   "published": "2026-11-27T08:30:00+00:00"
-  },
-  {
-   "outlet": "Daily Maverick",
-   "headline": "OLD ROADS AGAIN: A Karoo hotel caught in time, moustachioed bikers and black pan breakfasts (Part Two)",
-   "summary": "The only people hearing the echoing crags of Meiringspoort now are workmen repairing the flood-damaged road. In De Rust, a shuttered hotel has found a new life. And on Route 62, yo",
-   "link": "https://www.dailymaverick.co.za/article/2026-11-27-a-karoo-hotel-caught-in-time-moustachioed-bikers-and-black-pan-breakfasts/",
-   "published": "2026-11-27T10:00:00+00:00"
-  },
-  {
-   "outlet": "Daily Maverick",
-   "headline": "Italy weighs biggest hunting expansion in years, alarming wildlife groups",
-   "summary": "Italian lawmakers are debating reforms that would recast hunters as wildlife managers and put more animals in their sights, alarming environmentalists who warn the measures could l",
-   "link": "https://www.dailymaverick.co.za/article/2026-11-27-italy-weighs-biggest-hunting-expansion-in-years-alarming-wildlife-groups/",
-   "published": "2026-11-27T11:19:34+00:00"
-  },
-  {
-   "outlet": "Daily Maverick",
-   "headline": "FOOD BASKET: Basic expenses outpace incomes — low annual food inflation offers little relief",
-   "summary": "Although the overall cost of Maverick Citizen’s food basket remains unchanged since October, annual food inflation is recorded at 1.4%, while costs of basic expenses such as fuel h",
-   "link": "https://www.dailymaverick.co.za/article/2026-11-27-basic-expenses-outpace-incomes-low-annual-food-inflation-offers-little-relief/",
-   "published": "2026-11-27T11:19:39+00:00"
-  },
-  {
-   "outlet": "Daily Maverick",
-   "headline": "Taiwan candidates campaign for key local elections on final day",
-   "summary": "Taiwan holds local elections on Saturday, results are the same day. The China issue has not featured prominently in campaigning. Taiwan’s next presidential vote is in early 2028.",
-   "link": "https://www.dailymaverick.co.za/article/2026-11-27-taiwan-candidates-campaign-for-key-local-elections-on-final-day/",
-   "published": "2026-11-27T11:19:40+00:00"
-  },
-  {
-   "outlet": "Daily Maverick",
-   "headline": "Drone briefly violates Latvian airspace, Latvian armed forces say",
-   "summary": "An unidentified drone briefly violated Latvian airspace in the early hours of Friday, the country’s armed forces said in a statement, in another recent violation of the airspace of",
-   "link": "https://www.dailymaverick.co.za/article/2026-11-27-drone-briefly-violates-latvian-airspace-latvian-armed-forces-say/",
-   "published": "2026-11-27T11:19:47+00:00"
-  },
-  {
-   "outlet": "Daily Maverick",
-   "headline": "US pushed Venezuela, Iraq to consider leaving OPEC, sources say",
-   "summary": "The Trump administration encouraged Venezuela and Iraq to consider leaving OPEC earlier this year and prevented Venezuela from paying its annual membership dues to the group, accor",
-   "link": "https://www.dailymaverick.co.za/article/2026-11-27-us-pushed-venezuela-iraq-to-consider-leaving-opec-sources-say/",
-   "published": "2026-11-27T11:19:58+00:00"
-  },
-  {
-   "outlet": "Daily Maverick",
-   "headline": "OBITUARY: Lutz van Dijk, a fighter for orphans and voice for queer Nazi victims",
-   "summary": "The Berlin-born campaigner founded a children’s home in a Cape Town township, helped rebuild it after a fire and wrote more than 50 books.",
-   "link": "https://www.dailymaverick.co.za/article/2026-11-27-lutz-van-dijk-a-fighter-for-orphans-and-voice-for-queer-nazi-victims/",
-   "published": "2026-11-27T11:30:00+00:00"
-  },
-  {
-   "outlet": "Daily Maverick",
-   "headline": "WHAT WE’RE WATCHING: Is The Hunger Games: Sunrise on the Reaping the saga’s most powerful film yet?",
-   "summary": "Six films in, the odds were against The Hunger Games: Sunrise on the Reaping delivering something fresh. But this prequel exits the arena as arguably the most visually epic and emo",
-   "link": "https://www.dailymaverick.co.za/article/2026-11-27-is-the-hunger-games-sunrise-on-the-reaping-the-sagas-most-powerful-film-yet/",
-   "published": "2026-11-27T11:30:00+00:00"
-  },
-  {
-   "outlet": "Daily Maverick",
-   "headline": "Eskom wants in on the AI revolution, but what’s in it for South Africans?",
-   "summary": "Eskom’s participation in South Africa’s Silicon Valley delegation presents an opportunity to turn its operational recovery into commercial growth through data centres, renewable en",
-   "link": "https://www.dailymaverick.co.za/opinionista/2026-11-27-eskom-wants-in-on-the-ai-revolution-but-whats-in-it-for-south-africans/",
-   "published": "2026-11-27T11:30:00+00:00"
-  },
-  {
-   "outlet": "Daily Maverick",
-   "headline": "OCEANS GOVERNANCE: SA risks being benched as world decides who controls the high seas",
-   "summary": "The experienced maritime state will in all likelihood miss the diplomatic opportunity to secure voting rights at the opening of the world’s first High Seas Treaty conference in New",
-   "link": "https://www.dailymaverick.co.za/article/2026-11-27-sa-risks-being-benched-as-world-decides-who-controls-the-high-seas/",
-   "published": "2026-11-27T11:49:57+00:00"
-  },
-  {
-   "outlet": "Daily Maverick",
-   "headline": "NARROW RULING: ConCourt dismisses NHI challenges, but battle over universal healthcare plan continues",
-   "summary": "The Constitutional Court dismissed two cases that dealt primarily with the process of Parliament assenting to the National Health Insurance Act, but justices were split five to six",
-   "link": "https://www.dailymaverick.co.za/article/2026-11-27-concourt-dismisses-nhi-challenges-but-fight-over-universal-healthcare-plan-continues/",
-   "published": "2026-11-27T14:57:49+00:00"
-  },
-  {
-   "outlet": "Daily Maverick",
-   "headline": "I have a picture for you! 21 November-27 November",
-   "summary": "The First Thing newsletter's Ever-lasting Subscriber Photo Gallery.",
-   "link": "https://www.dailymaverick.co.za/article/2026-11-27-i-have-a-picture-for-you-21-november-27-november/",
-   "published": "2026-11-27T16:15:54+00:00"
-  },
-  {
-   "outlet": "Daily Maverick",
-   "headline": "LOCAL ELECTIONS 2026: DA’s Retief Odendaal seizes mayoral crown in multiparty coalition deal",
-   "summary": "The war is not over for the ANC and EFF as they plan to continue lobbying councillors represented in council to constitute a coalition of black and coloured parties in the Nelson M",
-   "link": "https://www.dailymaverick.co.za/article/2026-11-27-das-retief-odendaal-seizes-mayoral-crown-in-multiparty-coalition-deal/",
-   "published": "2026-11-27T17:47:43+00:00"
-  },
-  {
-   "outlet": "Daily Maverick",
-   "headline": "SERVICE GOALS: Hill-Lewis commits to ‘success on delivery’ for new Cape Town Mayco",
-   "summary": "Cape Town’s newly elected mayoral committee promised residents that five pledges would be fulfilled in the city, namely ensuring safer communities, more jobs, reliable and affordab",
-   "link": "https://www.dailymaverick.co.za/article/2026-11-27-hill-lewis-commits-to-success-on-delivery-for-new-cape-town-mayco/",
-   "published": "2026-11-27T18:01:08+00:00"
-  },
-  {
-   "outlet": "Daily Maverick",
-   "headline": "Watch — Ramaphosa’s absence leaves ANC coalition talks to the provinces",
-   "summary": "",
-   "link": "https://www.dailymaverick.co.za/video/2026-11-27-watch-ramaphosas-absence-leaves-anc-coalition-talks-to-the-provinces/",
-   "published": "2026-11-27T18:48:09+00:00"
-  },
-  {
-   "outlet": "Daily Maverick",
-   "headline": "PARTY POLITICS: Mbaks lashes out at Mbeki — ‘You can’t attack the ANC in public’",
-   "summary": "Fikile Mbalula has criticised former president Thabo Mbeki for publicly calling on ANC leaders to take responsibility for the party’s electoral decline.",
-   "link": "https://www.dailymaverick.co.za/article/2026-11-27-mbaks-lashes-out-at-mbeki-you-cant-attack-the-anc-in-public/",
-   "published": "2026-11-27T19:12:14+00:00"
-  },
-  {
-   "outlet": "Daily Maverick",
-   "headline": "LOCAL ELECTIONS 2026: ANC deal gets MK mayor elected in eThekwini, realigning KZN politics",
-   "summary": "The DA’s last-ditch attempt to form a coalition with the ANC in eThekwini failed, leading to the MK party taking its first metro and setting its sights on leading the province.",
-   "link": "https://www.dailymaverick.co.za/article/2026-11-27-anc-deal-gets-mk-mayor-elected-in-ethekwini-realigning-kzn-politics/",
-   "published": "2026-11-27T19:30:18+00:00"
-  },
-  {
-   "outlet": "Daily Maverick",
-   "headline": "When promises become political currency, accountability must be the price",
-   "summary": "Parliament must ensure that commitments made by the executive are not reduced to political rhetoric but translated into tangible improvements in the lives of South Africans.",
-   "link": "https://www.dailymaverick.co.za/opinionista/2026-11-27-when-promises-become-political-currency-accountability-must-be-the-price/",
-   "published": "2026-11-27T20:58:36+00:00"
-  },
-  {
-   "outlet": "Daily Maverick",
-   "headline": "AI is rapidly advancing while we dangerously sleepwalk, and time is running out",
-   "summary": "Governments are dangerously underestimating how quickly artificial intelligence could automate cognitive work that will disrupt economies and cybersecurity. To meet this uncertain ",
-   "link": "https://www.dailymaverick.co.za/opinionista/2026-11-27-ai-is-rapidly-advancing-while-we-dangerously-sleepwalk-and-time-is-running-out/",
-   "published": "2026-11-27T21:15:11+00:00"
-  },
-  {
-   "outlet": "Daily Maverick",
-   "headline": "LOCAL ELECTIONS 2026: Mashaba’s manoeuvres win the day as ANC-ActionSA claim Gauteng, leaving DA in the cold",
-   "summary": "ActionSA leader Herman Mashaba has emerged as a central figure in the coalition negotiations that have placed the ANC and ActionSA in control of Johannesburg, Ekurhuleni and Tshwan",
-   "link": "https://www.dailymaverick.co.za/article/2026-11-27-mashabas-manoeuvres-win-the-day-as-anc-actionsa-claim-gauteng-leaving-da-in-the-cold/",
-   "published": "2026-11-27T23:07:11+00:00"
+   "outlet": "CBC",
+   "headline": "At risk of losing power, Israel's Netanyahu offers to form unity government with rival",
+   "summary": "Israeli Prime ‌Minister Benjamin Netanyahu said on Saturday he would be willing to temporarily relinquish power in a unity government led first by Gadi Eisenkot, the latest sign th",
+   "link": "https://www.cbc.ca/news/world/netanyahu-eisenkot-israel-unity-government-9.7440662?cmp=rss",
+   "published": "2026-11-28T22:40:46+00:00"
   },
   {
    "outlet": "Daily Maverick",
@@ -663,312 +304,627 @@
    "published": "2026-11-28T05:30:00+00:00"
   },
   {
+   "outlet": "Daily Maverick",
+   "headline": "WAR ON DRUGS: Springboks hit by drug-testing scrutiny — despite no evidence of cheating",
+   "summary": "In the build-up to this weekend’s Nations Championship final the British press turned its gaze on rugby’s doping programme, specifically focusing on South Africa.",
+   "link": "https://www.dailymaverick.co.za/article/2026-11-29-springboks-hit-by-drug-testing-scrutiny-despite-no-evidence-of-cheating/",
+   "published": "2026-11-29T00:14:52+00:00"
+  },
+  {
    "outlet": "DW News",
-   "headline": "German Catholic Church abuse victims may receive higher compensation",
-   "summary": "In a landmark ruling, judges in Cologne found the Catholic Church responsible for abuse committed by clergy members. Victims could now be entitled to more compensation.",
-   "link": "https://www.dw.com/en/german-catholic-church-abuse-victims-may-receive-higher-compensation/a-80071917?maca=en-rss-en-all-1573-rdf",
-   "published": "2026-11-27T10:08:00+00:00"
+   "headline": "Taiwan election: DPP gains ground but loses Taipei race",
+   "summary": "Taiwan's ruling DPP has made gains in local elections, winning nine of 22 local governments. But it failed to win Taipei, where incumbent KMT Mayor Chiang Wan-an defeated challenge",
+   "link": "https://www.dw.com/en/taiwan-election-dpp-gains-ground-but-loses-taipei-race/a-80083086?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-11-28T02:37:00+00:00"
   },
   {
    "outlet": "DW News",
    "headline": "Indian workers fill Germany's labor gaps but face hurdles and risks",
    "summary": "The number of Indians working in Germany has grown rapidly in recent years. But many continue to face challenges in the labor market. Some also fall victim to recruitment scams, le",
    "link": "https://www.dw.com/en/indian-workers-fill-germany-s-labor-gaps-but-face-hurdles-and-risks/a-80072882?maca=en-rss-en-all-1573-rdf",
-   "published": "2026-11-27T11:06:00+00:00"
+   "published": "2026-11-28T06:12:00+00:00"
   },
   {
    "outlet": "DW News",
-   "headline": "AI goes from math dunce to genius",
-   "summary": "It once struggled to get simple sums right. But AI is now tackling tough mathematical problems like the Riemann hypothesis. How AI made this extraordinary leap — and why mathematic",
-   "link": "https://www.dw.com/en/ai-goes-from-math-dunce-to-genius/a-80067691?maca=en-rss-en-all-1573-rdf",
-   "published": "2026-11-27T11:13:00+00:00"
+   "headline": "India: Hindu lamp lighting at disputed Thiruparankundram pillar today",
+   "summary": "The Supreme Court has directed that the Tamil Hindu ceremonial Karthigai Deepam lamp be lit today at the disputed Deepathoon pillar. DW has the latest.",
+   "link": "https://www.dw.com/en/india-hindu-lamp-lighting-at-disputed-thiruparankundram-pillar-today/live-80083375?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-11-28T08:19:00+00:00"
   },
   {
    "outlet": "DW News",
-   "headline": "How East Germany boosted Vietnam's coffee industry",
-   "summary": "When East Germany could no longer afford to import coffee, it introduced a substitute blend containing rye and chicory in 1977. A public outcry ensued. The solution to the problem ",
-   "link": "https://www.dw.com/en/how-east-germany-boosted-vietnam-s-coffee-industry/a-80029974?maca=en-rss-en-all-1573-rdf",
-   "published": "2026-11-27T12:03:00+00:00"
+   "headline": "As Spain votes, what could change for Europe?",
+   "summary": "Spain votes on Sunday. A loss for Pedro Sanchez and a shift to the right in Madrid could affect how one of the EU's largest countries approaches migration, defense and the war in G",
+   "link": "https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-11-28T11:24:00+00:00"
   },
   {
    "outlet": "DW News",
-   "headline": "Russia sports ban: Ukraine's Heraskevych hails EU pushback",
-   "summary": "As European countries challenge Russia's sporting return, Ukrainian Olympian Vladyslav Heraskevych believes the IOC is facing a \"very big crisis.\"",
-   "link": "https://www.dw.com/en/russia-sports-ban-ukraine-s-heraskevych-hails-eu-pushback/a-80074375?maca=en-rss-en-all-1573-rdf",
-   "published": "2026-11-27T12:37:00+00:00"
+   "headline": "AI data centers in space: Millions of satellites and so many unknowns",
+   "summary": "SpaceX is seeking approval to launch a million satellites into orbit to build AI data centers in space. Experts are skeptical, citing many unanswered questions. At the top of the l",
+   "link": "https://www.dw.com/en/ai-data-centers-in-space-millions-of-satellites-and-so-many-unknowns/a-80080166?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-11-28T12:09:00+00:00"
   },
   {
    "outlet": "DW News",
-   "headline": "The tiny BSW is a party in crisis, as it is set to hand the far-right AfD power in eastern Germany",
-   "summary": "Sahra Wagenknecht's BSW party is set to disrupt German politics yet again. Espousing a mix of left-wing economic policy and populist far-right anti-migration rhetoric, it now stand",
-   "link": "https://www.dw.com/en/the-tiny-bsw-is-a-party-in-crisis-as-it-is-set-to-hand-the-far-right-afd-power-in-eastern-germany/a-80074417?maca=en-rss-en-all-1573-rdf",
-   "published": "2026-11-27T12:45:00+00:00"
+   "headline": "Azerbaijan's opposition leader Ali Karimli: A year behind bars",
+   "summary": "Azerbaijani opposition leader Ali Karimli has been in prison since November 2025. Authorities accuse him of attempting to seize power by force, but human rights groups say his pros",
+   "link": "https://www.dw.com/en/azerbaijan-s-opposition-leader-ali-karimli-a-year-behind-bars/a-80036095?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-11-28T12:52:00+00:00"
   },
   {
    "outlet": "DW News",
-   "headline": "Philippines: VP Duterte says father's ICC case 'not a fair trial'",
-   "summary": "Sara Duterte has said the ICC will not give her father a fair trial and that the Hague-based court wants to \"make a statement.\" Duterte alleges the case against her father is polit",
-   "link": "https://www.dw.com/en/philippines-vp-duterte-says-father-s-icc-case-not-a-fair-trial/a-80074359?maca=en-rss-en-all-1573-rdf",
-   "published": "2026-11-27T12:51:00+00:00"
+   "headline": "Ukraine's expertise comes in handy for international drone alliances",
+   "summary": "Ukrainian expertise merged with Europe's financial and industrial clout: Germany and other countries are expanding drone partnerships with Ukraine and reshaping Europe's defense in",
+   "link": "https://www.dw.com/en/ukraine-s-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-11-28T12:52:00+00:00"
   },
   {
    "outlet": "DW News",
-   "headline": "In Iran, child marriage risks complicated by war",
-   "summary": "War, poverty and disrupted schooling could put more girls in Iran at risk of child marriage, rights advocates have warned.",
-   "link": "https://www.dw.com/en/in-iran-child-marriage-risks-complicated-by-war/a-80075473?maca=en-rss-en-all-1573-rdf",
-   "published": "2026-11-27T13:06:00+00:00"
+   "headline": "AI-generated lawsuits flood German courts",
+   "summary": "German courts are being overwhelmed by AI-generated lawsuits, many riddled with errors and running to huge lengths. Some state justice ministers want to introduce a fee to stem the",
+   "link": "https://www.dw.com/en/ai-generated-lawsuits-flood-german-courts/a-80076247?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-11-28T14:13:00+00:00"
   },
   {
    "outlet": "DW News",
-   "headline": "Duterte's ICC trial: What is at stake for the Philippines?",
-   "summary": "Former Philippine President Rodrigo Duterte faces trial in The Hague over his deadly war on drugs. The proceedings could determine the political fortunes of a powerful dynasty. Vic",
-   "link": "https://www.dw.com/en/duterte-s-icc-trial-what-is-at-stake-for-the-philippines/a-80075657?maca=en-rss-en-all-1573-rdf",
-   "published": "2026-11-27T13:23:00+00:00"
+   "headline": "Germany news: Leftist BSW rules out limiting ties with far-right AfD",
+   "summary": "A motion had been filed by senior BSW leaders to reject any \"de facto\" support of a far-right government. Party founder Sahra Wagenknecht has said limited cooperation could provide",
+   "link": "https://www.dw.com/en/germany-news-leftist-bsw-rules-out-limiting-ties-with-far-right-afd/live-80084280?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-11-28T15:30:00+00:00"
   },
   {
    "outlet": "DW News",
-   "headline": "Informer TV owner Vucicevic arrested: Has the reckoning with Serbia's pro-Vucic media machine begun?",
-   "summary": "The arrest of media owner Dragan J. Vucicevic raises questions about whether Serbia is holding the people behind the country's pro-Vucic media accountable — or whether this is anot",
-   "link": "https://www.dw.com/en/informer-tv-owner-vucicevic-arrested-has-the-reckoning-with-serbia-s-pro-vucic-media-machine-begun/a-80074650?maca=en-rss-en-all-1573-rdf",
-   "published": "2026-11-27T13:28:00+00:00"
+   "headline": "Albania: Clashes erupt at anti-government protest in Tirana",
+   "summary": "Thousands of people have protested in Albania's capital, Tirana, demanding Prime Minister Edi Rama's resignation. Clashes broke out as police used tear gas and water cannons agains",
+   "link": "https://www.dw.com/en/albania-clashes-erupt-at-anti-government-protest-in-tirana/a-80086581?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-11-28T16:34:00+00:00"
   },
   {
    "outlet": "DW News",
-   "headline": "As Gambia gears up for election, can Barrow secure a third term?",
-   "summary": "President Adama Barrow is seeking a third term as Gambians vote on December 5. The election will test the opposition's appeal and the country's progress on democratic reform.",
-   "link": "https://www.dw.com/en/as-gambia-gears-up-for-election-can-barrow-secure-a-third-term/a-80076340?maca=en-rss-en-all-1573-rdf",
-   "published": "2026-11-27T13:31:00+00:00"
+   "headline": "Argentina loses bid to stop Falklands oil project, vows to continue",
+   "summary": "Argentina vowed to continue its efforts to stop the British-Israeli oil project off the coast of the Falkland Islands after an international court rejected its request for a tempor",
+   "link": "https://www.dw.com/en/argentina-loses-bid-to-stop-falklands-oil-project-vows-to-continue/a-80086936?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-11-28T17:28:00+00:00"
   },
   {
    "outlet": "DW News",
-   "headline": "Airline Norse Atlantic files for bankruptcy, succumbing to aviation fuel costs",
-   "summary": "The low-cost airline was only founded a few years ago and had been struggling to turn a profit. The spike in aviation fuel prices caused by the war in Iran has now driven Norway's ",
-   "link": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-all-1573-rdf",
-   "published": "2026-11-27T14:20:00+00:00"
+   "headline": "Afghanistan: Several killed in blast near middle school",
+   "summary": "An explosion near a school in eastern Afghanistan has killed at least 10 students and injured 110 people. Officials say explosives at a nearby mining depot ignited due to negligenc",
+   "link": "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-11-28T17:35:00+00:00"
   },
   {
    "outlet": "DW News",
-   "headline": "Georgia: Police clash with Besiktas fans at Israel club game",
-   "summary": "Turkey's Besiktas accused Georgian police of using \"disproportionate\" force during the game with Israel's Hapoel Beer-Sheva, which saw Besiktas fans unfurl a banner supporting Pale",
-   "link": "https://www.dw.com/en/georgia-police-clash-with-besiktas-fans-at-israel-club-game/a-80076111?maca=en-rss-en-all-1573-rdf",
-   "published": "2026-11-27T14:21:00+00:00"
+   "headline": "UK pensions department confirms cyberattack",
+   "summary": "The UK has confirmed a cyberattack on its welfare and pension systems, forcing several online services offline. Payments continue as normal, with no evidence so far that personal d",
+   "link": "https://www.dw.com/en/uk-pensions-department-confirms-cyberattack/a-80087224?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-11-28T19:16:00+00:00"
   },
   {
    "outlet": "DW News",
-   "headline": "Arsenic in the water: Thailand presses Myanmar over mining pollution",
-   "summary": "Thailand is seeking to tackle river pollution stemming from rare earth mines in neighboring Myanmar. The two countries held joint talks this week as a \"first step towards agreeing ",
-   "link": "https://www.dw.com/en/arsenic-in-the-water-thailand-presses-myanmar-over-mining-pollution/a-80074295?maca=en-rss-en-all-1573-rdf",
-   "published": "2026-11-27T14:56:00+00:00"
+   "headline": "Israel: Netanyahu, Eisenkot to meet for coalition talks after rotating premiership offer",
+   "summary": "Gadi Eisenkot, an Israeli prime minister hopeful, invited Benjamin Netanyahu to coalition talks after Netanyahu offered him a deal for a rotating premiership.",
+   "link": "https://www.dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-11-28T20:39:00+00:00"
   },
   {
    "outlet": "DW News",
-   "headline": "Dutch authorities seize 26 critically endangered turtles from luggage of passenger bound for Hong Kong",
-   "summary": "The tiny Vallarta mud turtle was only discovered in 2018. It's critically endangered with around 300 thought to live in the wild. Almost one tenth of that number were stashed in a ",
-   "link": "https://www.dw.com/en/dutch-authorities-seize-26-critically-endangered-turtles-from-luggage-of-passenger-bound-for-hong-kong/a-80077824?maca=en-rss-en-all-1573-rdf",
-   "published": "2026-11-27T15:48:00+00:00"
+   "headline": "Amid Russian strikes, Ukraine restricts reporting on their impact",
+   "summary": "As Russian strikes continue, the Ukrainian authorities have announced restrictions on media outlets reporting on damage to critical infrastructure.",
+   "link": "https://www.dw.com/en/amid-russian-strikes-ukraine-restricts-reporting-on-their-impact/a-80088461?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-11-28T22:44:00+00:00"
   },
   {
    "outlet": "DW News",
-   "headline": "Serbia's Student List runs chemistry professor Radomir Saicic for president",
-   "summary": "After ousting strongman Aleksandar Vucic, Serbia's student movement has now nominated academic Radomir Saicic for the upcoming presidential vote. Saicic accused the \"outgoing regim",
-   "link": "https://www.dw.com/en/serbia-s-student-list-runs-chemistry-professor-radomir-saicic-for-president/a-80078700?maca=en-rss-en-all-1573-rdf",
-   "published": "2026-11-27T16:09:00+00:00"
-  },
-  {
-   "outlet": "DW News",
-   "headline": "Kanal-Centre Pompidou, Brussels' most anticipated new art museum, opens its doors",
-   "summary": "A major addition to Europe's cultural scene: Kanal-Centre Pompidou, the new contemporary art museum in a former Citroen factory complex, is celebrating its opening with a free, non",
-   "link": "https://www.dw.com/en/kanal-centre-pompidou-brussels-most-anticipated-new-art-museum-opens-its-doors/a-80001444?maca=en-rss-en-all-1573-rdf",
-   "published": "2026-11-27T16:15:00+00:00"
-  },
-  {
-   "outlet": "DW News",
-   "headline": "Divisions deepen between EU member states after tense budget summit",
-   "summary": "An EU leaders summit on the bloc's seven-year budget fell apart amid divisions over how to fund Ukraine. The budget proposal also includes a 3% tax on US tech companies, in a bid f",
-   "link": "https://www.dw.com/en/divisions-deepen-between-eu-member-states-after-tense-budget-summit/a-80078599?maca=en-rss-en-all-1573-rdf",
-   "published": "2026-11-27T16:51:00+00:00"
-  },
-  {
-   "outlet": "DW News",
-   "headline": "France seeks German man in Channel migrant boat probe",
-   "summary": "A German businessman is accused of supplying equipment to smugglers organizing migrant crossings from France to the United Kingdom. However, he can't face formal charges until he i",
-   "link": "https://www.dw.com/en/france-seeks-german-man-in-channel-migrant-boat-probe/a-80078069?maca=en-rss-en-all-1573-rdf",
-   "published": "2026-11-27T16:53:00+00:00"
-  },
-  {
-   "outlet": "DW News",
-   "headline": "Spanish rider Marc Marquez announces MotoGP retirement, days after clinching record 8th world title",
-   "summary": "Marc Marquez took fans and his team by surprise when announcing this weekend's race in Valencia will be his last. The 33-year-old won a record eight MotoGP titles, including his ro",
-   "link": "https://www.dw.com/en/spanish-rider-marc-marquez-announces-motogp-retirement-days-after-clinching-record-8th-world-title/a-80079930?maca=en-rss-en-all-1573-rdf",
-   "published": "2026-11-27T18:01:00+00:00"
-  },
-  {
-   "outlet": "DW News",
-   "headline": "Germany news: Lawmakers approve debt-laden 2027 budget",
-   "summary": "German lawmakers voted on a federal budget which foresees €556 billion in spending. Elsewhere, the Left Party is hosting a summit on femicide and the BSW party conference starts in",
-   "link": "https://www.dw.com/en/germany-news-lawmakers-approve-debt-laden-2027-budget/live-80071074?maca=en-rss-en-all-1573-rdf",
-   "published": "2026-11-27T19:18:00+00:00"
-  },
-  {
-   "outlet": "DW News",
-   "headline": "Canada: Supreme Court largely upholds Quebec secularism bill",
-   "summary": "Quebec's government passed Bill 21 to ban religious symbols for public servants, arguing it was necessary to protect its secularist society. Critics argue the bill weakens legal pr",
-   "link": "https://www.dw.com/en/canada-supreme-court-largely-upholds-quebec-secularism-bill/a-80082571?maca=en-rss-en-all-1573-rdf",
-   "published": "2026-11-27T20:43:00+00:00"
-  },
-  {
-   "outlet": "DW News",
-   "headline": "US disables ship in Gulf of Oman under Iran blockade",
-   "summary": "The United States said it was continuing \"to strictly enforce the blockade\" of Iran's ports. Meanwhile, Kuwait summoned Iran's ambassador over a strike that killed two Italian tech",
-   "link": "https://www.dw.com/en/us-disables-ship-in-gulf-of-oman-under-iran-blockade/a-80082950?maca=en-rss-en-all-1573-rdf",
-   "published": "2026-11-27T23:17:00+00:00"
-  },
-  {
-   "outlet": "DW News",
-   "headline": "Spain's Sanchez makes final appeal to voters before election",
-   "summary": "Spanish Prime Minister Pedro Sanchez told people to turn out in large numbers so the country does not go \"backwards.\" Polls suggest an end to his eight-year leftist leadership of S",
-   "link": "https://www.dw.com/en/spain-s-sanchez-makes-final-appeal-to-voters-before-election/a-80082783?maca=en-rss-en-all-1573-rdf",
-   "published": "2026-11-28T00:51:00+00:00"
-  },
-  {
-   "outlet": "DW News",
-   "headline": "Polls open in Taiwan's closely watched local elections",
-   "summary": "Polls have opened for local elections in Taiwan. While campaigners have stayed away from the topic of China and focused on issues like transport and childcare, Beijing has repeated",
-   "link": "https://www.dw.com/en/polls-open-in-taiwan-s-closely-watched-local-elections/a-80083086?maca=en-rss-en-all-1573-rdf",
-   "published": "2026-11-28T02:37:00+00:00"
-  },
-  {
-   "outlet": "Foreign Policy",
-   "headline": "Latin America’s ‘Orange Wave’ Is Not Spurning China",
-   "summary": "It makes little economic sense for Trump’s right-wing allies to cut ties with Beijing.",
-   "link": "https://foreignpolicy.com/2026/11/27/latin-america-trump-china-right-wing-economics-orange-wave/",
-   "published": "2026-11-27T11:00:22+00:00"
-  },
-  {
-   "outlet": "Foreign Policy",
-   "headline": "FP’s Holiday Book List",
-   "summary": "Our columnists and staff writers recommend their top reads for the end of the year.",
-   "link": "https://foreignpolicy.com/2026/11/27/holiday-reading-list-international-book-recommendations-fiction-nonfiction-2/",
-   "published": "2026-11-27T13:00:14+00:00"
-  },
-  {
-   "outlet": "Foreign Policy",
-   "headline": "Big Tech Has Undermined Democracy. Here’s How to Reverse the Trend.",
-   "summary": "The answer begins with restoring trust among citizens at the local level.",
-   "link": "https://foreignpolicy.com/2026/11/27/big-tech-ai-democracy-erosion-public-trust-institutions-donald-trump/",
-   "published": "2026-11-27T13:00:57+00:00"
+   "headline": "UN expert Albanese arrives in Mexico after Costa Rica denied entry",
+   "summary": "Francesca Albanese, a United Nations expert for the Palestinian territories, was denied entry to Costa Rica after immigration authorities said she was the subject of an \"alert\" ove",
+   "link": "https://www.dw.com/en/un-expert-albanese-arrives-in-mexico-after-costa-rica-denied-entry/a-80088482?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-11-29T01:15:00+00:00"
   },
   {
    "outlet": "Fortune",
-   "headline": "Dua Lipa defined internet cool. In a $44 billion creator economy, her successor may be harder to buy",
-   "summary": "Brands will spend $44 billion on creators this year, but 73% of 13- to 39-year-olds trust small creators more. Strategists see the obsessive, the ghost and the host rising next",
-   "link": "https://fortune.com/2026/11/27/dua-lipa-cool-girl-influencer-marketing-creator-economy/",
-   "published": "2026-11-27T11:48:00+00:00"
+   "headline": "Inside Anthropic’s culture clash: Effective Altruists, IPO hopefuls, and an acrimonious breakup with the AI safety movement that helped create it",
+   "summary": "Anthropic built itself around the fear that AI could end humanity. Now a $1 trillion public company, it's struggling to hold on to its safety-first culture—and losing allies in the",
+   "link": "https://fortune.com/2026/11/28/anthropic-ipo-culture-clash-ai-safety-effective-altruism/",
+   "published": "2026-11-28T15:00:00+00:00"
   },
   {
    "outlet": "Fortune",
-   "headline": "Trump has found something to blame for his midterm loss: ‘Fake’ growth numbers out of Howard Lutnick’s Commerce Department",
-   "summary": "\"This is not a small error, this is a massive, and purposeful, error,\" Trump wrote on Truth Social.",
-   "link": "https://fortune.com/2026/11/27/trump-blasts-bea-growth-data-midterm-election-lutnick/",
-   "published": "2026-11-27T11:51:51+00:00"
+   "headline": "Lauren C. Templeton’s 3 rules for ‘maximum pessimism’ investing",
+   "summary": "The hedge fund manager treats a market crash as an opportunity for a “shopping spree.”",
+   "link": "https://fortune.com/2026/11/28/lauren-c-templetons-3-rules-for-maximum-pessimism-investing/",
+   "published": "2026-11-28T15:00:00+00:00"
   },
   {
    "outlet": "Fortune",
-   "headline": "Jensen Huang was gone for 11 days. That was Nvidia’s succession test, and the board failed it",
-   "summary": "A CEO nobody can replace is a CEO nobody can refuse.",
-   "link": "https://fortune.com/2026/11/27/nvidia-jensen-huang-succession-test-board-failed-andrea-petrone/",
-   "published": "2026-11-27T12:30:00+00:00"
+   "headline": "Zillow says mortgage rates will stay above 7% until at least mid-2027",
+   "summary": "\"However, a slowdown elsewhere in the economy or faster progress on inflation would pull mortgage rates down sooner,\"",
+   "link": "https://fortune.com/2026/11/28/housing-market-outlook-zillow-30-year-fixed-mortgage-rates-7-percent-mid-2027/",
+   "published": "2026-11-28T16:27:15+00:00"
   },
   {
    "outlet": "Fortune",
-   "headline": "In 2026, many employers are ditching merit-based pay bumps in favor of ‘peanut butter raises’",
-   "summary": "Bucking the trend of rewarding only top staffers, around 44% of companies are planning fixed pay bumps spread out evenly to all their employees—and it could help low-income workers",
-   "link": "https://fortune.com/article/2026-many-employers-ditching-merit-based-pay-bumps-in-favor-of-peanut-butter-raises/",
-   "published": "2026-11-27T12:42:57+00:00"
+   "headline": "After the ‘Black October’ hacking spree, another wave of cyberattacks tests the West’s digital foundations as military and spy agencies are targeted",
+   "summary": "Sources told Reuters on Friday that hackers broke into Cloud One, the U.S. Air Force's flagship cloud computing platform.",
+   "link": "https://fortune.com/2026/11/28/cyberattacks-air-force-cloud-one-cia-director-national-intelligence-dni-nga-black-october-hackers/",
+   "published": "2026-11-28T18:34:23+00:00"
   },
   {
    "outlet": "Fortune",
-   "headline": "I have a front-row seat to Norway’s cutting-edge AI newsroom experiment. Even with AI on more than 200 stories a day, a human still checks every one",
-   "summary": "The check is cheap for whoever did the work.",
-   "link": "https://fortune.com/2026/11/27/checking-ai-work-human-in-the-loop-newsrooms/",
-   "published": "2026-11-27T13:00:00+00:00"
+   "headline": "The Steelers cut Aaron Rodgers. They still owe him about $8.56 million",
+   "summary": "Pittsburgh still owes Aaron Rodgers $8.56 million after his release, unless it challenges the guarantee, and his career NFL pay sits near $417 million.",
+   "link": "https://fortune.com/2026/11/28/steelers-aaron-rodgers-contract-money-owed-net-worth/",
+   "published": "2026-11-28T19:10:26+00:00"
   },
   {
    "outlet": "Fortune",
-   "headline": "Chanel’s CEO Leena Nair makes the case for human made ‘beauty and creation.’ In an era of AI saturation, her $19 billion-a-year business depends on it",
-   "summary": "Chanel's CEO says business leaders are living through an “unprecedented” period of transformation and fragility, and that it's time to prioritize human ingenuity and talent",
-   "link": "https://fortune.com/2026/11/27/chanel-ceo-leena-nair-human-made-beauty-creation/",
-   "published": "2026-11-27T13:13:01+00:00"
+   "headline": "Jensen Huang faces Congress after Trump ‘made the deal’ to restore him. Nvidia gave $25 million to his ballroom",
+   "summary": "Nvidia's board brought Huang back on Nov. 23. Now he faces three House committees and a public Senate Banking hearing on export controls and Alice Huang.",
+   "link": "https://fortune.com/2026/11/28/jensen-huang-congress-nvidia-china-chip-exports/",
+   "published": "2026-11-28T20:16:34+00:00"
   },
   {
    "outlet": "Fortune",
-   "headline": "AI boom or bust? 10 under-the-radar stock picks and investing ideas for either scenario",
-   "summary": "Nobody knows which way 2027 will break. These bets are designed to hold up either way.",
-   "link": "https://fortune.com/2026/11/27/how-to-invest-in-2027-ai-boom-bubble-bust-best-etfs-to-protect-your-portfolio/",
-   "published": "2026-11-27T15:00:00+00:00"
+   "headline": "‘We have no money.’ Iran’s president admits U.S. economic warfare is far more difficult than destruction caused by missiles",
+   "summary": "“We are engaged in a silent war that is far more difficult than one in which missiles are launched and destruction is caused.”",
+   "link": "https://fortune.com/2026/11/28/iran-economy-us-blockade-economic-warfare-rationing-food-fuel-subsidies-inflation-oil-revenue/",
+   "published": "2026-11-28T21:43:10+00:00"
   },
   {
    "outlet": "Fortune",
-   "headline": "5 trends that will define 2027—and how to invest in them",
-   "summary": "The AI buildout and the weight-loss drug boom are still going strong. But higher interest rates, uncertainty over defense spending, and a rush to build solar projects could reward ",
-   "link": "https://fortune.com/2026/11/27/best-stocks-to-invest-in-2027-five-market-trends-ai-interest-rates-weight-loss-drugs-solar-energy/",
-   "published": "2026-11-27T15:00:00+00:00"
+   "headline": "Why China’s AI bench is harder to beat than any single lab",
+   "summary": "The U.S. has three frontier champions. China has a rotating cast of dozens, each strong enough to reshape the economics of intelligence.",
+   "link": "https://fortune.com/2026/11/28/china-ai-deep-bench/",
+   "published": "2026-11-28T22:00:00+00:00"
   },
   {
    "outlet": "Fortune",
-   "headline": "Crate & Barrel CEO plans a 50-store expansion to win customers from rivals: ‘It’s absolutely a market steal play.’",
-   "summary": "After steering the retailer through a pandemic and tariff shocks, Janet Hayes says growth in a slow furniture market will come at rivals’ expense.",
-   "link": "https://fortune.com/2026/11/27/crate-barrel-store-expansion-ceo-janet-hayes-market-share-rivals/",
-   "published": "2026-11-27T16:00:00+00:00"
+   "headline": "Iran used SpaceX’s Starlink to command its forces and oversee drone attacks, while Musk fumed about Pentagon’s use of a cheaper service, report says",
+   "summary": "While SpaceX could deactivate terminals in Iran, dissidents and ordinary Iranians are using them to bypass internet controls",
+   "link": "https://fortune.com/2026/11/28/iran-spacex-starlink-drone-attacks-elon-musk-pentagon-lucas/",
+   "published": "2026-11-29T00:24:22+00:00"
   },
   {
-   "outlet": "Fortune",
-   "headline": "Inflation is squeezing Americans so hard that rising grocery bills are now a top reason Black Friday shoppers are cutting back",
-   "summary": "A new survey shows Black Friday budgets are shrinking as rising living and grocery costs squeeze shoppers.",
-   "link": "https://fortune.com/2026/11/27/inflation-squeezing-americans-so-hard-rising-grocery-bills-top-reason-cut-back-black-friday-shopping/",
-   "published": "2026-11-27T19:37:28+00:00"
+   "outlet": "Good Good Good",
+   "headline": "Traffic deaths hit historic low — and more good news from this week: November 28, 2026",
+   "summary": "Your weekly roundup of the best good news worth celebrating...",
+   "link": "https://www.goodgoodgood.co/articles/good-news-this-week-november-28-2026",
+   "published": "2026-11-28T13:00:00+00:00"
+  },
+  {
+   "outlet": "Good News Network",
+   "headline": "Good News in History, November 28",
+   "summary": "Happy 83rd Birthday to singer-songwriter and composer Randy Newman. Best known for his distinctive voice and film scores for 8 Pixar films—as well as Ragtime, Meet the Parents, and",
+   "link": "https://www.goodnewsnetwork.org/events061128/",
+   "published": "2026-11-28T08:00:00+00:00"
+  },
+  {
+   "outlet": "Good News Network",
+   "headline": "Your Positive Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
+   "summary": "Our partner Rob Brezsny, whose latest book is Enlightenment for Rebels: Celebrating Our Wild and Sacred Earthly Selves, provides his weekly wisdom to enlighten our thinking and mot",
+   "link": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-11-28-2026/",
+   "published": "2026-11-28T11:00:56+00:00"
+  },
+  {
+   "outlet": "Good News Network",
+   "headline": "Small Town Gets a Superhero: ‘Banana Man’ Peels Around on a Bike Leaving Smiles in His Wake",
+   "summary": "Baltimore has a Batman. Long Beach has a Spiderman. Now, Linton, Indiana, has a Banana Man—and his greatest appeal is bringing the town together. Banana Man began popping up around",
+   "link": "https://www.goodnewsnetwork.org/small-town-gets-a-superhero-banana-man-peels-around-on-bike-leaving-smiles-in-his-wake/",
+   "published": "2026-11-28T13:19:37+00:00"
+  },
+  {
+   "outlet": "Good News Network",
+   "headline": "Nanoscale ‘Robots’ Deliver Lifesaving Treatments to the Brain –Then Biodegrade Afterward",
+   "summary": "Tiny “robots” that can deliver lifesaving treatments to the brain have been developed. The bots—which look like miniature asymmetric balloons—can treat neurological disorders as we",
+   "link": "https://www.goodnewsnetwork.org/nanoscale-robots-deliver-lifesaving-treatments-to-brain/",
+   "published": "2026-11-28T16:30:11+00:00"
+  },
+  {
+   "outlet": "Good News Network",
+   "headline": "‘Worthless’ Chinese Coins in Shoebox Sell for $36k After Plumed Hat is Spotted – ‘The Ultimate Sleeper’",
+   "summary": "A collection of “worthless” Chinese coins kept in a plastic bag and dumped in a shoebox has sold for a staggering $36,000 (£28k) after a bidding war was sparked by an elaborate plu",
+   "link": "https://www.goodnewsnetwork.org/worthless-chinese-coins-kept-in-shoebox-sell-for-36k/",
+   "published": "2026-11-28T18:34:09+00:00"
   },
   {
    "outlet": "Inside Climate News",
-   "headline": "How the EPA Let a Key Chemical-Detection Program Unravel",
-   "summary": "This story is from Floodlight, a nonprofit newsroom that investigates the powers stalling climate action. Sign up for Floodlight’s newsletter here. When an ammonia leak outside a h",
-   "link": "https://insideclimatenews.org/news/27112026/how-the-epa-let-a-key-chemical-detection-program-unravel/",
-   "published": "2026-11-27T09:55:00+00:00"
+   "headline": "The Climate Hero Hiding Beneath the Ocean’s Surface",
+   "summary": "From our collaborating partner “Living on Earth,” public radio’s environmental news magazine, an interview by host Steve Curwood with author David Helvarg. Kelp forests are one of ",
+   "link": "https://insideclimatenews.org/news/28112026/kelp-forest-climate-hero/",
+   "published": "2026-11-28T09:55:00+00:00"
   },
   {
    "outlet": "Inside Climate News",
-   "headline": "The Scientist Who Kickstarted Pennsylvania’s Fracking Boom Thought Gas Would Be a ‘Bridge Fuel’",
-   "summary": "Almost 20 years ago, a Penn State University geoscientist named Terry Engelder published an eye-popping estimate of the volume of gas sitting beneath Pennsylvania. That calculation",
-   "link": "https://insideclimatenews.org/news/27112026/marcellus-shale-geoscientist-pennsylvania-fracking-boom/",
-   "published": "2026-11-27T10:00:00+00:00"
+   "headline": "Some Hawaiian Birds Face Extinction as Mosquitoes Spread Avian Malaria to Higher Forests",
+   "summary": "Deep in the Alaka‘i plateau, 4,000 feet high in the mountains of the remote Hawaiian island of Kaua‘i, the forest is quiet. For conservationists at the Kaua‘i Forest Bird Recovery ",
+   "link": "https://insideclimatenews.org/news/28112026/kauai-honeycreepers-mosquito-risk/",
+   "published": "2026-11-28T10:00:00+00:00"
   },
   {
    "outlet": "National Review",
-   "headline": "Iran’s Overland Scramble Is a Turning Point",
-   "summary": "A new U.S. strategic focus could mark the end of Tehran’s evasion architecture.",
-   "link": "https://www.nationalreview.com/article/iran-overland-scramble-is-a-turning-point",
-   "published": "2026-11-27T11:00:00+00:00"
+   "headline": "May the Force Be with the New Lucas Museum",
+   "summary": "The just-opened L.A. museum showcases art that tells stories and philanthropy done the right way.",
+   "link": "https://www.nationalreview.com/article/may-the-force-be-with-the-new-lucas-museum",
+   "published": "2026-11-28T11:00:00+00:00"
   },
   {
-   "outlet": "National Review",
-   "headline": "An Anticommunist’s Long Road to U.S. Citizenship",
-   "summary": "It’s unlikely that a former Soviet spy sitting atop a powerful immigration committee helped Freda Utley’s case.",
-   "link": "https://www.nationalreview.com/article/an-anticommunist-s-long-road-to-u-s-citizenship",
-   "published": "2026-11-27T11:00:00+00:00"
+   "outlet": "NPR",
+   "headline": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+   "summary": "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives.",
+   "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+   "published": "2026-11-28T11:32:37+00:00"
   },
   {
-   "outlet": "National Review",
-   "headline": "What Elizabeth Holmes Got Right",
-   "summary": "At the same time as the investigation, trial, and conviction of one rogue revolutionary, a genuine revolution, in diabetes management, was taking place.",
-   "link": "https://www.nationalreview.com/article/what-elizabeth-holmes-got-right",
-   "published": "2026-11-27T15:33:51+00:00"
+   "outlet": "NPR",
+   "headline": "Taiwan's local elections could have big impact on geopolitics across the region",
+   "summary": "While bread-and-butter issues dominated Taiwan's mid-term elections, the results will test the disputed island's political landscape ahead of its crucial presidential race in 2028.",
+   "link": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region",
+   "published": "2026-11-28T22:24:42+00:00"
   },
   {
-   "outlet": "National Review",
-   "headline": "PETA’s Ridiculous Protest During the Rockettes’ Christmas Spectacular",
-   "summary": "The animals in the production aren’t exploited. I know because I was a cast member.",
-   "link": "https://www.nationalreview.com/article/peta-s-ridiculous-protest-during-the-rockettes-christmas-spectacular",
-   "published": "2026-11-27T19:23:46+00:00"
+   "outlet": "NPR",
+   "headline": "Why Spain's upcoming election matters to the world",
+   "summary": "Spaniards go to the polls on Sunday in one of most contested – and polarized – elections in recent memory.",
+   "link": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world",
+   "published": "2026-11-28T22:31:17+00:00"
+  },
+  {
+   "outlet": "PBS NewsHour",
+   "headline": "UN warns hunger will deepen in the Middle East as war, fuel costs and aid cuts collide",
+   "summary": "The Food and Agriculture Organization and the World Food Program's Hunger Hotspots report covers December through May 2026. It places Sudan, Yemen, South Sudan, Somalia and norther",
+   "link": "https://www.pbs.org/newshour/world/un-warns-hunger-will-deepen-in-the-middle-east-as-war-fuel-costs-and-aid-cuts-collide",
+   "published": "2026-11-28T15:26:26+00:00"
+  },
+  {
+   "outlet": "PBS NewsHour",
+   "headline": "ACLU seeks court order blocking Trump administration's efforts to unmask ICE critics on social media",
+   "summary": "A federal class action, backed by the American Civil Liberties Union, seeks a court order enjoining the Justice Department and Department of Homeland Security from conducting a \"ba",
+   "link": "https://www.pbs.org/newshour/nation/aclu-seeks-court-order-blocking-trump-administrations-efforts-to-unmask-ice-critics-on-social-media",
+   "published": "2026-11-28T15:38:03+00:00"
+  },
+  {
+   "outlet": "PBS NewsHour",
+   "headline": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff, and other Middle East news",
+   "summary": "An airstrike in the Yemeni capital Sanaa early Saturday wounded at least 15 people, according to the Iran-backed Houthis, and another strike in a Red Sea port city ignited a fire a",
+   "link": "https://www.pbs.org/newshour/world/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-and-other-middle-east-news",
+   "published": "2026-11-28T15:53:36+00:00"
+  },
+  {
+   "outlet": "PBS NewsHour",
+   "headline": "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa",
+   "summary": "The EPA said about 300 people spent Thursday in the field sampling schools, playgrounds, churches and homes across the region. More than 1,500 samples were taken of air, water, soi",
+   "link": "https://www.pbs.org/newshour/nation/epa-says-no-rise-in-contamination-after-army-detonates-lead-azide-stockpile-in-iowa",
+   "published": "2026-11-28T16:07:23+00:00"
+  },
+  {
+   "outlet": "PBS NewsHour",
+   "headline": "Postponed Macy's 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns",
+   "summary": "The parade stepped off Saturday morning with the same balloons and floats, 1,000 clowns and most of the original celebrities — plus the addition of LL Cool J and Gloria Gaynor — th",
+   "link": "https://www.pbs.org/newshour/nation/postponed-macys-100th-thanksgiving-day-parade-gets-a-do-over-with-100-balloons-and-1000-clowns",
+   "published": "2026-11-28T17:21:30+00:00"
+  },
+  {
+   "outlet": "PBS NewsHour",
+   "headline": "Taiwan's opposition keeps control of Taipei in local elections closely watched by China",
+   "summary": "The capital has traditionally been a stronghold of the opposition Nationalist Party, also known as the Kuomintang or KMT, which favors closer ties with China, whose government clai",
+   "link": "https://www.pbs.org/newshour/world/taiwans-opposition-keeps-control-of-taipei-in-local-elections-closely-watched-by-china",
+   "published": "2026-11-28T18:47:18+00:00"
+  },
+  {
+   "outlet": "PBS NewsHour",
+   "headline": "South African citizen scientists uncover hidden urban world with hotels for solitary bees",
+   "summary": "The hive-dwelling managed western honeybee is among the world's best-studied insects, but most of the more than 20,000 bee species known worldwide are solitary, making them harder ",
+   "link": "https://www.pbs.org/newshour/science/south-african-citizen-scientists-uncover-hidden-urban-world-with-hotels-for-solitary-bees",
+   "published": "2026-11-28T20:25:52+00:00"
+  },
+  {
+   "outlet": "PBS NewsHour",
+   "headline": "What are AI chips, and what's so special about Nvidia's?",
+   "summary": "The answer comes down to graphics processing units, or GPUs, and how far they've come from their humble beginnings as sidekicks to computers' main chips: central processing units, ",
+   "link": "https://www.pbs.org/newshour/science/what-are-ai-chips-and-whats-so-special-about-nvidias",
+   "published": "2026-11-28T21:27:08+00:00"
+  },
+  {
+   "outlet": "PBS NewsHour",
+   "headline": "Rivers overflow in Peru and Ecuador as a powerful El Niño drenches the region",
+   "summary": "Along these normally dry coasts, the downpours have killed at least 34 people in Ecuador since late August, according to the country's risk management agency. Two died Friday when ",
+   "link": "https://www.pbs.org/newshour/world/rivers-overflow-in-peru-and-ecuador-as-a-powerful-el-nino-drenches-the-region",
+   "published": "2026-11-28T21:41:52+00:00"
+  },
+  {
+   "outlet": "PBS NewsHour",
+   "headline": "Voters delivered a rebuke. But Trump is sticking to his agenda",
+   "summary": "This week alone, Trump appeared to reject the kind of postelection pivot that presidents before him have made. Instead, he recommitted himself to tariffs, tech billionaires, and au",
+   "link": "https://www.pbs.org/newshour/politics/voters-delivered-a-rebuke-but-trump-is-sticking-to-his-agenda",
+   "published": "2026-11-28T22:29:03+00:00"
+  },
+  {
+   "outlet": "PBS NewsHour",
+   "headline": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment",
+   "summary": "Nicole Hockley was still in a fog of grief when she carried a photo of her 6-year-old son Dylan to the Connecticut Capitol. The image of his bright blue eyes and sweep of brown hai",
+   "link": "https://www.pbs.org/newshour/politics/the-supreme-court-will-decide-whether-assault-weapons-bans-violate-the-second-amendment",
+   "published": "2026-11-28T22:57:54+00:00"
+  },
+  {
+   "outlet": "Politico Europe",
+   "headline": "9 things you need to read ahead of the Spanish election",
+   "summary": "From understanding the key players to watching Sunday’s results like a pro, here’s everything you need to know.",
+   "link": "https://www.politico.eu/article/nine-things-you-need-to-read-spanish-election/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "published": "2026-11-28T03:00:00+00:00"
+  },
+  {
+   "outlet": "Politico Europe",
+   "headline": "Ein Spaziergang mit Markus Frohnmaier",
+   "summary": "Präsentiert von YouTube.",
+   "link": "https://www.politico.eu/podcast/berlin-playbook-podcast/ein-spaziergang-mit-markus-frohnmaier/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "published": "2026-11-28T04:00:00+00:00"
+  },
+  {
+   "outlet": "Politico Europe",
+   "headline": "Santiago Abascal: Spain’s far-right kingmaker",
+   "summary": "The man who built Vox into Spain’s most successful far-right force now faces his biggest test: translating electoral gains into a lasting role in government.",
+   "link": "https://www.politico.eu/article/santiago-abascal-spain-election-2026-far-right-kingmaker/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "published": "2026-11-28T10:45:17+00:00"
+  },
+  {
+   "outlet": "Politico Europe",
+   "headline": "Greek junior minister resigns amid public contracts controversy",
+   "summary": "Vangelis Liakos was put in post two weeks ago after another scandal led to a minister resigning from Kyriakos Mitsotakis's government.",
+   "link": "https://www.politico.eu/article/greek-junior-minister-vangelis-liakos-forced-to-resign-over-corruption-allegations/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "published": "2026-11-28T13:08:02+00:00"
+  },
+  {
+   "outlet": "Politico Europe",
+   "headline": "Spanish PM candidate Feijóo visits Ceuta during election blackout day",
+   "summary": "The center-right front-runner said he was \"fulfilling a personal commitment\" to the enclave and its mayor on a day when campaigning is forbidden.",
+   "link": "https://www.politico.eu/article/spanish-pm-candidate-alberto-nunez-feijoo-visits-ceuta-during-election-blackout-day/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "published": "2026-11-28T15:49:49+00:00"
+  },
+  {
+   "outlet": "Politico Europe",
+   "headline": "Albania’s Independence Day rocked by violent protests over corruption",
+   "summary": "Several protesters and journalists have been injured, as well as police officers.",
+   "link": "https://www.politico.eu/article/albania-independence-day-rocked-by-violent-protests-over-corruption/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "published": "2026-11-28T17:23:47+00:00"
+  },
+  {
+   "outlet": "Reason",
+   "headline": "Open Thread",
+   "summary": "What’s on your mind?",
+   "link": "https://reason.com/volokh/2026/11/28/open-thread-402/",
+   "published": "2026-11-28T08:00:00+00:00"
+  },
+  {
+   "outlet": "Reason",
+   "headline": "Adam Smith's Simple Formula Explains Argentina's Rise, Fall, and Comeback",
+   "summary": "A grayscale image of wreckage in the street",
+   "link": "https://reason.com/2026/11/28/a-peaceful-easy-and-tolerable-argentina/",
+   "published": "2026-11-28T11:00:36+00:00"
+  },
+  {
+   "outlet": "Reason",
+   "headline": "Today in Supreme Court History: November 28, 1872",
+   "summary": "11/28/1872: Justice Samuel Nelson resigns. The post Today in Supreme Court History: November 28, 1872 appeared first on Reason Magazine.",
+   "link": "https://reason.com/volokh/2026/11/28/today-in-supreme-court-history-november-28-1872-8/",
+   "published": "2026-11-28T12:00:37+00:00"
+  },
+  {
+   "outlet": "Reason",
+   "headline": "Trump's New \"Excess Capacity\" Tariffs May be His Most Egregious Yet",
+   "summary": "The whole idea that \"excess capacity\" is a problem is inherently suspect.",
+   "link": "https://reason.com/volokh/2026/11/28/trumps-new-excess-capacity-tariffs-may-be-his-most-egregious-yet/",
+   "published": "2026-11-28T22:09:23+00:00"
+  },
+  {
+   "outlet": "The Dispatch",
+   "headline": "The Real Jersey Shore",
+   "summary": "At the Shore, it is always 1970.",
+   "link": "https://thedispatch.com/article/jersey-shore-love-kids-grandmother-boomers/",
+   "published": "2026-11-28T06:00:00+00:00"
+  },
+  {
+   "outlet": "The Dispatch",
+   "headline": "I Grew Up A Troubled Young Man … | Ruminant",
+   "summary": "An exercise in meeting deadlines.",
+   "link": "https://thedispatch.com/podcast/remnant/i-grew-up-a-troubled-young-man-ruminant/",
+   "published": "2026-11-28T08:00:00+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
+   "summary": "Bernard Arnault’s children – described as ‘modern-day French royals’ – are subject of rivalry rumours over who will succeed him They are France’s richest family, leading the world’",
+   "link": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
+   "published": "2026-11-28T05:00:30+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Yuri and I used to play football together. Then I spotted his name among Russia’s war dead",
+   "summary": "I had no idea he had gone to fight in Ukraine and without hacked data I would probably never have learned of his death One evening, after weeks spent counting Russia’s war dead, I ",
+   "link": "https://www.theguardian.com/world/2026/nov/28/yuri-football-together-russia-war-dead-ukraine",
+   "published": "2026-11-28T05:00:30+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Palestinian tells of ‘devastating’ struggle after being made redundant by EU in Gaza",
+   "summary": "Mohammad Baraka unable to access redundancy pay for almost 20 years’ service as family’s situation becomes ‘increasingly desperate’ A Palestinian man who worked for the EU in Gaza ",
+   "link": "https://www.theguardian.com/world/2026/nov/28/mohammad-baraka-palestinian-eu-gaza-redundancy-pay-access",
+   "published": "2026-11-28T06:00:34+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Stunted sprouts: heatwaves and drought take toll on festive vegetable",
+   "summary": "The Christmas staple is smaller this year after a hot, dry summer hit the water-loving – but versatile – brassica They are a key ingredient in many Christmas dinners, but brussels ",
+   "link": "https://www.theguardian.com/business/2026/nov/28/sprouts-smaller-than-usual-heatwaves-drought-festive-vegetable",
+   "published": "2026-11-28T06:00:34+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Spain to vote in election that could put far right in power for first time since Franco",
+   "summary": "Socialist PM Pedro Sánchez’s high-stakes gamble could end in defeat to a coalition including the far-right Vox Spaniards head to the polls on Sunday to vote in a high-stakes snap g",
+   "link": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
+   "published": "2026-11-28T11:00:39+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "The picture-perfect California beach where visitors keep dying",
+   "summary": "The deaths of four people and the disappearance of another in six months have raised questions about Panther beach and what can be done to keep people safer Panther state beach in ",
+   "link": "https://www.theguardian.com/us-news/2026/nov/28/california-panther-beach-danger",
+   "published": "2026-11-28T12:00:40+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
+   "summary": "MSF and head of WHO denounce attack on Gaza City clinic as Israel claims security guards were members of Hamas Israeli forces have bombed a clinic run by Médecins Sans Frontières i",
+   "link": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
+   "published": "2026-11-28T12:14:49+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Wilson vows to ‘bring back hope’ after historic victory in Vic election – as it happened",
+   "summary": "This blog is now closed. Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat coun",
+   "link": "https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb",
+   "published": "2026-11-28T12:38:46+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Victorian election 2026: Coalition wins majority government as Labor suffers historic defeat",
+   "summary": "Jess Wilson to become state’s first popularly elected female premier as Ben Carroll loses seat in 2026 state election, and Greens and One Nation surge Live votes tracker, map and s",
+   "link": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results",
+   "published": "2026-11-28T13:06:42+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Argentina fails to block oil drilling off Falkland Islands",
+   "summary": "UK government calls on Buenos Aires to end ‘economic pressure’ on islands after international tribunal’s ruling The UK has called on Argentina to stop its economic warfare on the F",
+   "link": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
+   "published": "2026-11-28T13:22:10+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Jess Wilson’s rapid rise is hard to believe – but Victorian Labor’s collapse has been years in the making",
+   "summary": "Labor faces possibility of relegation to crossbench as Coalition claims majority government and Greens celebrate ‘wild’ success Full report: Victorian Coalition wins majority gover",
+   "link": "https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-coalition-rise-victorian-labor-collapse-election-2026-ntwnfb",
+   "published": "2026-11-28T13:31:11+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Police make 33 arrests as part of child sexual abuse inquiry in Southampton",
+   "summary": "One man due to be sentenced in January after pleading guilty to sexually assaulting 17-year-old girl Police investigating claims of widespread sexual abuse of children in Southampt",
+   "link": "https://www.theguardian.com/uk-news/2026/nov/28/child-sexual-abuse-investigation-southampton",
+   "published": "2026-11-28T14:55:46+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Judges ‘should always’ tell jurors to disregard rape myths, new guidance for England and Wales says",
+   "summary": "Update to Crown Court Compendium comes after criticism of defence in Russell Brand’s trial Judges have been told they “should always” inform juries to disregard rape myths in trial",
+   "link": "https://www.theguardian.com/law/2026/nov/28/judges-updated-guidance-rape-myths-jurors-trials",
+   "published": "2026-11-28T16:00:43+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
+   "summary": "As drought worsens, more climate migrants are trekking north – but as US deportations ramp up, rural Guatemalans are running out of options The small plots of farmland in Caparrosa",
+   "link": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
+   "published": "2026-11-28T16:00:44+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Watchdog to investigate police after woman dies in Staffordshire car crash after pursuit",
+   "summary": "Police force reported itself to IOPC after Seat Ibiza involved in collision with Vauxhall Astra in Hednesford Two police forces are being investigated after a 21-year-old woman was",
+   "link": "https://www.theguardian.com/uk-news/2026/nov/28/woman-21-killed-car-crash-staffordshire-police-pursuit",
+   "published": "2026-11-28T16:58:03+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Google told to cease building Belgian datacentre over lack of planning permit",
+   "summary": "Greenpeace report shows US tech firm has continued construction despite a planning appeal being unresolved Belgian authorities have ordered Google to halt construction work on a la",
+   "link": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
+   "published": "2026-11-28T17:09:41+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Counter-terrorism police watching far-right group who pose as security guards",
+   "summary": "Exclusive: Members of British Security UK being monitored after 12 people were arrested over ‘potential serious threat’ to Muslim event Counter-terrorism police are monitoring a fa",
+   "link": "https://www.theguardian.com/uk-news/2026/nov/28/counter-terrorism-police-watching-far-right-group-who-pose-as-security-guards-british-security-uk",
+   "published": "2026-11-28T17:13:13+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
+   "summary": "Francesca Albanese, leading critic of Israeli abuses in Gaza and West Bank, barred on ‘national security grounds’ Costa Rica has barred entry to the UN special rapporteur on the Is",
+   "link": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+   "published": "2026-11-28T18:44:41+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Department for Work and Pensions confirms cyber-attack on its systems",
+   "summary": "Spokesperson says DWP working to understand cause of attack after benefits and pension services taken offline The Department for Work and Pensions has confirmed it was the subject ",
+   "link": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
+   "published": "2026-11-28T20:00:47+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
+   "summary": "Likud leader, who is fighting for political survival, offered to rotate Israeli premiership with main rival The Israeli premiership hopeful Gadi Eisenkot on Saturday invited Benjam",
+   "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+   "published": "2026-11-28T20:04:23+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "School explosion in eastern Afghanistan kills 10 and wounds 110",
+   "summary": "Most victims children after blast outside Asadabad that local official blames on negligence at nearby mining depot An explosion at a primary and middle school in the eastern Afghan",
+   "link": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
+   "published": "2026-11-28T20:40:49+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Myanmar military airstrikes on wedding and market kill at least 30",
+   "summary": "Bombings of Moe Bye wedding venue in north-east and Mrauk-U market in west add to huge toll of brutal civil war At least 30 people were killed in Myanmar military airstrikes on Sat",
+   "link": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
+   "published": "2026-11-28T21:40:35+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+   "summary": "Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rain Rivers overflowed across northern Peru and coastal Ecuador on Satu",
+   "link": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+   "published": "2026-11-28T21:47:53+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Bondi hero Ahmed al-Ahmed awarded highest civilian bravery honour",
+   "summary": "Posthumous awards were also given to Boris and Sofia Gurman and Reuven Morrison, who died while intervening in the attack Get our breaking news email , free app or daily news podca",
+   "link": "https://www.theguardian.com/australia-news/2026/nov/29/bondi-hero-ahmed-al-ahmed-civilian-bravery-award-ntwnfb",
+   "published": "2026-11-28T23:36:34+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks",
+   "summary": "Fire department goes into earthquake mode and deploys teams from 106 stations to examine buildings for damage A magnitude 5 earthquake hit the area of Manhattan Beach, California ,",
+   "link": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
+   "published": "2026-11-29T00:12:00+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Victorian election 2026 live results: Greens leader says ‘historic’ result could make them opposition; Labor brand ‘damaged’ by federal budget, Paterson says",
+   "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone fea",
+   "link": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
+   "published": "2026-11-29T01:36:17+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
+   "summary": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing Taiwan’s ruling party secured its best result in a decade in Saturday’s local electi",
+   "link": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+   "published": "2026-11-29T01:41:18+00:00"
+  },
+  {
+   "outlet": "The Intercept",
+   "headline": "Journalists Could Be Forced to Out Their Sources Unless the Supreme Court Steps In",
+   "summary": "A private citizen subpoenaed a journalist for her sources. If SCOTUS doesn’t take up the case, it will endanger the very nature of investigative reporting. The post Journalists Cou",
+   "link": "https://theintercept.com/2026/11/28/journalist-source-subpoena-herridge/",
+   "published": "2026-11-28T11:12:00+00:00"
   }
  ]
 }
