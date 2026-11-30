@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29T03:44:56.130811+00:00",
+ "built": "2026-11-30T02:42:15.516079+00:00",
  "window_hours": 24,
  "part": "briefing-input-2.json",
  "all_parts": [
@@ -7,10 +7,14 @@
   "briefing-input-2.json"
  ],
  "outlets_here": [
+  "Semafor",
+  "The Dispatch",
+  "The Guardian",
+  "The Intercept",
   "The Jerusalem Post",
   "The Moscow Times"
  ],
- "story_count": 21,
+ "story_count": 58,
  "feeds_with_problems": [
   "https://san.com/feed/: no items (page began: <!doctype html> <html lang=\"en\"> <head> \t<meta charset=\"utf-8\"> \t<meta name=\"vie)",
   "https://www.positive.news/feed/: HTTP 403",
@@ -21,151 +25,410 @@
  ],
  "stories": [
   {
-   "outlet": "The Jerusalem Post",
-   "headline": "Francesca Albanese arrives in Mexico after two nights in Costa Rican Airport following entry ban",
-   "summary": "Albanese, denied entry over what Costa Rica called an \"international alert over links to terrorist acts,\" joined her honorary doctorate ceremony by video.",
-   "link": "https://www.jpost.com/international/article-916364",
-   "published": "2026-11-28T08:13:54+00:00"
+   "outlet": "Semafor",
+   "headline": "Beijing pushes back on Taiwan elections",
+   "summary": "China vowed on Sunday to “firmly crack down ⁠on Taiwan independence separatist forces” and “advance the great cause of national reunification” after Taiwan's ruling Democratic Prog",
+   "link": "https://www.semafor.com/article/11/29/2026/beijing-pushes-back-on-taiwan-elections",
+   "published": "2026-11-29T22:35:44+00:00"
+  },
+  {
+   "outlet": "Semafor",
+   "headline": "Iran’s currency collapses as US sanctions, inflation bite",
+   "summary": "Facing a US blockade, Iran announced new austerity measures including electricity rationing and cuts to food and fuel subsidies.",
+   "link": "https://www.semafor.com/article/11/29/2026/irans-currency-collapses-as-us-sanctions-inflation-bite",
+   "published": "2026-11-29T22:37:05+00:00"
+  },
+  {
+   "outlet": "Semafor",
+   "headline": "Iran accessed Starlink to target US troops: WaPo",
+   "summary": "Iran exploited Elon Musk’s Starlink service to target US troops at the beginning of the war, The Washington Post reported, raising further questions about the satellite constellati",
+   "link": "https://www.semafor.com/article/11/29/2026/iran-exploited-starlink-wapo",
+   "published": "2026-11-29T22:37:13+00:00"
+  },
+  {
+   "outlet": "Semafor",
+   "headline": "AI math, cyber progress raises encryption fears",
+   "summary": "Experts fear that the encryption systems underpinning the digital economy could be the next to fall.",
+   "link": "https://www.semafor.com/article/11/29/2026/ai-math-cyber-progress-raises-encryption-fears",
+   "published": "2026-11-29T22:40:41+00:00"
+  },
+  {
+   "outlet": "Semafor",
+   "headline": "Huang to testify before Congress amid mounting scrutiny",
+   "summary": "Nvidia’s powerful, export-controlled Blackwell chips were traced to a data center in Shanghai, Bloomberg reported, intensifying scrutiny of the US chipmaker ahead of CEO Jensen Hua",
+   "link": "https://www.semafor.com/article/11/29/2026/huang-to-testify-before-congress-amid-mounting-scrutiny",
+   "published": "2026-11-29T22:42:32+00:00"
+  },
+  {
+   "outlet": "Semafor",
+   "headline": "Spain's far right is on track for victory",
+   "summary": "Spain’s right-wing parties were on track to win a majority in the country’s elections Sunday, putting the Spanish far right within reach of governing for the first time since the r",
+   "link": "https://www.semafor.com/article/11/29/2026/spains-far-right-on-track-for-victory",
+   "published": "2026-11-29T22:42:42+00:00"
+  },
+  {
+   "outlet": "The Dispatch",
+   "headline": "Why the New Christian Right Sounds More Like the New Atheists",
+   "summary": "Postliberals say faith and liberalism clash. American history disagrees.",
+   "link": "https://thedispatch.com/newsletter/dispatch-faith/christian-right-new-atheists/",
+   "published": "2026-11-29T12:00:00+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
+   "summary": "The 81-year-old former leader is facing charges at the International Criminal Court related to his ‘war on drugs’, which killed thousands Rodrigo Duterte will on Monday become the ",
+   "link": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
+   "published": "2026-11-29T04:00:04+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Blue Planet fund honouring David Attenborough appears to be cut by £200m",
+   "summary": "Campaigners say drop in climate finance calls into question UK goal of protecting 30% of land and sea by 2030 A fund set up after Sir David Attenborough’s revelations of marine pol",
+   "link": "https://www.theguardian.com/environment/2026/nov/29/blue-planet-fund-honouring-david-attenborough-appears-cut",
+   "published": "2026-11-29T08:00:04+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Mamdani makes strides on criminal justice efforts – after criticism from the left",
+   "summary": "New York City mayor ticks off campaign promises with new plans to close Rikers and disband notorious NYPD unit When New York City’s mayor, Zohran Mamdani, unveiled a plan to close ",
+   "link": "https://www.theguardian.com/us-news/2026/nov/29/mamdani-new-york-criminal-justice-reform",
+   "published": "2026-11-29T13:00:10+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Menopause hormone therapy prescriptions surge 141% as patients face shortages",
+   "summary": "Driven partly by social media and changes to FDA warnings, some patients have struggled to find estrogen patches Prescriptions for menopause hormone treatments have increased by 14",
+   "link": "https://www.theguardian.com/society/2026/nov/29/menopause-hormone-therapy-estrogen-patches-surge-prescription-shortages",
+   "published": "2026-11-29T13:00:11+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Farmers and traditional owners form unlikely alliance to prevent NT becoming datacentre ‘dumping ground’",
+   "summary": "Regional communities fear they will pay the price of urban backlash to datacentres, with proposals including a hyperscale campus south of Katherine Get our daily political email , ",
+   "link": "https://www.theguardian.com/australia-news/2026/nov/30/farmers-traditional-owners-alliance-nt-datacentres-ntwnfb",
+   "published": "2026-11-29T14:00:13+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
+   "summary": "Likud leader Netanyahu, who is fighting for political survival, had offered to rotate top job with main rival Gadi Eisenkot, the former general who hopes to become Israel’s next pr",
+   "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+   "published": "2026-11-29T14:58:55+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
+   "summary": "Huge structure on Pelee Island – a vital stopover for migratory birds – would transmit stock market data fractions of a second faster The acclaimed writer and conservationist Marga",
+   "link": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds",
+   "published": "2026-11-29T15:00:12+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "US travelers face busy airports and foul weather as Thanksgiving weekend ends",
+   "summary": "Officials estimate more than 17 million passengers will have been screened over holiday period affected by the weather The chaotic Thanksgiving travel weekend headed toward a close",
+   "link": "https://www.theguardian.com/us-news/2026/nov/29/thanksgiving-travel-weekend",
+   "published": "2026-11-29T16:39:45+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Beaver releases in England in doubt after two found dead with disease lethal to cattle",
+   "summary": "Farmers call for review of reintroduction programme after bovine TB detected in two wild beavers The release of wild beavers in England may be under threat after two were found dea",
+   "link": "https://www.theguardian.com/world/2026/nov/29/beaver-releases-in-england-in-doubt-after-two-found-dead-with-disease-lethal-to-cattle",
+   "published": "2026-11-29T17:04:41+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Thames Water creditors to offer UK government ‘golden share’ in rescue proposal",
+   "summary": "Exclusive: Enhanced offer from consortium led by group of US hedge funds comes as Burnham mulls options for debt-ridden water firm Creditors to troubled Thames Water are expected t",
+   "link": "https://www.theguardian.com/business/2026/nov/29/thames-water-creditors-offer-uk-government-golden-share-in-rescue-proposal",
+   "published": "2026-11-29T17:18:09+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "The Guardian view on social animals: nature can teach us about life, but not how to live | Editorial",
+   "summary": "New research shows dolphins benefit from friendship just as humans do. We should welcome the realisation that we’re not so special No less an authority than the World Health Organi",
+   "link": "https://www.theguardian.com/commentisfree/2026/nov/29/the-guardian-view-on-social-animals-nature-can-teach-us-about-life-but-not-how-to-live",
+   "published": "2026-11-29T17:25:14+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Democrats to question Jensen Huang on what information he gave Alice Huang",
+   "summary": "Nvidia CEO to appear before House intelligence committee amid concerns China gained access to best US chips US lawmakers will demand that Nvidia CEO Jensen Huang tell them what he ",
+   "link": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
+   "published": "2026-11-29T17:48:30+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Switzerland votes to ease strict restrictions on arms exports",
+   "summary": "Proposal would allow Berne to override strict neutrality laws and sell weapons to 36 western ​countries even if involved in conflicts Swiss voters have decided to ease strict restr",
+   "link": "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports",
+   "published": "2026-11-29T18:02:14+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Ella Baron on Andy Burnham and Rosebank – cartoon",
+   "summary": "Continue reading...",
+   "link": "https://www.theguardian.com/commentisfree/picture/2026/nov/29/ella-baron-andy-burnham-rosebank-cartoon-north-sea-oilfield",
+   "published": "2026-11-29T18:05:26+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Chris Van Hollen says he has ‘north of 15’ votes days before Senate leader election",
+   "summary": "Maryland Democrat needs 28 supporters to defeat Chuck Schumer for Senate majority leader on Tuesday Senator Chris Van Hollen said on Sunday he has “north of 15” votes in his bid to",
+   "link": "https://www.theguardian.com/us-news/2026/nov/29/chris-van-hollen-votes-senate-election",
+   "published": "2026-11-29T18:33:17+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Fresh plagiarism claims made against Jilly Cooper over her bestseller Riders",
+   "summary": "Author’s 1985 book directly borrowed from the memoirs of two champion showjumpers, according to the Observer Jilly Cooper has been accused of further plagiarism, this time in her n",
+   "link": "https://www.theguardian.com/books/2026/nov/29/fresh-plagiarism-claims-made-against-jilly-cooper-over-her-bestseller-riders",
+   "published": "2026-11-29T18:47:11+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "No 10 says it still intends to bring in law to strip Peter Mandelson of peerage",
+   "summary": "Downing Street says it is committed to bill that enables removal of disgraced peers’ titles but declines to say when it will be introduced Downing Street has said it will bring for",
+   "link": "https://www.theguardian.com/politics/2026/nov/29/no-10-change-law-peter-mandelson-peerage",
+   "published": "2026-11-29T19:25:47+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Regulators seize United Fidelity Bank in biggest US bank failure since 2024",
+   "summary": "US treasury division that regulates banks says it was in ‘unsafe or unsound condition to transact business’ Federal regulators seized and shut down United Fidelity Bank, a small re",
+   "link": "https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized",
+   "published": "2026-11-29T20:53:16+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Spain’s rightwing parties win majority, ending Sánchez era",
+   "summary": "Conservative PP and far-right Vox secure enough seats to form government, paving way for most rightwing administration since Franco Triumph of the right in Spain will send shockwav",
+   "link": "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory",
+   "published": "2026-11-29T21:49:11+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Spanish general election 2026: live results",
+   "summary": "Voters in Spain went to the polls on Sunday for a snap general election called by the Socialist prime minister, Pedro Sánchez. Latest reaction and analysis Elections were held on S",
+   "link": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
+   "published": "2026-11-29T22:19:43+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Sánchez says it is a ‘sad night’ for Spain as he concedes defeat to rightwing parties – as it happened",
+   "summary": "PP and Vox clear 176 seats required for majority, ending Sánchez’s eight-year rule as Socialist prime minister Follow official results on our interactive tool in Madrid Meanwhile, ",
+   "link": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
+   "published": "2026-11-29T23:47:35+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Victorian Labor to pay back millions to electoral commission after election disaster: ‘A financial existential crisis’",
+   "summary": "State branch will also lose revenue from MPs with number of seats tumbling from 56 to single digits with 70% of the ballots counted Get our daily political email , free app or dail",
+   "link": "https://www.theguardian.com/australia-news/2026/nov/30/victoria-state-election-2026-labor-alp-pay-back-millions-vec-victorian-electoral-commission",
+   "published": "2026-11-29T23:52:27+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Triumph of the right in Spain will send shockwaves across Europe",
+   "summary": "The defeat of Pedro Sánchez’s Socialist party will embolden conservatives in elections in other EU member states Spain’s rightwing parties win majority, ending Sánchez era People a",
+   "link": "https://www.theguardian.com/world/2026/nov/30/triumph-right-in-spain-shockwaves-europe",
+   "published": "2026-11-30T00:00:22+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Children as young as five to learn digital skills in national curriculum revamp in England",
+   "summary": "Overhaul also gives new priority to vocational and creative subjects to create ‘parity between academic and technical education’ Children as young as five will be taught to create ",
+   "link": "https://www.theguardian.com/education/2026/nov/30/children-as-young-as-five-to-learn-digital-skills-in-national-curriculum-revamp-in-england",
+   "published": "2026-11-30T00:01:22+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Harry Styles fan taken to hospital after fall from balcony at Melbourne concert",
+   "summary": "Woman in a stable condition after she fell several metres at Marvel stadium, with witnesses ‘nearly vomiting and collapsing’ A Harry Styles fan has been hospitalised with multiple ",
+   "link": "https://www.theguardian.com/music/2026/nov/30/harry-styles-fan-hospitalised-balcony-fall-melbourne-concert-marvel-stadium",
+   "published": "2026-11-30T00:17:27+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Beau Lamarre-Condon’s mother visited son in jail more than 80 times and spoke with him ‘in code’, court hears",
+   "summary": "Coleen Lamarre appears in Sydney court accused of perverting the course of justice days after son convicted of murdering Jesse Baird and Luke Davies Get our breaking news email , f",
+   "link": "https://www.theguardian.com/australia-news/2026/nov/30/beau-lamarre-condon-mother-coleen-lamarre-spoke-code-court-hears-ntwnfb",
+   "published": "2026-11-30T00:27:21+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Pauline Hanson names Liberal party defector Colleen Harkin as new One Nation Victoria leader",
+   "summary": "Former Liberal party executive becomes One Nation’s state leader after Warren Pickering failed to win seat of Pakenham at Saturday’s election Live votes tracker, map and seat count",
+   "link": "https://www.theguardian.com/australia-news/2026/nov/30/pauline-hanson-names-liberal-party-defector-colleen-harkin-leader-one-nation-victoria-state-election-politics-ntwnfb",
+   "published": "2026-11-30T00:34:39+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "‘At least give us some evidence’: family heartbroken as Macau jails one of its few major pro-democracy figures",
+   "summary": "EU has condemned jailing of Au Kam San, the first person to be tried under national security laws in the Chinese special administrative region Shortly after the Macau police took h",
+   "link": "https://www.theguardian.com/world/2026/nov/30/au-kam-san-macau-politician-jailed-china",
+   "published": "2026-11-30T01:47:56+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Jess Wilson sworn in as Victoria’s 51st premier after historic election victory",
+   "summary": "Liberal leader becomes state’s first popularly elected female premier, with the Nationals’ Danny O’Brien sworn in as deputy Live votes tracker, map and seat counts Get our daily po",
+   "link": "https://www.theguardian.com/australia-news/2026/nov/30/jess-wilson-sworn-in-premier-victoria-state-election-historic-victory-politics",
+   "published": "2026-11-30T02:06:10+00:00"
+  },
+  {
+   "outlet": "The Intercept",
+   "headline": "From an Incarcerated Writer: Botched Executions Show Journalists Need More Access to Prisons",
+   "summary": "Media bans on press at the White House and Pentagon make headlines. But journalists have less access to prisons than ever. The post From an Incarcerated Writer: Botched Executions ",
+   "link": "https://theintercept.com/2026/11/29/botched-executions-prison-secrecy-journalists/",
+   "published": "2026-11-29T11:15:00+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "As Eisenkot advances toward a coalition, Netanyahu's room to maneuver rapidly shrinks - analysis",
-   "summary": "Eisenkot's progress with the haredim, Liberman, and Golan is fueling pessimism in Likud as Netanyahu's chances of retaining power continue to diminish.",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916374",
-   "published": "2026-11-28T10:59:47+00:00"
+   "headline": "Bennett, Eisenkot make progress in lengthy coalition talks, but fail to reach deal",
+   "summary": "Bennett is reportedly expected to insist on seeing a military conscription framework before signing a final coalition agreement with Eisenkot's bloc.",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916496",
+   "published": "2026-11-29T16:57:32+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Masked extremists attack three electrical workers while repairing pole in West Bank village",
-   "summary": "The IDF condemned the attack, decrying it as “a deliberate and indiscriminate act of violence against innocent individuals” and opening an investigation into the incident.",
-   "link": "https://www.jpost.com/israel-news/article-916379",
-   "published": "2026-11-28T13:37:23+00:00"
+   "headline": "How Eisenkot's potential rise to power could reshape Israel's approach to striking Iran - analysis",
+   "summary": "Like Netanyahu, Eisenkot opposes a deal that merely delays Iran's nuclear threat, but prefers to challenge Washington behind closed doors rather than publicly.",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-916514",
+   "published": "2026-11-29T19:20:42+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Pompeo predicts US blockade will push Iran to escalate, reigniting Israel, US strikes on regime",
-   "summary": "Pompeo said the US should hit Iran's industrial base, missiles, and drones and \"go after the next set of leaders\" to end the war.",
-   "link": "https://www.jpost.com/american-politics/article-916380",
-   "published": "2026-11-28T14:36:01+00:00"
+   "headline": "Without a broad coalition, Eisenkot risks plunging Israel back into 'War of the Jews' - analysis",
+   "summary": "Whichever way Yashar head Gadi Eisenkot turns, there will be those ready to question his government’s legitimacy and exploit any weakness to bring it down.",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916517",
+   "published": "2026-11-29T19:55:27+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "IDF on high alert for potential Iranian surprise attack, strengthening coordination with US",
-   "summary": "The IDF is maintaining heightened readiness and close coordination with CENTCOM amid concerns Iran could launch a surprise attack on Israel or US assets.",
-   "link": "https://www.jpost.com/israel-news/defense-news/article-916381",
-   "published": "2026-11-28T14:41:21+00:00"
+   "headline": "Spain after Sánchez: What does People's Party leader Feijóo think about Israel? - explainer",
+   "summary": "Under Sánchez, Spain has recognized Palestinian statehood, imposed an arms embargo on Israel, and repeatedly accused the Jewish state of committing genocide in Gaza.",
+   "link": "https://www.jpost.com/international/article-916518",
+   "published": "2026-11-29T20:29:53+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Katz orders IDF to adopt neighborhood evacuations as permanent anti-terror tool",
-   "summary": "Shin Bet officials submitted an assessment stating that taking control of the Palestinian neighborhoods, even if for short periods of time, aided in intelligence gathering and crea",
-   "link": "https://www.jpost.com/israel-news/article-916387",
-   "published": "2026-11-28T18:22:49+00:00"
+   "headline": "Israel Police detain, deport dozens of foreign nationals who illegally entered Jericho",
+   "summary": "One of the foreign nationals was affiliated with anti-Israel organizations and operated to bring foreigners to the West Bank with “the aim of provoking confrontations.\"",
+   "link": "https://www.jpost.com/israel-news/article-916519",
+   "published": "2026-11-29T21:25:18+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Netanyahu agrees to serve under Eisenkot as alternate prime minister in proposed unity deal",
-   "summary": "Netanyahu said he was willing to let Gadi Eisenkot serve as prime minister first in a proposed unity government, with the prime minister taking the role of alternate PM.",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916389",
-   "published": "2026-11-28T18:23:20+00:00"
+   "headline": "SpaceX says Washington Post report that Iran used Starlink to attack US forces is 'patently false'",
+   "summary": "The Washington Post reported that SpaceX CEO Elon Musk became enraged upon learning of two unauthorized uses of Starlink that his team concluded were related to Iran's efforts agai",
+   "link": "https://www.jpost.com/international/article-916522",
+   "published": "2026-11-29T21:31:35+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Yisrael Beytenu MK Sharon Sharabi rules out joining Ra’am-backed minority government",
-   "summary": "\"If a government is established through Ra’am’s abstention, facilitation, or support, I oppose it and will not be part of it. Period,\" Yisrael Beytenu MK Sharabi said.",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916391",
-   "published": "2026-11-28T19:20:59+00:00"
+   "headline": "Israel's Security Cabinet approves International Stabilization Force to enter Gaza, disarm Hamas",
+   "summary": "The Security Cabinet emphasized that reconstruction efforts can not begin until after Hamas is disarmed and Gaza is demilitarized.",
+   "link": "https://www.jpost.com/israel-news/article-916523",
+   "published": "2026-11-29T22:05:53+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Ukraine used Israeli technology for major attack on Russia amid Starlink speed limit - report",
-   "summary": "The Ukrainian military is being forced to consider alternative satellite communications networks as Elon Musk's Starshield has imposed speed limits on the service.",
-   "link": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-916388",
-   "published": "2026-11-28T19:41:57+00:00"
+   "headline": "Israel tops Netherlands in hoops qualifying",
+   "summary": "Levi, the game’s MVP, was elated after the contest, looking ahead to the next contest against Latvia.",
+   "link": "https://www.jpost.com/israel-news/sports/article-916525",
+   "published": "2026-11-29T22:13:14+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Ra'am chairman Abbas calls Hamas a terrorist organization, says position has 'always been clear'",
-   "summary": "People \"will find things to always marginalize us, to delegitimize Arab citizens and their representatives,\" Abbas said. If it is not about Hamas, he said, then it will be about so",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916396",
-   "published": "2026-11-28T21:34:51+00:00"
+   "headline": "Nikki Haley urges Trump to end Iran war through economic pressure, abandon negotiations",
+   "summary": "“They’re running out of money. They are running out of time. They know they’re desperate. We need to make sure we finish this and end this war once and for all,\" Haley told NBC.",
+   "link": "https://www.jpost.com/middle-east/article-916524",
+   "published": "2026-11-29T22:31:40+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Humanity's greatest threat isn't AI - it's our own moral decline - opinion",
-   "summary": "Humanity is on a path of undermining its own safety, and even survival, as we continue to overcompensate for evil. And that’s exactly what’s happening.",
-   "link": "https://www.jpost.com/opinion/article-915771",
-   "published": "2026-11-28T22:02:27+00:00"
+   "headline": "Spain's PP wins election, may bring far right into government for first time since Franco",
+   "summary": "Prime Minister Pedro Sanchez, who has governed with fragile minority coalitions since 2018, said in a speech he had called PP leader Alberto Nuñez Feijoo to congratulate him.",
+   "link": "https://www.jpost.com/international/article-916528",
+   "published": "2026-11-29T22:57:09+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Netanyahu’s rotation offer forces Eisenkot, Bennett into a high-stakes choice - analysis",
-   "summary": "Netanyahu’s offer to serve second in a rotation forces Eisenkot to choose between a unity government with Likud or making steep draft concessions to haredi parties, risking Bennett",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916401",
-   "published": "2026-11-28T22:55:22+00:00"
+   "headline": "IDF, Shin Bet kill three Hamas terrorists involved in advancing terror plots in Gaza",
+   "summary": "The terrorists targeted were identified as Osama Musa Hamad Mashouqi, Ismail Hamad Ismail Abu Jazar, and Imad al-Din Mahmoud Ismail Abu Jazar.",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-916526",
+   "published": "2026-11-29T23:26:10+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Iran used Musk’s Starlink to support attacks on US forces at start of war - report",
-   "summary": "A classified war update reportedly delivered to Defense Secretary Pete Hegseth over the summer described Iran’s use of the service for command and control and to oversee attack dro",
-   "link": "https://www.jpost.com/middle-east/iran-news/article-916402",
-   "published": "2026-11-28T23:31:57+00:00"
+   "headline": "El Al makes history with first nonstop Israel-Argentina flight, its longest-ever commercial route",
+   "summary": "The inaugural flight to Buenos Aires marks a significant step in strengthening bilateral ties between Israel and Argentina, boosting tourism, trade, and investment.",
+   "link": "https://www.jpost.com/business-and-innovation/article-916531",
+   "published": "2026-11-29T23:35:58+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "How Israel can balance a final US aid pact with domestic weapons independence - opinion",
-   "summary": "In my view, Israel should not manufacture its own advanced fighter jets, helicopters, or aerial refueling aircraft, even though Israel Aerospace Industries has the capability to.",
-   "link": "https://www.jpost.com/opinion/article-916403",
-   "published": "2026-11-28T23:58:03+00:00"
+   "headline": "Trump says Iranian use of Starlink in attacks on US forces was 'possible'",
+   "summary": "The president didn’t confirm a report that Iran used the satellite internet service early in the war. SpaceX denied it and demanded that the report be retracted.",
+   "link": "https://www.jpost.com/international/article-916533",
+   "published": "2026-11-29T23:54:28+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "A Thanksgiving kaleidoscope: Seeing Israel’s struggles through the lens of Jewish history - opinion",
-   "summary": "The different colors of Israeli society may clash and compete, but together they form the remarkable picture of a people reunited after centuries of separation.",
-   "link": "https://www.jpost.com/opinion/article-916259",
-   "published": "2026-11-29T00:54:35+00:00"
+   "headline": "Police chief's Interpol trip aims to block arrest warrants against Ben-Gvir, Israeli officials",
+   "summary": "Israel Police Commissioner Levy is set to travel to Hong Kong on Sunday despite National Security Minister Itamar Ben-Gvir's opposition, citing concerns about efforts to target Isr",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916535",
+   "published": "2026-11-30T00:25:50+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "We cannot understand our Jewish identity without knowing Tanach - opinion",
-   "summary": "Knowing the Talmud is not enough. Jewish students must also know the biblical stories that shaped their people and their connection to Israel.",
-   "link": "https://www.jpost.com/opinion/article-916091",
-   "published": "2026-11-29T00:56:20+00:00"
+   "headline": "BoP officials tell ‘Post’ Israel’s Gaza decision is a ‘turning point’ ahead of Trump briefing",
+   "summary": "Kushner, Witkoff, Mladenov, and Blair are due to brief Trump at the White House on Monday after Israel approved a pilot deployment of an international force tasked with disarming H",
+   "link": "https://www.jpost.com/international/article-916536",
+   "published": "2026-11-30T00:38:08+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Israel Police chief Danny Levy to attend Interpol assembly despite Ben-Gvir’s objections",
-   "summary": "Danny Levy said he would fly to Hong Kong after Itamar Ben-Gvir told Interpol officials he had not approved the trip and that Levy would not represent Israel at the assembly.",
-   "link": "https://www.jpost.com/israel-news/article-916406",
-   "published": "2026-11-29T02:04:03+00:00"
+   "headline": "UK man jailed for 32 months over threats to Israeli embassy in London, vowed to 'kill' Israelis",
+   "summary": "Nick James Daly, 30, pleaded guilty to seven counts of sending offensive messages; the judge rejected a suspended sentence and barred him from coming within 500 meters of the embas",
+   "link": "https://www.jpost.com/diaspora/antisemitism/article-916537",
+   "published": "2026-11-30T01:08:27+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Israeli tourist deported from Thailand after 14-hour detention at Bangkok airport",
-   "summary": "An Israeli backpacker says he was detained for 14 hours without food or water at Bangkok's airport and forced to buy a flight home after arriving without a full month of hotel book",
-   "link": "https://www.jpost.com/diaspora/antisemitism/article-916408",
-   "published": "2026-11-29T02:45:26+00:00"
+   "headline": "Nearly half of Poles favor cutting ties with Moscow after repeated Russian airspace violations",
+   "summary": "A survey conducted by Polish newspaper Rzeczpospolita found that 47.4% of respondents said they would support Warsaw ending diplomatic relations with Moscow.",
+   "link": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-916532",
+   "published": "2026-11-30T01:27:34+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "IDF combat troop shortage is Israel’s most urgent military challenge, former commander says",
-   "summary": "Avman said the IDF’s most urgent problem is a shortage of combat soldiers and that a shift by haredi rabbinic leaders would do little to ease it in the near term.",
-   "link": "https://www.jpost.com/israel-news/defense-news/article-916409",
-   "published": "2026-11-29T04:03:59+00:00"
+   "headline": "Iran's Ghalibaf claims victory over Israel, US, warns Tehran ready for another war",
+   "summary": "Ghalibaf made the comments while hosting over 50 Iranian news outlet managing editors at an event commemorating both the death of Ayatollah Seyyed Hassan Modarres and the country's",
+   "link": "https://www.jpost.com/middle-east/iran-news/article-916530",
+   "published": "2026-11-30T01:28:17+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "China warns 'reunification' cannot be stopped following Taiwan's local elections",
-   "summary": "China views democratically governed Taiwan as its own territory and has never renounced the use of force to bring Taiwan under its control. Taiwan's government rejects Beijing's te",
-   "link": "https://www.jpost.com/international/article-916411",
-   "published": "2026-11-29T04:37:09+00:00"
+   "headline": "Jaffa’s Na Laga’at festival marks 20 years with films celebrating artists with disabilities",
+   "summary": "The Na Laga’at festival runs December 1-5 and marks 20 years since the nonprofit arts center opened at the port.",
+   "link": "https://www.jpost.com/israel-news/culture/article-916540",
+   "published": "2026-11-30T01:35:05+00:00"
+  },
+  {
+   "outlet": "The Jerusalem Post",
+   "headline": "Thousands of Jewish singles set to join global Hanukkah speed-dating event",
+   "summary": "The global initiative, which brings together more than 120 Jewish organizations, will feature two sessions across different time zones, each beginning at 9 p.m. local time.",
+   "link": "https://www.jpost.com/diaspora/article-916539",
+   "published": "2026-11-30T01:41:07+00:00"
   },
   {
    "outlet": "The Moscow Times",
-   "headline": "Russian Army Intercepts Over 1.2K Ukrainian Drones in Latest Nighttime Air Barrage",
-   "summary": "Regional authorities said at least three people were killed in strikes across the country over the past day.",
-   "link": "https://www.themoscowtimes.com/2026/11/28/russian-army-intercepts-over-1-2k-ukrainian-drones-in-latest-nighttime-air-a812401",
-   "published": "2026-11-28T09:21:07+00:00"
+   "headline": "Ukraine Claims Strike on Chemical Plant in Samara Region",
+   "summary": "Meanwhile, Kremlin-appointed authorities reported 2 deaths from Ukrainian attacks in Luhansk and the Russian military said it captured a Dnipropetrovsk region village.",
+   "link": "https://www.themoscowtimes.com/2026/11/29/ukraine-claims-strike-on-chemical-plant-in-samara-region-a812403",
+   "published": "2026-11-29T12:54:46+00:00"
   }
  ]
 }
