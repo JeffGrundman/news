@@ -1,5 +1,5 @@
 {
- "built": "2026-12-01T09:55:50.679454+00:00",
+ "built": "2026-12-01T11:46:29.204884+00:00",
  "window_hours": 24,
  "part": "briefing-input-2.json",
  "all_parts": [
@@ -13,6 +13,7 @@
   "Foreign Policy",
   "Fortune",
   "Good Good Good",
+  "Good News Network",
   "Inside Climate News",
   "KFF Health News",
   "National Review",
@@ -22,11 +23,9 @@
   "Politico Europe",
   "ProPublica",
   "Reason",
-  "Rest of World",
-  "Science News",
-  "Semafor"
+  "Science News"
  ],
- "story_count": 136,
+ "story_count": 128,
  "feeds_with_problems": [
   "https://san.com/feed/: no items (page began: <!doctype html> <html lang=\"en\"> <head> \t<meta charset=\"utf-8\"> \t<meta name=\"vie)",
   "https://www.positive.news/feed/: HTTP 403",
@@ -143,13 +142,6 @@
   },
   {
    "outlet": "DW News",
-   "headline": "North Korea's Kim Jong Un arrives in China",
-   "summary": "Kim's armored train pulled into Beijing Railway Station. The North Korean leader is expected to meet Chinese President Xi Jinping during the state visit.",
-   "link": "https://www.dw.com/en/north-korea-s-kim-jong-un-arrives-in-china/a-80103010?maca=en-rss-en-all-1573-rdf",
-   "published": "2026-12-01T06:49:00+00:00"
-  },
-  {
-   "outlet": "DW News",
    "headline": "India news: Bill to redraw electoral map goes to vote",
    "summary": "With Parliament set to debate the delimitation bill, Opposition leader Rahul Gandhi has urged lawmakers to show political courage. DW has more.",
    "link": "https://www.dw.com/en/india-news-bill-to-redraw-electoral-map-goes-to-vote/live-80103006?maca=en-rss-en-all-1573-rdf",
@@ -158,7 +150,7 @@
   {
    "outlet": "DW News",
    "headline": "Canada: AI-linked cyberattacks target government networks",
-   "summary": "Ottawa confirmed \"unauthorized activity\" in government networks linked to \"cyber threat actors using AI-enabled tools,\" forcing a temporary shutdown of an export permit platform.",
+   "summary": "Ottawa said \"unauthorized activity\" in government networks appeared to be linked to \"cyber threat actors using AI-enabled tools.\" An export permit platform was temporarily shut dow",
    "link": "https://www.dw.com/en/canada-ai-linked-cyberattacks-target-government-networks/a-80103032?maca=en-rss-en-all-1573-rdf",
    "published": "2026-12-01T07:34:00+00:00"
   },
@@ -172,16 +164,44 @@
   {
    "outlet": "DW News",
    "headline": "China extends visa-free policy for 49 countries, including Germany",
-   "summary": "Passport holders from many countries can still visit China for up to 30 days without a visa until the end of next year.",
+   "summary": "Passport holders from many countries can still visit China for up to 30 days without a visa until the end of 2028.",
    "link": "https://www.dw.com/en/china-extends-visa-free-policy-for-49-countries-including-germany/a-80103191?maca=en-rss-en-all-1573-rdf",
    "published": "2026-12-01T08:29:00+00:00"
   },
   {
    "outlet": "DW News",
-   "headline": "US auto company Ford to end vehicle production in German city of Cologne, reports say",
-   "summary": "About 2,500 jobs in Cologne would be impacted by the decision.",
-   "link": "https://www.dw.com/en/us-auto-company-ford-to-end-vehicle-production-in-german-city-of-cologne-reports-say/a-80104444?maca=en-rss-en-all-1573-rdf",
-   "published": "2026-12-01T09:51:00+00:00"
+   "headline": "Israeli settlers who set fire to West Bank churches condemned as 'terrorists'",
+   "summary": "Religious and state officials confirmed the attacks, promising swift justice for the perpetrators. There has been an increase in Israeli settler violence in the occupied West Bank ",
+   "link": "https://www.dw.com/en/israeli-settlers-who-set-fire-to-west-bank-churches-condemned-as-terrorists/a-80103722?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-01T09:54:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "Germany news: Majority opposes ban on selling sex",
+   "summary": "Amid debate on prostitution law reform, a poll shows most oppose the Nordic model banning the purchase of sex services. But a clear majority wants private fireworks forbidden. DW h",
+   "link": "https://www.dw.com/en/germany-news-majority-opposes-ban-on-selling-sex/live-80103584?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-01T10:07:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "US green energy booms, defying Trump rollbacks",
+   "summary": "Despite the Trump administration's efforts to wind back solar and wind energy, an oil crisis and rush to cash in on tax credits have helped renewables outpace fossil fuels — for no",
+   "link": "https://www.dw.com/en/us-green-energy-booms-defying-trump-rollbacks/a-79998622?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-01T10:41:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "Germany: Ford to end Cologne vehicle production",
+   "summary": "About 2,300 jobs in the German city of Cologne would be impacted by the decision. The move is the latest setback for Germany's beleaguered auto sector.",
+   "link": "https://www.dw.com/en/germany-ford-to-end-cologne-vehicle-production/a-80104444?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-01T11:03:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "North Korea's Kim Jong Un arrives in China",
+   "summary": "Kim's armored train pulled into Beijing Railway Station. The North Korean leader is expected to meet Chinese President Xi Jinping during the state visit.",
+   "link": "https://www.dw.com/en/north-korea-s-kim-jong-un-arrives-in-china/a-80103010?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-01T11:22:00+00:00"
   },
   {
    "outlet": "FactCheck.org",
@@ -234,24 +254,73 @@
   },
   {
    "outlet": "Fortune",
-   "headline": "Berkshire Hathaway has paid $930 million for just 4% of Bending Spoons—its CEO shares the ‘honesty’ lesson he’s already learned from Warren Buffett",
-   "summary": "Bending Spoons CEO Luca Ferrari says he’s emulated Berkshire Hathaway’s “forever ownership” business philosophy and Warren Buffett’s caution with trends.",
-   "link": "https://fortune.com/2026/11/30/berkshire-hathaway-paid-930-million-just-4-of-bending-spoons-ceo-luca-ferrari-shares-honesty-lesson-learned-from-warren-buffett/",
-   "published": "2026-11-30T16:19:31+00:00"
+   "headline": "A voiceover artist earns nearly $5K a month renting her voice to AI companies. It took one day of recording and is ‘fully passive’",
+   "summary": "As AI steals jobs, one voice over artist has found a way to get paid by the machine that's coming for her work: 'The AI taketh and the AI giveth' she says",
+   "link": "https://fortune.com/2026/12/01/voiceover-artist-making-nearly-5k-a-month-renting-out-her-voice-to-ai-companies-fully-passive-side-hustle/",
+   "published": "2026-12-01T07:59:00+00:00"
   },
   {
    "outlet": "Fortune",
-   "headline": "Wall Street’s Black Friday rally was its third best since 1950. The two bigger ones came in 1971 and right before the Great Recession in 2007",
-   "summary": "The S&P 500 jumped 1.6% a week after falling into a correction, as shoppers spent a record $13.1 billion online this weekend.",
-   "link": "https://fortune.com/2026/11/30/black-friday-stock-market-rally-third-best-since-1950-2007-1971-recessions/",
-   "published": "2026-11-30T21:56:31+00:00"
+   "headline": "Nvidia’s $25 million ballroom gift and chips in China: Jensen Huang faces 2 days of questioning in Congress",
+   "summary": "Huang sits for a closed-door House interview Tuesday and testifies publicly before the Senate Thursday. Khanna wants to know what he knew about Kang Wei.",
+   "link": "https://fortune.com/2026/12/01/jensen-huang-congress-hearings-lawmakers-questions/",
+   "published": "2026-12-01T07:59:00+00:00"
   },
   {
    "outlet": "Fortune",
-   "headline": "Hong Kong is still ‘catching up’ to the U.S. on commercializing university research, says one of the city’s top medical professors",
-   "summary": "\"If you're a young professor trying to seek money from investors in Hong Kong, it's generally difficult,\" Philip Chiu says.",
-   "link": "https://fortune.com/2026/12/01/cornerstone-medtronic-deal-surgical-robots/",
-   "published": "2026-12-01T05:30:00+00:00"
+   "headline": "What 16 years of mountain rescue missions taught GoFundMe’s CEO about leadership",
+   "summary": "Tim Cadogan has abandoned dinners, walked out of concerts, and braved ice storms to help stranded strangers.",
+   "link": "https://fortune.com/2026/12/01/gofundme-ceo-tim-cadogan-mountain-rescue-leadership-lessons/",
+   "published": "2026-12-01T08:00:00+00:00"
+  },
+  {
+   "outlet": "Fortune",
+   "headline": "‘I went and made my own line’: Rihanna says a ‘very big lingerie company’ rejected her. She went on to build a billion-dollar brand instead",
+   "summary": "Rihanna told Barbados's prime minister she \"went and made my own line.\" Savage X Fenty hit a $1 billion valuation in under three years.",
+   "link": "https://fortune.com/2026/12/01/rihanna-lingerie-company-clothing-billion-dollar-brand/",
+   "published": "2026-12-01T08:00:00+00:00"
+  },
+  {
+   "outlet": "Fortune",
+   "headline": "A $4 trillion SpaceX-Tesla merger looms—with choreography to sidestep Elon Musk’s influence",
+   "summary": "Tesla shareholders would reportedly need a premium of about 20% to approve a deal that two board committees are hashing out.",
+   "link": "https://fortune.com/2026/12/01/tesla-spacex-merger-elon-musk-premium/",
+   "published": "2026-12-01T08:00:00+00:00"
+  },
+  {
+   "outlet": "Fortune",
+   "headline": "Palm Beach’s ultrarich want ‘ease of living’ now—so a luxury-hotel billionaire is building the island’s first new condos in 20 years",
+   "summary": "OKO Group and Cain are launching sales at OLIN Palm Beach, 32 oceanfront homes starting at $15 million.",
+   "link": "https://fortune.com/2026/12/01/olin-palm-beach-first-new-condos-20-years-billionaire-vlad-doronin-aman/",
+   "published": "2026-12-01T08:01:00+00:00"
+  },
+  {
+   "outlet": "Fortune",
+   "headline": "Expert on the outages at Microsoft, the FAA, and Chase: ‘I do not think this is simply a coincidence’",
+   "summary": "Microsoft, the FAA, JPMorgan Chase, United, the NSA, Apple, and Marriott all stumbled between Nov. 12 and 17. Experts say AI is finding flaws faster than old systems can be safely ",
+   "link": "https://fortune.com/2026/12/01/us-system-outages-microsoft-faa-chase-nsa-ai-patching/",
+   "published": "2026-12-01T08:01:00+00:00"
+  },
+  {
+   "outlet": "Fortune",
+   "headline": "Michael Dell put $250 in 25 million kids’ Trump accounts. More than 90% of parents haven’t claimed it",
+   "summary": "Elon Musk, Michael Dell, and Ray Dalio have all contributed to the Trump Account rollout.",
+   "link": "https://fortune.com/2026/12/01/michael-dell-250-25-million-kids-trump-accounts-90-parents-claim/",
+   "published": "2026-12-01T08:03:00+00:00"
+  },
+  {
+   "outlet": "Fortune",
+   "headline": "Even with aid, community college now costs $16K a year. A $15M MacKenzie Scott gift is changing the math for one school’s students",
+   "summary": "Walla Walla Community College is using the billionaire philanthropist’s no-strings gift to cover what financial aid doesn't, even as state budget pressure builds.",
+   "link": "https://fortune.com/2026/12/01/higher-ed-so-expensive-even-community-college-averages-16k-a-year-15m-mackenzie-scott-gift-helping-one-schools-students/",
+   "published": "2026-12-01T09:41:00+00:00"
+  },
+  {
+   "outlet": "Fortune",
+   "headline": "The CEO running Ben & Jerry’s while its cofounder campaigns against the owner",
+   "summary": "Also: All the news and watercooler chat from Fortune.",
+   "link": "https://fortune.com/2026/12/01/ben-jerrys-ceo-jochanan-senf-cofounder-cohen-campaign-owner-magnum/",
+   "published": "2026-12-01T10:40:51+00:00"
   },
   {
    "outlet": "Good Good Good",
@@ -261,11 +330,39 @@
    "published": "2026-11-30T22:20:00+00:00"
   },
   {
-   "outlet": "Inside Climate News",
-   "headline": "Damaging Rains in Florida Cap One of the Quietest Hurricane Seasons on Record",
-   "summary": "Damaging back-to-back rain events that swamped Florida this month coincided with the end of one of the quietest hurricane seasons on record, with only one storm, Isaias, reaching h",
-   "link": "https://insideclimatenews.org/news/30112026/florida-quiet-hurricane-season/",
-   "published": "2026-11-30T10:00:00+00:00"
+   "outlet": "Good News Network",
+   "headline": "Hotel Redevelopment Will Spare Iconic Power Plant on Niagara Falls from Decay",
+   "summary": "A historic Niagara Falls power station is set to be spared from decay and turned into a luxury hotel with dramatic views of the falls just a few hundred yards away. It’s the latest",
+   "link": "https://www.goodnewsnetwork.org/historic-niagara-falls-power-station-begins-transformation-into-stunning-hotel-and-gallery/",
+   "published": "2026-11-30T12:30:59+00:00"
+  },
+  {
+   "outlet": "Good News Network",
+   "headline": "‘Rubik’s Cube Molecule’ Promises Shapeshifting Semiconductors for Biotechnology",
+   "summary": "In a potential eureka moment, Canadian scientists have identified a molecule that is both good at conducting electricity and flexible enough to bend like natural tissues. The resul",
+   "link": "https://www.goodnewsnetwork.org/rubiks-cube-molecule-puts-the-stretch-into-next-gen-semiconductors/",
+   "published": "2026-11-30T14:00:20+00:00"
+  },
+  {
+   "outlet": "Good News Network",
+   "headline": "London Cabbies Volunteer to Take Sick Children on Tour of the City’s Christmas Lights",
+   "summary": "For just a few hours, 28 London black cabs were transformed into festive sleighs as the drivers took sick children around the city to see its famous Christmas lights. Taxi drivers ",
+   "link": "https://www.goodnewsnetwork.org/london-cabbies-volunteer-to-take-sick-children-on-tour-of-the-citys-christmas-lights/",
+   "published": "2026-11-30T16:30:27+00:00"
+  },
+  {
+   "outlet": "Good News Network",
+   "headline": "Service Dog Receives ‘Dogtorate,’ for Helping Owner Through University",
+   "summary": "When Dr. Jan Hanson walked across the stage to receive her Doctorate in Education from York St John University, her assistance dog McGee walked beside her—wearing a matching navy a",
+   "link": "https://www.goodnewsnetwork.org/assistance-dog-receives-dogtorate/",
+   "published": "2026-11-30T19:16:36+00:00"
+  },
+  {
+   "outlet": "Good News Network",
+   "headline": "Good News in History, December 1",
+   "summary": "71 years ago today, the seamstress Rosa Parks refused to obey an order from a bus driver to give up her seat to a white man and was arrested for violating Montgomery, Alabama’s rac",
+   "link": "https://www.goodnewsnetwork.org/events061201/",
+   "published": "2026-12-01T08:00:00+00:00"
   },
   {
    "outlet": "Inside Climate News",
@@ -275,53 +372,39 @@
    "published": "2026-11-30T23:40:32+00:00"
   },
   {
-   "outlet": "KFF Health News",
-   "headline": "Doctors Struggle To Save Babies After Parents Refuse Vitamin K",
-   "summary": "Doctors are fighting an uphill battle against disinformation about routine vitamin K shots given to newborn babies to spare them a rare but devastating bleeding disorder. In one Mi",
-   "link": "https://kffhealthnews.org/public-health/doctors-struggle-to-save-babies-from-bleeding-out-after-parents-refuse-vitamin-k/",
-   "published": "2026-11-30T10:00:00+00:00"
+   "outlet": "Inside Climate News",
+   "headline": "A Lack of Data on Rusting Rivers Means We Don’t Know the Risk to Fish",
+   "summary": "On her very first day of fieldwork for her doctorate, biogeochemist and graduate student Taylor Evinger was already in a helicopter, flying from her team’s base camp in Kotzebue, A",
+   "link": "https://insideclimatenews.org/news/01122026/alaska-rivers-climate-threats/",
+   "published": "2026-12-01T09:50:00+00:00"
+  },
+  {
+   "outlet": "Inside Climate News",
+   "headline": "EPA Won’t Tell North Carolina What It Knows About a Chemical Polluting Drinking Water in the State",
+   "summary": "GARLAND, N.C.—As the crow flies, Wendy Graczyk lives 23 miles east of a Chemours chemical plant, seemingly far enough to avoid the toxic PFAS compounds that have streamed from the ",
+   "link": "https://insideclimatenews.org/news/01122026/epa-north-carolina-drinking-water-pollution-forever-chemicals/",
+   "published": "2026-12-01T09:55:00+00:00"
+  },
+  {
+   "outlet": "Inside Climate News",
+   "headline": "A Dam Outside Birmingham Could Collapse, Experts Have Said. Hundreds of People Are at Risk.",
+   "summary": "The Dam Next Door: First in a series about structural stability and safety issues at the Lake Purdy Dam in Jefferson County, Alabama. This is how the experts said the dam could fai",
+   "link": "https://insideclimatenews.org/news/01122026/alabama-lake-purdy-dam-failure-risk/",
+   "published": "2026-12-01T10:00:00+00:00"
   },
   {
    "outlet": "KFF Health News",
-   "headline": "A Little Extra Weight May Benefit Older People",
-   "summary": "Even in the age of obesity drugs, researchers say many seniors don’t need to shed pounds.",
-   "link": "https://kffhealthnews.org/aging/bmi-older-adults-extra-weight-longevity-obesity-paradox-new-old-age/",
-   "published": "2026-11-30T10:00:00+00:00"
+   "headline": "ICE Detention of Parents Threatens Health of Their Children With Disabilities",
+   "summary": "Parents detained by Immigration and Customs Enforcement have been separated from children with chronic health conditions who rely on them for care. Medical providers say that these",
+   "link": "https://kffhealthnews.org/mental-health/disabled-disabilities-children-health-impacts-immigrant-parents-detention-ice/",
+   "published": "2026-12-01T10:00:00+00:00"
   },
   {
    "outlet": "KFF Health News",
-   "headline": "He Thought It Was a $49 Video Health Consult. Why Did It Cost So Much More?",
-   "summary": "Hoping for a quick and inexpensive chat to ease his worries, a Texas man booked a video appointment through Amazon One Medical. But he was confused when the appointment cost him mo",
-   "link": "https://kffhealthnews.org/health-care-costs/telehealth-amazon-one-medical-texas-bill-of-the-month-november-2026/",
-   "published": "2026-11-30T10:00:00+00:00"
-  },
-  {
-   "outlet": "National Review",
-   "headline": "Governor Casey’s Abortion Warning That Democrats Ignored",
-   "summary": "The Pennsylvania governor was prophetic about the extremist road his party would take on abortion.",
-   "link": "https://www.nationalreview.com/article/governor-casey-s-abortion-warning-that-democrats-ignored",
-   "published": "2026-11-30T11:00:00+00:00"
-  },
-  {
-   "outlet": "National Review",
-   "headline": "A Ban on Drug Ads Is Bad for Your Health",
-   "summary": "Health care is too important not to have robust competition and patient choice, including for prescription drugs.",
-   "link": "https://www.nationalreview.com/article/a-ban-on-drug-ads-is-bad-for-your-health",
-   "published": "2026-11-30T11:00:00+00:00"
-  },
-  {
-   "outlet": "National Review",
-   "headline": "Xi Jinping’s Succession Conundrum",
-   "summary": "The downfall of one of China’s most promising political figures illustrates an enduring dilemma of dictatorship.",
-   "link": "https://www.nationalreview.com/article/xi-jinping-s-succession-conundrum",
-   "published": "2026-11-30T11:00:00+00:00"
-  },
-  {
-   "outlet": "National Review",
-   "headline": "Mamdani vs. Amazon",
-   "summary": "The New York mayor unconvincingly denies that raising the online retailer’s costs will increase its prices.",
-   "link": "https://www.nationalreview.com/article/mamdani-vs-amazon",
-   "published": "2026-11-30T11:00:00+00:00"
+   "headline": "The Calculated Risk of Going Without Health Insurance",
+   "summary": "Weighing the cost of health coverage against the risk of going without it? Here’s what to consider before making that call.",
+   "link": "https://kffhealthnews.org/insurance/healthq-cost-vs-risk-of-going-without-health-insurance/",
+   "published": "2026-12-01T10:00:00+00:00"
   },
   {
    "outlet": "National Review",
@@ -345,11 +428,18 @@
    "published": "2026-11-30T21:59:07+00:00"
   },
   {
-   "outlet": "NPR",
-   "headline": "Can Duterte's 'drug war' trial restore faith in international justice?",
-   "summary": "Former Philippine President Rodrigo Duterte's trial at the International Criminal Court begins Monday. He is accused of crimes against humanity in connection with his years-long wa",
-   "link": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
-   "published": "2026-11-30T10:00:00+00:00"
+   "outlet": "National Review",
+   "headline": "Farewell to the Department of Education, a 50-Year Failure",
+   "summary": "The department is moving, downsizing, and fading — the closest we’ve ever been to fulfilling a perennial Republican promise.",
+   "link": "https://www.nationalreview.com/article/farewell-to-the-department-of-education-a-50-year-failure",
+   "published": "2026-12-01T11:00:00+00:00"
+  },
+  {
+   "outlet": "National Review",
+   "headline": "Why Gridlock Is Deadly",
+   "summary": "Our adversaries are primed to exploit Washington’s dysfunction. Three steps are necessary to preserve American defense and deterrence.",
+   "link": "https://www.nationalreview.com/article/why-gridlock-is-deadly",
+   "published": "2026-12-01T11:00:00+00:00"
   },
   {
    "outlet": "NPR",
@@ -402,13 +492,6 @@
   },
   {
    "outlet": "NPR",
-   "headline": "Jensen Huang remains widely admired in birthplace Taiwan despite recent scandal",
-   "summary": "While Jensen Huang's judgement on issues of national security is being scrutinized in the U.S., in his birthplace Taiwan, Nvidia's CEO is widely admired.",
-   "link": "https://www.npr.org/2026/12/01/nx-s1-6055558/jensen-huang-remains-widely-admired-in-birthplace-taiwan-despite-recent-scandal",
-   "published": "2026-12-01T09:42:31+00:00"
-  },
-  {
-   "outlet": "NPR",
    "headline": "Ukrainians adapt to Russian attacks on railway system",
    "summary": "Since the start of the war, planes can no longer fly in Ukraine so people must rely on trains. Last year, Russia began targeting moving trains in attacks.",
    "link": "https://www.npr.org/2026/12/01/nx-s1-6053792/ukrainians-adapt-to-russian-attacks-on-railway-system",
@@ -416,10 +499,31 @@
   },
   {
    "outlet": "NPR",
-   "headline": "Trump's Board of Peace says Israel is delaying crucial steps in Gaza peace plan",
-   "summary": "Trump's Gaza peace board lays out stark choices for Israel and Hamas.",
-   "link": "https://www.npr.org/2026/12/01/nx-s1-6058188/trumps-board-of-peace-says-israel-is-delaying-crucial-steps-in-gaza-peace-plan",
-   "published": "2026-12-01T09:45:08+00:00"
+   "headline": "Nvidia CEO Jensen Huang's week on Capitol Hill kicks off with closed-door hearing",
+   "summary": "The newly reinstated Nvidia CEO is set to testify to House and Senate committees this week, setting up a likely lengthy series of investigations into how the company's top AI chips",
+   "link": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+   "published": "2026-12-01T10:00:00+00:00"
+  },
+  {
+   "outlet": "NPR",
+   "headline": "Fewer customers, fewer jobs: the economic price of Trump's mass deportations",
+   "summary": "Economists are getting a clearer picture of the cost that Trump's historic immigration crackdown is having.",
+   "link": "https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs",
+   "published": "2026-12-01T10:00:00+00:00"
+  },
+  {
+   "outlet": "NPR",
+   "headline": "U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+   "summary": "The U.N. human rights office says it has turned up \"reasonable grounds to believe\" that Israel committed war crimes and crimes against humanity in its conduct of the war in Lebanon",
+   "link": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
+   "published": "2026-12-01T10:38:36+00:00"
+  },
+  {
+   "outlet": "NPR",
+   "headline": "AI is coming for Santa's job. How much is a human ho-ho-ho really worth?",
+   "summary": "\"Elf Annie\" built a business selling live phone calls with Santa. Now she's facing a question familiar to workers far beyond the North Pole. What happens when AI can do your job fo",
+   "link": "https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth",
+   "published": "2026-12-01T11:30:00+00:00"
   },
   {
    "outlet": "PBS NewsHour",
@@ -563,37 +667,16 @@
   },
   {
    "outlet": "Politico",
-   "headline": "Shawn Fain, 2028’s dark horse?",
+   "headline": "Is Van Hollen a progressive 2028 catch?",
    "summary": "",
-   "link": "https://www.politico.com/video/2026/11/30/shawn-fain-2028s-dark-horse-2238443",
-   "published": "2026-11-30T10:45:00+00:00"
-  },
-  {
-   "outlet": "Politico Europe",
-   "headline": "From the Arctic to the Med, Europe’s center-left has collapsed",
-   "summary": "Spain’s Pedro Sánchez and Sweden’s Magdalena Andersson are the latest social democrats to fail. Can anyone turn the tide?",
-   "link": "https://www.politico.eu/article/from-the-arctic-to-the-med-europes-center-left-has-collapsed/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "published": "2026-12-01T03:00:00+00:00"
-  },
-  {
-   "outlet": "Politico Europe",
-   "headline": "Life after Sánchez: Spain’s right loses its unifying bogeyman",
-   "summary": "Spain's right was united in wanting to ditch the Socialist prime minister, but will be less aligned on a common agenda once in power.",
-   "link": "https://www.politico.eu/article/life-after-pedro-sanchez-spains-right-loses-its-unifying-bogeyman/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "published": "2026-12-01T03:00:00+00:00"
+   "link": "https://www.politico.com/video/2026/12/01/is-van-hollen-a-progressive-2028-catch-2239171",
+   "published": "2026-12-01T10:45:00+00:00"
   },
   {
    "outlet": "Politico Europe",
    "headline": "AfD-Wahl: Bekommt Ulrich Siegmund Stimmen aus der CDU?",
    "summary": "Präsentiert von YouTube.",
    "link": "https://www.politico.eu/podcast/berlin-playbook-podcast/afd-wahl-bekommt-ulrich-siegmund-stimmen-aus-der-cdu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "published": "2026-12-01T04:00:00+00:00"
-  },
-  {
-   "outlet": "Politico Europe",
-   "headline": "Europe is wargaming ‘unimaginable’ climate disaster",
-   "summary": "It's not just extreme heat. Cold is emerging as the biggest looming risk for Europe.",
-   "link": "https://www.politico.eu/article/europe-is-wargaming-unimaginable-climate-disaster-amoc/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
    "published": "2026-12-01T04:00:00+00:00"
   },
   {
@@ -639,18 +722,46 @@
    "published": "2026-12-01T08:50:00+00:00"
   },
   {
-   "outlet": "ProPublica",
-   "headline": "How to Vet a Nonprofit Before You Donate",
-   "summary": "The post How to Vet a Nonprofit Before You Donate appeared first on ProPublica .",
-   "link": "https://www.propublica.org/article/how-to-research-nonprofit-charity-990",
-   "published": "2026-11-30T10:00:00+00:00"
+   "outlet": "Politico Europe",
+   "headline": "EU ministers call for global AI safety pact after new Anthropic warning",
+   "summary": "\"Europe has a strong role to play\" in global AI safety, French minister says.",
+   "link": "https://www.politico.eu/article/eu-ministers-call-for-global-ai-safety-pact-after-new-anthropic-warning/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "published": "2026-12-01T10:41:50+00:00"
   },
   {
-   "outlet": "Reason",
-   "headline": "Brickbats: December 2026",
-   "summary": "News of Argentine politicians, police, and bureaucrats behaving badly",
-   "link": "https://reason.com/2026/11/30/brickbats-december-2026/",
-   "published": "2026-11-30T11:00:04+00:00"
+   "outlet": "Politico Europe",
+   "headline": "Le Pen and Meloni to meet in Rome to discuss EU’s future",
+   "summary": "The French presidential front-runner is also set to speak at the Italian leader’s Atreju festival.",
+   "link": "https://www.politico.eu/article/marine-le-pen-to-meet-giorgia-meloni-in-rome-to-discuss-eus-future/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "published": "2026-12-01T11:32:49+00:00"
+  },
+  {
+   "outlet": "Politico Europe",
+   "headline": "UN believes Israel may have committed crimes against humanity in Lebanon",
+   "summary": "The UN human rights office also accused Hezbollah of war crimes over rocket attacks on civilians in northern Israel.",
+   "link": "https://www.politico.eu/article/un-finds-likely-israel-war-crimes-against-humanity-lebanon/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "published": "2026-12-01T11:37:12+00:00"
+  },
+  {
+   "outlet": "ProPublica",
+   "headline": "The Firm: How Five Jailhouse Lawyers Fought Their Convictions and Won Their Freedom",
+   "summary": "The post The Firm: How Five Jailhouse Lawyers Fought Their Convictions and Won Their Freedom appeared first on ProPublica .",
+   "link": "https://www.propublica.org/article/post-conviction-firm-jailhouse-lawyers-philadelphia-pennsylvania",
+   "published": "2026-12-01T10:00:00+00:00"
+  },
+  {
+   "outlet": "ProPublica",
+   "headline": "Coroners Find Kratom to Be the Cause of Death. Lobbyists Say They’re Wrong.",
+   "summary": "The post Coroners Find Kratom to Be the Cause of Death. Lobbyists Say They’re Wrong. appeared first on ProPublica .",
+   "link": "https://www.propublica.org/article/kratom-lobbying-autopsy-state-laws",
+   "published": "2026-12-01T10:30:00+00:00"
+  },
+  {
+   "outlet": "ProPublica",
+   "headline": "New Evidence Shows Donald Trump Jr.’s Wedding Benefactor Works Closely With Russia’s Security Services",
+   "summary": "The post New Evidence Shows Donald Trump Jr.’s Wedding Benefactor Works Closely With Russia’s Security Services appeared first on ProPublica .",
+   "link": "https://www.propublica.org/article/umar-kremlev-don-jr-wedding-putin-ties",
+   "published": "2026-12-01T11:00:00+00:00"
   },
   {
    "outlet": "Reason",
@@ -793,11 +904,18 @@
    "published": "2026-12-01T09:00:15+00:00"
   },
   {
-   "outlet": "Rest of World",
-   "headline": "As U.S.-China tensions rise, Silicon Valley gathers around the mahjong table",
-   "summary": "Teacher giving instruction during Mahjong Night at St. Joseph Arts Society in San Francisco, CA on Wednesday October 21, 2026.",
-   "link": "https://restofworld.org/2026/mahjong-san-fancisco-tech-chinese-culture/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-   "published": "2026-11-30T11:00:00+00:00"
+   "outlet": "Reason",
+   "headline": "Americans Love To Throw the Bums Out",
+   "summary": "A historical etching showing a person being bucked off a horse",
+   "link": "https://reason.com/2026/12/01/good-riddance/",
+   "published": "2026-12-01T11:00:14+00:00"
+  },
+  {
+   "outlet": "Reason",
+   "headline": "The Inklings Versus the War State",
+   "summary": "The book cover of Tolkien and the Inklings",
+   "link": "https://reason.com/2026/12/01/the-inklings-versus-the-war-state/",
+   "published": "2026-12-01T11:30:28+00:00"
   },
   {
    "outlet": "Science News",
@@ -812,181 +930,6 @@
    "summary": "A blast would knock out roughly 99 percent of satellites in low Earth orbit within two weeks, simulations suggest, crippling communications and more.",
    "link": "https://www.sciencenews.org/article/space-nuclear-explosion-satellites",
    "published": "2026-11-30T16:00:00+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Critics of big business plan statehouse push",
-   "summary": "Progressives are launching a new economic policy group to counter right-leaning think tanks as they try to translate their midterm success into legislative wins.",
-   "link": "https://www.semafor.com/article/11/29/2026/critics-of-big-business-plan-statehouse-push",
-   "published": "2026-11-30T10:32:09+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Conservatives win majority in Spanish elections",
-   "summary": "Though Spain’s growth is strong by European standards, real wages remain below their 2009 peak, productivity has flatlined, and investment is weak.",
-   "link": "https://www.semafor.com/article/11/30/2026/conservatives-win-majority-in-spanish-elections",
-   "published": "2026-11-30T11:46:46+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Spain's election results point to Europe's rightward shift",
-   "summary": "Overnight, the country went from being arguably the most leftist of Europe’s big economies to the most conservative.",
-   "link": "https://www.semafor.com/article/11/30/2026/spains-election-results-reflect-europes-rightward-shift",
-   "published": "2026-11-30T11:47:29+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Pressure piles on Nvidia, whose CEO faces congressional hearings",
-   "summary": "The chip giant’s CEO Jensen Huang and its general counsel are due to testify in closed-door hearings with US lawmakers this week.",
-   "link": "https://www.semafor.com/article/11/30/2026/pressure-piles-on-nvidia-amid-us-congressional-hearings",
-   "published": "2026-11-30T11:48:09+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Japan’s exports dip as AI trade cools",
-   "summary": "Japan’s exports had expanded for 14 consecutive months, setting a record in October as demand soared for AI-related components.",
-   "link": "https://www.semafor.com/article/11/30/2026/surprise-fall-in-japans-exports-on-declining-semiconductor-output",
-   "published": "2026-11-30T11:49:50+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "US retail sales jump despite cost-of-living pressures",
-   "summary": "Tech purchases powered the 11% year-on-year increase in Black Friday sales with AI-enabled agents and price-comparison sites played a big role.",
-   "link": "https://www.semafor.com/article/11/30/2026/black-friday-saw-record-us-sales-despite-cost-of-living-pressures",
-   "published": "2026-11-30T11:50:39+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Brazil's new cabinet appointees assuage jittery markets",
-   "summary": "Lula named a veteran banker as his finance minister, a move investors saw as lending credibility to his spending plans, sending stocks and the real soaring.",
-   "link": "https://www.semafor.com/article/11/30/2026/brazils-new-finance-minister-assuages-jittery-markets",
-   "published": "2026-11-30T11:52:18+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Africell plans financial services push across Africa",
-   "summary": "US-owned African firm is the latest to target expansion through financial services.",
-   "link": "https://www.semafor.com/article/11/30/2026/africell-plans-financial-services-push-across-africa",
-   "published": "2026-11-30T12:09:56+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Serial dealmaker Brad Jacobs on building his ninth new company",
-   "summary": "The billionaire dealmaker is putting nearly $1 billion in cash into building his next M&A machine.",
-   "link": "https://www.semafor.com/article/11/27/2026/serial-dealmaker-brad-jacobs-on-building-his-ninth-new-company",
-   "published": "2026-11-30T12:45:03+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Nigeria’s Dangote Refinery raises more than $2B",
-   "summary": "Shares are set to begin trading on the Nigerian stock market, capping two months in which the number on sale was increased by 30%.",
-   "link": "https://www.semafor.com/article/11/30/2026/nigerias-dangote-refinery-raised-more-than-2-billion",
-   "published": "2026-11-30T14:14:59+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Ramaphosa's political capital shrinks despite impeachment win",
-   "summary": "The South African president may have seen off an attempt to unseat him but time may not be on his side.",
-   "link": "https://www.semafor.com/article/11/30/2026/ramaphosas-political-capital-shrinks-despite-impeachment-win",
-   "published": "2026-11-30T14:25:16+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "South Africa is on course for investment grade by 2028",
-   "summary": "Goldman Sachs made the forecast shortly after S&P Global Ratings delivered a second upgrade in just over a year.",
-   "link": "https://www.semafor.com/article/11/30/2026/south-africa-is-on-course-for-investment-grade-by-2028",
-   "published": "2026-11-30T14:26:40+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Niger to fine Chinese firms over oil revenues",
-   "summary": "Niamey accuses Beijing’s state-owned producer CNPC of keeping about $5 billion from crude sales abroad.",
-   "link": "https://www.semafor.com/article/11/30/2026/niger-to-fine-chinese-firms-that-produce-and-transport-its-oil-over-revenues",
-   "published": "2026-11-30T14:27:47+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Nigeria and Togo seek $50M for data center investments",
-   "summary": "The West African neighbors said the sites will be built close to amenities, and they will invite data center builders to locate projects within.",
-   "link": "https://www.semafor.com/article/11/30/2026/nigeria-and-togo-seek-50million-for-data-center-investments",
-   "published": "2026-11-30T14:29:03+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Ghana wins amputee football world cup",
-   "summary": "The team, nicknamed the Black Challenge, were welcomed home with an open-top bus parade in Accra after beating Morocco 1-0.",
-   "link": "https://www.semafor.com/article/11/30/2026/ghana-wins-amputee-football-world-cup",
-   "published": "2026-11-30T14:32:17+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "The disappearance of D.B. Cooper, 55 years on",
-   "summary": "John Dower’s 2020 documentary investigates the ‘power of myth, the unreliability of memory, and our desperation to believe in something,’ a Telegraph reviewer wrote.",
-   "link": "https://www.semafor.com/article/11/25/2026/the-disappearance-of-db-cooper-55-years-on",
-   "published": "2026-11-30T15:23:05+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Nvidia mulls board changes to strengthen governance",
-   "summary": "The board is weighing expanding or replacing certain board members, according to people familiar with the matter.",
-   "link": "https://www.semafor.com/article/11/30/2026/nvidia-mulls-board-changes-to-strengthen-governance",
-   "published": "2026-11-30T18:20:36+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Architects of the New Economy",
-   "summary": "Join us as we examine the emerging power players whose influence and decisions will define the future of American industry, technology, markets, and government.",
-   "link": "https://www.semafor.com/article/11/30/2026/architects-of-the-new-economy",
-   "published": "2026-11-30T20:17:50+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Resource Race",
-   "summary": "Join Semafor’s The Resource Race for newsmaking conversations with leaders across business, technology, energy, and government as they explore the challenges, decisions, and partne",
-   "link": "https://www.semafor.com/article/11/30/2026/resource-race",
-   "published": "2026-11-30T20:33:29+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Tech stocks lift US markets",
-   "summary": "Anthropic shares rose above $100 for the first time since the firm’s IPO and chipmakers also saw gains.",
-   "link": "https://www.semafor.com/article/11/30/2026/tech-stocks-lift-us-markets",
-   "published": "2026-11-30T22:24:09+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Anthropic CEO Dario Amodei calls for AI ‘speed limit’",
-   "summary": "Amodei added in his 4,000-word essay that the company had delayed its latest model release.",
-   "link": "https://www.semafor.com/article/11/30/2026/anthropic-ceo-dario-amodei-calls-for-ai-speed-limit",
-   "published": "2026-11-30T22:25:36+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Taiwan votes to reverse nuclear phaseout",
-   "summary": "Taiwanese voters reversing the island’s phaseout of nuclear power in a referendum underscored Asian economies’ struggle with an Iran war-induced energy crisis.",
-   "link": "https://www.semafor.com/article/11/30/2026/taiwan-votes-to-reverse-nuclear-phaseout",
-   "published": "2026-11-30T22:29:02+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Countries move to reduce climate commitments",
-   "summary": "Panama, Ireland lobby to loosen emissions restrictions in the wake of an unsuccessful COP31.",
-   "link": "https://www.semafor.com/article/11/30/2026/countries-move-to-reduce-climate-commitments",
-   "published": "2026-11-30T22:29:35+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Switzerland votes to loosen weapons exports",
-   "summary": "The referendum provides a boost to Swiss weapons manufacturers and marks a major change in the country’s historic policy of neutrality.",
-   "link": "https://www.semafor.com/article/11/30/2026/switzerland-votes-to-loosen-weapons-exports",
-   "published": "2026-11-30T22:32:01+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Van Hollen, win or lose, may have changed Senate Democrats",
-   "summary": "The Marylander will shatter a long-running party taboo on Tuesday by challenging the incumbent and overwhelming favorite for Senate majority leader.",
-   "link": "https://www.semafor.com/article/11/30/2026/van-hollen-win-or-lose-may-have-changed-senate-democrats",
-   "published": "2026-12-01T00:45:51+00:00"
   }
  ]
 }
