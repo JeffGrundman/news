@@ -1,5 +1,5 @@
 {
- "built": "2026-12-02T16:47:45.919362+00:00",
+ "built": "2026-12-02T18:13:32.444255+00:00",
  "window_hours": 24,
  "part": "briefing-input-3.json",
  "all_parts": [
@@ -8,8 +8,6 @@
   "briefing-input-3.json"
  ],
  "outlets_here": [
-  "Semafor",
-  "STAT",
   "The Conversation",
   "The Diplomat",
   "The Dispatch",
@@ -18,283 +16,16 @@
   "The Jerusalem Post",
   "The Moscow Times"
  ],
- "story_count": 127,
+ "story_count": 89,
  "feeds_with_problems": [
   "https://san.com/feed/: no items (page began: <!doctype html> <html lang=\"en\"> <head> \t<meta charset=\"utf-8\"> \t<meta name=\"vie)",
   "https://www.positive.news/feed/: HTTP 403",
-  "https://www.factcheck.org/feed/: HTTP 403",
   "https://www.thestar.com.my/rss/News/World: HTTP 404",
   "https://kyivindependent.com/feed/: HTTP 404",
   "https://www.timesofisrael.com/feed/: HTTP 403",
   "https://www.haaretz.com/cmlink/1.4605090: HTTP 403"
  ],
  "stories": [
-  {
-   "outlet": "Semafor",
-   "headline": "Carlyle warns concentrated AI credit bets could leave investors ‘devastated’",
-   "summary": "Carlyle hasn’t been chasing the AI or data center debt deals with the same fervor as its peers, Carlyle’s Mark Jenkins said at Semafor’s The Ledger event.",
-   "link": "https://www.semafor.com/article/12/01/2026/carlyle-warns-concentrated-ai-credit-bets-could-leave-investors-devastated",
-   "published": "2026-12-02T00:31:42+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Political risk is part and parcel of the AI buildout, Teplukhin says",
-   "summary": "“The midterms really reiterated the fact that communities want to make sure that they're being compensated fairly,” the Blue Owl executive said.",
-   "link": "https://www.semafor.com/article/12/01/2026/political-risk-is-part-and-parcel-of-the-ai-buildout-teplukhin-says",
-   "published": "2026-12-02T00:41:01+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Lutnick reverses, will testify before Congress after White House directive",
-   "summary": "The White House had originally told the Commerce chief that he could not testify, but he will now be allowed to do so.",
-   "link": "https://www.semafor.com/article/12/01/2026/lutnick-reverses-will-testify-before-congress-after-white-house-directive",
-   "published": "2026-12-02T03:35:34+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Growth in private markets draws greater scrutiny from SDNY",
-   "summary": "Jamie McDonald says retail investors’ growing exposure heightens need for enforcement.",
-   "link": "https://www.semafor.com/article/12/01/2026/growth-in-private-markets-draws-greater-scrutiny-from-sdny",
-   "published": "2026-12-02T08:02:51+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "AI can increase entry-level hiring, poll shows",
-   "summary": "Thirty-four percent of US employers say that AI has increased hiring for entry-level roles, per a new survey.",
-   "link": "https://www.semafor.com/article/12/02/2026/ai-can-increase-entry-level-hiring-poll-shows",
-   "published": "2026-12-02T09:53:06+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Troop questions follow Rubio to Europe",
-   "summary": "The secretary of state is heading to Brussels for a NATO meeting.",
-   "link": "https://www.semafor.com/article/12/02/2026/troop-questions-follow-rubio-to-europe",
-   "published": "2026-12-02T09:53:48+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Iran spending fight heats up ahead of shutdown deadline",
-   "summary": "Senate Republicans say Democrats’ first stab at preventing money from funding offensive operations in Iran won’t work.",
-   "link": "https://www.semafor.com/article/12/02/2026/iran-spending-fight-heats-up-ahead-of-shutdown-deadline",
-   "published": "2026-12-02T09:54:24+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Nvidia’s general counsel faces Congress",
-   "summary": "Tim Teter is next to face a grilling during a closed-door unclassified briefing with the House Foreign Affairs and China Select committees.",
-   "link": "https://www.semafor.com/article/12/02/2026/nvidias-gneral-counsel-faces-congress",
-   "published": "2026-12-02T09:55:17+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Trump administration divided on Nvidia",
-   "summary": "President Donald Trump has downplayed the drama.",
-   "link": "https://www.semafor.com/article/12/02/2026/trump-administration-divided-on-nvidia",
-   "published": "2026-12-02T10:07:48+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Insilico’s CEO created a non-opioid painkiller with AI and tested it on himself",
-   "summary": "Alex Zhavoronkov says the pill is nearly as powerful as a morphine injection, but without the side effects.",
-   "link": "https://www.semafor.com/article/12/01/2026/insilicos-ceo-created-a-non-opioid-painkiller-with-ai-and-tested-it-on-himself",
-   "published": "2026-12-02T10:50:15+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Kenyan opposition seeks to kill Vodacom’s $1.6B Safaricom deal",
-   "summary": "The government has said the sale of Safaricom shares is part of a bid to transform the country’s infrastructure.",
-   "link": "https://www.semafor.com/article/12/02/2026/kenyan-opposition-seeks-to-kill-vodacoms-16b-safaricom-deal",
-   "published": "2026-12-02T11:15:52+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Legendary investor Warren Buffett dies aged 96",
-   "summary": "The “Oracle of Omaha” was famed for his buy-and-hold philosophy, as well as his pledge to transfer the vast majority of his wealth to charitable causes.",
-   "link": "https://www.semafor.com/article/12/02/2026/legendary-investor-warren-buffett-died-at-the-age-of-96",
-   "published": "2026-12-02T11:30:54+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "US lawmakers criticize Nvidia CEO over 'willful blindness'",
-   "summary": "Jensen Huang’s responses during questioning left legislators bemused by the tech titan’s lack of knowledge about the destination of Nvidia’s chips.",
-   "link": "https://www.semafor.com/article/12/02/2026/us-lawmakers-criticize-nvidia-ceo-over-wilful-blindness",
-   "published": "2026-12-02T11:31:33+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "US hawkishness adds to Nvidia's growing challenges",
-   "summary": "The prospect of a further tightening of US export controls has driven Chinese tech giants to reallocate some of next year’s spending to domestic chipmakers.",
-   "link": "https://www.semafor.com/article/12/02/2026/us-hawkishness-adds-to-nvidias-growing-challenges",
-   "published": "2026-12-02T11:33:30+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "US Congress passes key legislation to accelerate energy buildout",
-   "summary": "The Bipartisan American Affordability and Jobs Act aims to ease the bureaucracy that activists and executives say has hampered the US energy growth.",
-   "link": "https://www.semafor.com/article/12/02/2026/us-congress-passes-key-legislation-to-accelerate-energy-buildout",
-   "published": "2026-12-02T11:58:36+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Global carmakers respond to growing Chinese competition",
-   "summary": "Ford announced it would no longer build cars in Germany partly blaming competition from Chinese rivals.",
-   "link": "https://www.semafor.com/article/12/02/2026/global-carmakers-respond-to-growing-chinese-competition",
-   "published": "2026-12-02T11:59:14+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Mexico's role in the AI supply chain grows as tech exports surge",
-   "summary": "New data from Mexico’s central bank showed the country had surpassed Taiwan to become the top provider of AI servers to the US.",
-   "link": "https://www.semafor.com/article/12/02/2026/mexicos-role-in-the-ai-supply-chain-grows-as-tech-exports-surge",
-   "published": "2026-12-02T12:00:15+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "GFH Partners sees Gulf portfolio growing faster than US assets",
-   "summary": "The Dubai-based firm expects efforts to strengthen Gulf supply chains to boost demand for cold storage and warehousing.",
-   "link": "https://www.semafor.com/article/12/02/2026/gfh-partners-sees-gulf-portfolio-growing-faster-than-us-assets",
-   "published": "2026-12-02T12:15:37+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Dangote Refinery bullish about high margins post-IPO",
-   "summary": "The CEO says plant will benefit from a sustained period of high profit margins that overlaps with its historic IPO.",
-   "link": "https://www.semafor.com/article/12/02/2026/dangote-refinery-bullish-about-high-margins-post-ipo",
-   "published": "2026-12-02T12:24:09+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Digital boom sustains economic optimism, says report",
-   "summary": "Households expect a better future for themselves as digitzation increases apace despite economic tailwinds.",
-   "link": "https://www.semafor.com/article/12/02/2026/digital-boom-sustains-economic-optimism-says-report",
-   "published": "2026-12-02T13:06:52+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Mercuria backs Zambia-DR Congo power project",
-   "summary": "Both countries are aiming to meet the growing demand from power grids, electric cars, and data centers.",
-   "link": "https://www.semafor.com/article/12/02/2026/mercuria-backed-power-line-project-launched-between-zambia-and-dr-congo",
-   "published": "2026-12-02T13:37:02+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Ugandans mourn musician Jose Chameleone who died at 47",
-   "summary": "The news came as a shock for many as it was announced just hours after he had been promoting a concert celebrating 25 years of performing and recording.",
-   "link": "https://www.semafor.com/article/12/02/2026/ugandans-mourn-musician-jose-chameleone-who-died-at-47",
-   "published": "2026-12-02T13:39:12+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Saudi Arabia holds rare convening to auction carbon",
-   "summary": "The auction brought the total volume of carbon credits traded on the Saudi voluntary market to 16 million, valued at more than $110 million.",
-   "link": "https://www.semafor.com/article/12/02/2026/saudi-arabia-holds-rare-convening-to-auction-carbon",
-   "published": "2026-12-02T14:42:17+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Trump admin turns USAID’s website into a trove of ‘files’ against the agency",
-   "summary": "Former aid workers warn the release could undermine trust in Washington as a future employer and partner.",
-   "link": "https://www.semafor.com/article/12/02/2026/trump-administration-turns-usaids-website-into-a-trove-of-files-against-the-agency",
-   "published": "2026-12-02T15:57:48+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Why the environmental left lost the energy permitting fight — and many Democrats",
-   "summary": "Pro-permitting reform Democrats have calculated that the overhaul will be worth bucking climate groups in the long run.",
-   "link": "https://www.semafor.com/article/12/02/2026/why-the-environmental-left-lost-the-energy-permitting-fight-and-many-democrats",
-   "published": "2026-12-02T16:33:13+00:00"
-  },
-  {
-   "outlet": "STAT",
-   "headline": "STAT+: The FDA’s approach to regulating generative AI in radiology remains an ‘open question’",
-   "summary": "FDA representatives faced questions about the agency's approach to regulating AI, during a major radiology conference in Chicago.",
-   "link": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/?utm_campaign=rss",
-   "published": "2026-12-01T19:44:05+00:00"
-  },
-  {
-   "outlet": "STAT",
-   "headline": "Opinion: Our new research shows there is a path out of distrust in public health",
-   "summary": "“There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. Stephen Morrison.",
-   "link": "https://www.statnews.com/2026/12/01/americans-trust-public-health-research-survey-republicans-transprency/?utm_campaign=rss",
-   "published": "2026-12-01T20:00:00+00:00"
-  },
-  {
-   "outlet": "STAT",
-   "headline": "STAT+: What to know about RFK Jr.’s new picks to lead the FDA",
-   "summary": "Sara Brenner and Jeff Vacirca are MAHA-aligned doctors set to take on major roles at the FDA.",
-   "link": "https://www.statnews.com/2026/12/01/fda-new-leadership-sara-brenner-jeff-vacirca-what-to-know/?utm_campaign=rss",
-   "published": "2026-12-01T22:31:54+00:00"
-  },
-  {
-   "outlet": "STAT",
-   "headline": "Dengue fever infections have jumped since 2000, new report shows",
-   "summary": "The viral infection dengue is spreading more rapidly — and widely — as the world warms and urbanizes, a worrisome trend.",
-   "link": "https://www.statnews.com/2026/12/01/dengue-fever-infections-increase-climate-change-urbanization-lancet/?utm_campaign=rss",
-   "published": "2026-12-01T23:30:00+00:00"
-  },
-  {
-   "outlet": "STAT",
-   "headline": "STAT+: Argenx looks to get second drug on the market after positive muscle disease study",
-   "summary": "An experimental drug from Argenx hit its mark in a study in a rare muscular disease, giving the company a path to getting its second medicine approved.",
-   "link": "https://www.statnews.com/2026/12/02/argenx-empasiprubart-multifocal-motor-neuropathy-phase-3-study/?utm_campaign=rss",
-   "published": "2026-12-02T08:37:31+00:00"
-  },
-  {
-   "outlet": "STAT",
-   "headline": "STAT+: How Shaq’s company piggybacked onto a $16 million Medicaid contract",
-   "summary": "States are bypassing standard bidding practices and using piggyback contracts in their race to develop new compliance systems for Medicaid work.",
-   "link": "https://www.statnews.com/2026/12/02/how-states-use-piggyback-contracts-medicaid-work-rules/?utm_campaign=rss",
-   "published": "2026-12-02T09:30:00+00:00"
-  },
-  {
-   "outlet": "STAT",
-   "headline": "Opinion: Medical AI benchmarks are a mess. Here’s what should change",
-   "summary": "“In lieu of clarity, medical AI has a sprawling, incoherent patchwork of scores,” write Simar Bajaj and Nigam Shah.",
-   "link": "https://www.statnews.com/2026/12/02/medical-ai-benchmarks-taxonomy-stanford-medhelm-consortium/?utm_campaign=rss",
-   "published": "2026-12-02T09:30:00+00:00"
-  },
-  {
-   "outlet": "STAT",
-   "headline": "Opinion: What the White House gets right about fixing American science",
-   "summary": "“Rather than being empowered to reimagine the scientific system, we were taught to endure it,” three Ph.D.s write.",
-   "link": "https://www.statnews.com/2026/12/02/white-house-science-report-training-scientists-phds-incentives/?utm_campaign=rss",
-   "published": "2026-12-02T09:30:00+00:00"
-  },
-  {
-   "outlet": "STAT",
-   "headline": "Narrowing vaccine exemptions is an obvious answer to the measles surge. Or would it provoke a backlash?",
-   "summary": "Pushing tighter vaccine mandates could further sow distrust and serve as a recruiting tool for the anti-vaccine movement.",
-   "link": "https://www.statnews.com/2026/12/02/measles-elimination-status-school-vaccine-exemptions/?utm_campaign=rss",
-   "published": "2026-12-02T09:30:00+00:00"
-  },
-  {
-   "outlet": "STAT",
-   "headline": "STAT+: CatalYm, whose experimental cancer drug is being closely watched, raises $153 million",
-   "summary": "The biotech CatalYm said it had raised roughly $153 million in new funding to cover new trials for its closely watched experimental cancer medicine.",
-   "link": "https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials/?utm_campaign=rss",
-   "published": "2026-12-02T12:00:00+00:00"
-  },
-  {
-   "outlet": "STAT",
-   "headline": "Bipartisan group of lawmakers oppose Medicare pay cut for doctors",
-   "summary": "A bipartisan group of senators is pushing to stop a scheduled Medicare pay cut for doctors, according to a draft letter reviewed by STAT.",
-   "link": "https://www.statnews.com/2026/12/02/health-news-bipartisan-lawmakers-oppose-medicare-pay-cut-for-doctors/?utm_campaign=rss",
-   "published": "2026-12-02T12:55:43+00:00"
-  },
-  {
-   "outlet": "STAT",
-   "headline": "STAT+: Pharmalittle: We’re reading about mixed results for an AbbVie drug, Capricor challenging the FDA, and more",
-   "summary": "AbbVie reported mixed efficacy signals from a mid-stage study of its experimental psychedelic depression drug bretisilocin",
-   "link": "https://www.statnews.com/pharmalot/2026/12/02/abbvie-psychedelic-mixed-results-capricor-challenges-fda/?utm_campaign=rss",
-   "published": "2026-12-02T14:14:49+00:00"
-  },
-  {
-   "outlet": "STAT",
-   "headline": "STAT+: Health care has an AI codemaxxing problem. Will penalizing doctors fix it?",
-   "summary": "In this edition of STAT's AI Prognosis: Tackling AI-driven coding inflation, ChatGPT's health privacy surprise, and more health AI news.",
-   "link": "https://www.statnews.com/2026/12/02/will-penalizing-doctors-fix-healthcare-codemaxxing-problem-ai-prognosis/?utm_campaign=rss",
-   "published": "2026-12-02T15:00:10+00:00"
-  },
   {
    "outlet": "The Conversation",
    "headline": "How export controls on Nvidia chips are supposed to work to protect US national security",
@@ -444,20 +175,6 @@
   },
   {
    "outlet": "The Guardian",
-   "headline": "‘Ghastly eyesore’: São Paulo’s Christmas decorations spark public outcry",
-   "summary": "Mayor forced to remove displays as prosecutors investigate ‘incompatibility’ between cost and appearance of ornaments Public prosecutors in São Paulo have launched an investigation",
-   "link": "https://www.theguardian.com/world/2026/dec/01/ghastly-eyesore-sao-paulo-christmas-decorations-spark-public-outcry",
-   "published": "2026-12-01T17:18:09+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "US House advances Trump-backed energy permitting bill",
-   "summary": "Lawmakers vote 213-210 to open debate on Baaja, meaning vote on bill’s passage could come later on Tuesday US politics live – latest updates What to know about the US permitting bi",
-   "link": "https://www.theguardian.com/us-news/2026/dec/01/baaja-house-democrats-jeffries",
-   "published": "2026-12-01T20:09:20+00:00"
-  },
-  {
-   "outlet": "The Guardian",
    "headline": "Flooding, water rescues and torrential rain as storm pummels California – in pictures",
    "summary": "A winter storm brought exceptionally heavy rainfall and dangerous flooding to the region, inundating streets and submerging vehicles. At least one man was swept away by the water. ",
    "link": "https://www.theguardian.com/us-news/gallery/2026/dec/01/california-storm-rain-flooding-pictures",
@@ -542,13 +259,6 @@
   },
   {
    "outlet": "The Guardian",
-   "headline": "100 experts wargamed the collapse of a vital Atlantic current. This is what happened",
-   "summary": "Roleplaying exercises show Europe and US ill-prepared to deal with catastrophic consequences of Amoc collapsing European officials, defence experts and aid workers have wargamed a ",
-   "link": "https://www.theguardian.com/environment/2026/dec/02/100-experts-wargame-collapse-atlantic-meridional-overturning-circulation-amoc-europe-us-climate",
-   "published": "2026-12-02T12:42:25+00:00"
-  },
-  {
-   "outlet": "The Guardian",
    "headline": "Scenic California coastal road to be pushed inland before it’s swallowed by rising Pacific",
    "summary": "Section of picturesque West Cliff Drive Road in Santa Cruz to be moved by 60ft in ‘managed retreat’ as sea levels rise The city of Santa Cruz is pushing forward with a plan to move",
    "link": "https://www.theguardian.com/us-news/2026/dec/02/california-coastal-road-santa-cruz-pacific",
@@ -563,13 +273,6 @@
   },
   {
    "outlet": "The Guardian",
-   "headline": "Russia’s war against Ukraine could spread across the globe, US warns",
-   "summary": "US secretary of state, Marco Rubio, says there is growing risk of war ‘metastasising’, as he meets Nato foreign ministers Europe live – latest updates Russia’s war against Ukraine ",
-   "link": "https://www.theguardian.com/world/2026/dec/02/russia-ukraine-war-nato-marco-rubio-europe",
-   "published": "2026-12-02T13:22:56+00:00"
-  },
-  {
-   "outlet": "The Guardian",
    "headline": "Trump, who has mocked threat of rising seas, now wants a sea wall – for a golf course",
    "summary": "Administration says new $304m wall is required at golf course he is pushing to redevelop in Washington DC Donald Trump has routinely dismissed or mocked the threat posed by the sea",
    "link": "https://www.theguardian.com/us-news/2026/dec/02/trump-east-potomac-golf-course-sea-wall",
@@ -578,7 +281,7 @@
   {
    "outlet": "The Guardian",
    "headline": "Russia would gain foothold in Estonia in military attack, war simulation finds",
-   "summary": "Tallinn and its Nato allies would not be able to defend all its territory but could limit Russian advances, thinktank says Europe live – latest updates Estonia and its Nato allies ",
+   "summary": "Tallinn and its Nato allies would not be able to defend all its territory but could limit Russian advances, thinktank says Estonia and its Nato allies would struggle to repel a con",
    "link": "https://www.theguardian.com/world/2026/dec/02/russia-estonia-nato-war-simulation",
    "published": "2026-12-02T13:56:04+00:00"
   },
@@ -605,13 +308,6 @@
   },
   {
    "outlet": "The Guardian",
-   "headline": "Coles and Woolworths multi-buy deals can leave shoppers worse off and at risk of exploitation, data shows",
-   "summary": "Multi-buy offers might offer customers ‘illusion of saving’ when in fact they are spending more than when individual items on special, one expert says Get our breaking news email ,",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/03/how-coles-woolworths-multi-buy-special-deals-prices-can-leave-shoppers-worse-off",
-   "published": "2026-12-02T14:00:35+00:00"
-  },
-  {
-   "outlet": "The Guardian",
    "headline": "November first month ever where average world temperature was 2C above preindustrial era",
    "summary": "Scientists say ‘deeply concerning’ figures may herald hotter planet unless fossil fuel emissions quickly phased out The world has experienced its first month with an average temper",
    "link": "https://www.theguardian.com/environment/2026/dec/02/average-world-temperature-hits-2c-above-preindustrial-era",
@@ -619,31 +315,10 @@
   },
   {
    "outlet": "The Guardian",
-   "headline": "Church warden jailed for lecturer’s murder faces retrial after ‘unsafe’ conviction",
-   "summary": "Benjamin Field, 36, was jailed in 2019 after being found guilty of murdering Peter Farquhar in Buckinghamshire A deputy church warden jailed for life over the death of a university",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/02/church-warden-jailed-murder-lecturer-retrial",
-   "published": "2026-12-02T15:00:59+00:00"
-  },
-  {
-   "outlet": "The Guardian",
    "headline": "The Sánchez era is over as Spain tilts to the right – but no one knows quite how far",
    "summary": "Alberto Nunez Feijóo of the People’s party will likely lead a government that will include a far-right party for the first time since Franco’s dictatorship • Don’t get This Is Euro",
    "link": "https://www.theguardian.com/world/2026/dec/02/the-sanchez-era-is-over-as-spain-moves-to-the-right-but-no-one-knows-quite-how-far",
    "published": "2026-12-02T15:27:38+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Britons should open two bank accounts in case of AI cyber-attacks, says minister",
-   "summary": "Kanishka Narayan urge public to protect themselves after government warnings to stock up on food and water Britons should consider having two bank accounts to protect themselves ag",
-   "link": "https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks",
-   "published": "2026-12-02T15:27:49+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Rosebank oilfield decision looks likely to be postponed until 2027",
-   "summary": "Energy secretary has not told regulators whether she wants to approve project which has split Labour party UK politics live – latest updates The energy secretary has not yet told r",
-   "link": "https://www.theguardian.com/politics/2026/dec/02/rosebank-oilfield-decision-likely-postponed-2027",
-   "published": "2026-12-02T16:11:53+00:00"
   },
   {
    "outlet": "The Guardian",
@@ -655,44 +330,86 @@
   {
    "outlet": "The Guardian",
    "headline": "Four in five of England’s designated river swimming spots fail water quality tests",
-   "summary": "Environment Agency rates water quality at 16 of the 20 river sites ‘poor’, meaning swimming is not recommended Four-fifths of England’s designated swimming rivers are not recommend",
+   "summary": "Environment Agency rates water quality at 16 of the 20 river sites ‘poor’, meaning swimming is not recommended Four-fifths of England’s designated river swimming spots are not reco",
    "link": "https://www.theguardian.com/environment/2026/dec/02/england-designated-river-swimming-spots-fail-water-quality-tests-environment-agency",
    "published": "2026-12-02T16:15:55+00:00"
   },
   {
    "outlet": "The Guardian",
-   "headline": "Russian drone strikes near Kyiv’s German embassy as eight killed in attacks on Ukraine’s capital – Europe live",
+   "headline": "Animal Farm, Lord of the Flies and An Inspector Calls set to be dropped from English GCSE curriculum",
+   "summary": "Draft plans for secondary schools in England to reclassify ‘modern’ literature as starting in 1960, with the aim of making education ‘more engaging’ Animal Farm, Lord of the Flies ",
+   "link": "https://www.theguardian.com/books/2026/dec/02/animal-farm-lord-of-the-flies-and-an-inspector-calls-set-to-be-dropped-from-english-gcse-curriculum",
+   "published": "2026-12-02T16:45:26+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
+   "summary": "Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in Sudan The United Arab Emirates has withdrawn from a diplomatic alli",
+   "link": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
+   "published": "2026-12-02T16:56:00+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Russian drone strikes near Kyiv’s German embassy as eight killed in attacks on Ukraine’s capital –as it happened",
    "summary": "Zelenskyy says Russia is ‘terrorising’ city with daytime attacks Oh – interesting. US secretary of state Marco Rubio is now speaking again in Brussels, and he offers some support –",
    "link": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
-   "published": "2026-12-02T16:23:17+00:00"
+   "published": "2026-12-02T17:07:32+00:00"
   },
   {
    "outlet": "The Guardian",
-   "headline": "Kyle Kennedy’s death revealed to be due to complications from blunt force injuries",
-   "summary": "Granddaughter of RFK had been paralyzed from spinal cord injury, which a family spokesperson said contributed to her death The cause of death for Kyle Kennedy , the 42-year-old gra",
-   "link": "https://www.theguardian.com/us-news/2026/dec/02/kyle-kennedy-cause-of-death",
-   "published": "2026-12-02T16:27:59+00:00"
+   "headline": "Top Paramount officials and Russia-based mercenary held secret talks during Warner Bros bidding war",
+   "summary": "Exclusive: Skydance outside counsel offered soldier-for-hire up to $100,000 for expenses linked to ‘business transactions that are unconsummated’ Several top Skydance executives di",
+   "link": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/02/paramount-skydance-russia-mercenary",
+   "published": "2026-12-02T17:08:22+00:00"
   },
   {
    "outlet": "The Guardian",
-   "headline": "Judges to be required to warn juries about rape myths amid Russell Brand trial fallout",
-   "summary": "Victims’ commissioner for England and Wales hails plans, after jury was told Brand complainants ‘had not resisted’ Judges in England and Wales will be legally required to warn juri",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/02/rape-myths-new-bill-uk-judges-warn-juries",
-   "published": "2026-12-02T16:30:15+00:00"
+   "headline": "Mirror, mirror on the wall, who is Kemi’s ‘purest’ Tory of all?",
+   "summary": "Ken Clarke, Michael Heseltine and John Major would be hard pushed to sign up to Kemi’s demands on Brexit, ECHR and net zero A stopped clock and all that. Believe it or not, Nigel F",
+   "link": "https://www.theguardian.com/politics/2026/dec/02/kemi-badenoch-pmqs-tory-purity-test-andy-burnham",
+   "published": "2026-12-02T17:12:13+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "German embassy damaged in wave of Russian attacks on Kyiv",
+   "summary": "Drone strike near building comes hours after Moscow again calls on western diplomats to leave Ukrainian capital A Russian drone struck near the entrance to the German embassy in Ky",
+   "link": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
+   "published": "2026-12-02T17:12:21+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Coles and Woolworths multi-buy deals can leave shoppers worse off and at risk of exploitation, data shows",
+   "summary": "Multi-buy offers might offer customers ‘illusion of saving’ when in fact they are spending more than when individual items on special, one expert says Get our breaking news email ,",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/03/how-coles-woolworths-multi-buy-special-deals-prices-can-leave-shoppers-worse-off",
+   "published": "2026-12-02T17:24:44+00:00"
   },
   {
    "outlet": "The Guardian",
    "headline": "Tories claim Rosebank oilfield delay shows Labour ‘cannot be trusted to deliver energy security’ – UK politics live",
    "summary": "Delay comes amid internal Labour party battles over whether to drill in UK’s biggest undeveloped field in the North Sea Ed Miliband , the foreign secretary, has announced that Brit",
    "link": "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates",
-   "published": "2026-12-02T16:39:20+00:00"
+   "published": "2026-12-02T17:40:57+00:00"
   },
   {
-   "outlet": "The Intercept",
-   "headline": "Living on Base Is Hard Enough Without Stephen Miller Next Door, Say Military Families",
-   "summary": "The spouse of a Pentagon officer said having civilian officials like Miller and Pete Hegseth living on bases politicizes the military and risks their safety. The post Living on Bas",
-   "link": "https://theintercept.com/2026/12/01/hegseth-miller-rubio-military-housing/",
-   "published": "2026-12-01T17:41:32+00:00"
+   "outlet": "The Guardian",
+   "headline": "Rosebank oilfield decision likely to be postponed until 2027",
+   "summary": "Energy secretary has not yet told regulators whether she wants to approve project that has split Labour party UK politics live – latest updates The energy secretary has not yet tol",
+   "link": "https://www.theguardian.com/politics/2026/dec/02/rosebank-oilfield-decision-likely-postponed-2027",
+   "published": "2026-12-02T17:41:46+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Channel 4 fights claim ‘paused’ Huw Edwards documentary was due to political pressure",
+   "summary": "Broadcaster defends its decision to pull documentary, but critics fear 11th hour removal may embolden MPs to get shows cancelled Channel 4 was fighting to prevent the furore over i",
+   "link": "https://www.theguardian.com/media/2026/dec/02/channel-4-huw-edwards-documentary-political-pressure",
+   "published": "2026-12-02T17:51:14+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Lead azide detonation in Iowa left no toxic dust, says independent testing team",
+   "summary": "University of Iowa researchers found no elevated levels of lead in expected path of toxic plume after army detonation The detonation of 5 tons (4.54 metric tons) of dangerous lead ",
+   "link": "https://www.theguardian.com/us-news/2026/dec/02/iowa-lead-detonation-toxicity-testing",
+   "published": "2026-12-02T17:54:07+00:00"
   },
   {
    "outlet": "The Intercept",
@@ -829,13 +546,6 @@
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Trump's call with Eisenkot was an act of political pragmatism, not an endorsement - analysis",
-   "summary": "“Bibi is tough on Iran, but I’ve heard you might be even tougher,” Trump reportedly told Eisenkot during the call, as he sought to gauge his position on Iran, according to Axios.",
-   "link": "https://www.jpost.com/israel-news/article-916888",
-   "published": "2026-12-02T18:06:37+00:00"
-  },
-  {
-   "outlet": "The Jerusalem Post",
    "headline": "Israel eyes $100 billion in defense exports as global demand for military technology surges",
    "summary": "Senior defense official Brig.-Gen. Nir Weingold said Israel is on track to reach $100 billion in defense exports over the next five years, fueled by global demand for battle-tested",
    "link": "https://www.jpost.com/defense-and-tech/article-916891",
@@ -856,11 +566,11 @@
    "published": "2026-12-02T18:26:00+00:00"
   },
   {
-   "outlet": "The Moscow Times",
-   "headline": "Deripaska’s Family Regains Control of $65M London Mansion",
-   "summary": "The mansion had been occupied by pro-Ukraine activists in March 2022, the same month Britain sanctioned Deripaska.",
-   "link": "https://www.themoscowtimes.com/2026/12/01/deripaska-s-family-regains-control-of-65m-london-mansion-a812424",
-   "published": "2026-12-01T16:54:53+00:00"
+   "outlet": "The Jerusalem Post",
+   "headline": "Netanyahu renews unity government offer, Eisenkot accuses him of insincerity",
+   "summary": "Netanyahu said he was willing to forgo the first term in a premiership rotation agreement, while Eisenkot accused the outgoing prime minister of refusing to discuss core policy iss",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916900",
+   "published": "2026-12-02T19:16:46+00:00"
   },
   {
    "outlet": "The Moscow Times",
@@ -900,7 +610,7 @@
   {
    "outlet": "The Moscow Times",
    "headline": "Moscow Summons Albanian and Libyan Ambassadors Over Ukrainian Attack on Warship in Benghazi",
-   "summary": "Russia’s Foreign Ministry claimed Ukraine had launched naval drones from Albanian territory to strike and sink the Russian warship last month.",
+   "summary": "Russia’s Foreign Ministry claimed Ukraine had launched naval drones from Albanian territory to strike and sink the corvette Mercury last month.",
    "link": "https://www.themoscowtimes.com/2026/12/02/moscow-summons-albanian-and-libyan-ambassadors-over-ukrainian-attack-on-warship-a812431",
    "published": "2026-12-02T15:40:38+00:00"
   },
@@ -913,10 +623,31 @@
   },
   {
    "outlet": "The Moscow Times",
-   "headline": "At Least 6 Killed in Russian Strike on Kharkiv Bus Station",
+   "headline": "Russia Pounds Ukraine With Waves of Drones, Kills at Least 17",
    "summary": "The attacks also plunged parts of Ukraine into darkness, with eight regions losing power overnight, the energy ministry said.",
-   "link": "https://www.themoscowtimes.com/2026/12/02/at-least-6-killed-in-russian-strike-on-kharkiv-bus-station-a812433",
+   "link": "https://www.themoscowtimes.com/2026/12/02/russia-pounds-ukraine-with-waves-of-drones-kills-at-least-17-a812433",
    "published": "2026-12-02T16:47:26+00:00"
+  },
+  {
+   "outlet": "The Moscow Times",
+   "headline": "Ukrainian Drone Attacks Trigger Power Outages in Belgorod",
+   "summary": "Local media reported that power was eventually restored after officials warned of possible disruption to water supplies and other utilities.",
+   "link": "https://www.themoscowtimes.com/2026/12/02/ukrainian-drone-attacks-trigger-power-outages-in-belgorod-a812434",
+   "published": "2026-12-02T16:53:31+00:00"
+  },
+  {
+   "outlet": "The Moscow Times",
+   "headline": "Putin Says Heart Disease Is Russia’s Leading Cause of Death",
+   "summary": "A Bloomberg analysis based on leaked Rosstat records found that the war in Ukraine was the leading cause of death among men aged 18 to 39 in nearly every Russian region.",
+   "link": "https://www.themoscowtimes.com/2026/12/02/putin-says-heart-disease-is-russia-s-leading-cause-of-death-a812435",
+   "published": "2026-12-02T17:08:16+00:00"
+  },
+  {
+   "outlet": "The Moscow Times",
+   "headline": "Russia’s Economy Can Withstand Standoff With NATO, Kremlin Says",
+   "summary": "The Economic Development Ministry has estimated growth at 0.8% for the first nine months of the year.",
+   "link": "https://www.themoscowtimes.com/2026/12/02/russia-s-economy-can-withstand-standoff-with-nato-kremlin-says-a812436",
+   "published": "2026-12-02T17:31:48+00:00"
   }
  ]
 }

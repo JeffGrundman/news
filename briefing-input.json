@@ -1,5 +1,5 @@
 {
- "built": "2026-12-02T16:47:45.919362+00:00",
+ "built": "2026-12-02T18:13:32.444255+00:00",
  "window_hours": 24,
  "part": "briefing-input.json",
  "all_parts": [
@@ -15,33 +15,20 @@
   "CBC",
   "Christian Science Monitor",
   "CNBC",
-  "Daily Maverick"
+  "Daily Maverick",
+  "DW News",
+  "FactCheck.org"
  ],
- "story_count": 125,
+ "story_count": 138,
  "feeds_with_problems": [
   "https://san.com/feed/: no items (page began: <!doctype html> <html lang=\"en\"> <head> \t<meta charset=\"utf-8\"> \t<meta name=\"vie)",
   "https://www.positive.news/feed/: HTTP 403",
-  "https://www.factcheck.org/feed/: HTTP 403",
   "https://www.thestar.com.my/rss/News/World: HTTP 404",
   "https://kyivindependent.com/feed/: HTTP 404",
   "https://www.timesofisrael.com/feed/: HTTP 403",
   "https://www.haaretz.com/cmlink/1.4605090: HTTP 403"
  ],
  "stories": [
-  {
-   "outlet": "Ars Technica",
-   "headline": "RFK Jr. announces MAHA mom will take over at FDA as acting commissioner",
-   "summary": "Sara Brenner has experience at the FDA but shares Kennedy's anti-vaccine views.",
-   "link": "https://arstechnica.com/health/2026/12/maha-mom-and-rfk-jr-ally-named-as-acting-fda-head-after-trumps-pick-flamed-out/",
-   "published": "2026-12-01T17:32:56+00:00"
-  },
-  {
-   "outlet": "Ars Technica",
-   "headline": "Behold, the trailer for Amazon MGM's live-action Voltron",
-   "summary": "\"Five champions to guard against evil and fashion a titan to stand before the most dire of threats.\"",
-   "link": "https://arstechnica.com/culture/2026/12/behold-the-trailer-for-amazon-mgms-live-action-voltron/",
-   "published": "2026-12-01T18:07:21+00:00"
-  },
   {
    "outlet": "Ars Technica",
    "headline": "Best Buy confirms Blu-ray discs are returning to most of its stores",
@@ -121,38 +108,17 @@
   },
   {
    "outlet": "Ars Technica",
-   "headline": "Amazon to pay $20M to settle California fight over hazardous waste dumping",
+   "headline": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
    "summary": "State spent years digging through Amazon's trash to prevent pollution.",
    "link": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/",
    "published": "2026-12-02T16:32:33+00:00"
   },
   {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "France seeks answers over 15 French nationals detained in Congo",
-   "summary": "France is seeking clarification over the arrests of 15 French nationals detained in Congo for more than three weeks",
-   "link": "https://abcnews.com/Business/wireStory/france-seeks-answers-15-french-nationals-detained-congo-138572394",
-   "published": "2026-12-01T17:43:43+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "Netflix fined by Italian court over a movie joke about Michelangelo's David",
-   "summary": "An Italian appeals court has ordered Netflix to pay 420,000 euros ($445,000) over a scene in the 2019 action film “6 Underground,” starring Ryan Reynolds, that used an unauthorized",
-   "link": "https://abcnews.com/Business/wireStory/netflix-fined-italian-court-movie-joke-michelangelos-david-138571567",
-   "published": "2026-12-01T17:43:46+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "UNESCO adds Black Christ pilgrimage and Maya cooking traditions to cultural heritage list",
-   "summary": "UNESCO has added the pilgrimage honoring the Black Christ of Esquipulas and Guatemala’s Maya sauces, known as recados, to its list of intangible cultural heritage",
-   "link": "https://abcnews.com/International/wireStory/unesco-adds-black-christ-pilgrimage-maya-cooking-traditions-138571569",
-   "published": "2026-12-01T17:45:56+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "India’s lower house passes landmark legislation to expand Parliament",
-   "summary": "India’s lower house of Parliament has passed a landmark bill to expand the national legislature and reserve more seats for women",
-   "link": "https://abcnews.com/International/wireStory/indias-lower-house-passes-landmark-legislation-expand-parliament-138562660",
-   "published": "2026-12-01T18:28:16+00:00"
+   "outlet": "Ars Technica",
+   "headline": "How new materials can beat copper for internal chip wiring",
+   "summary": "Wiring connections between transistors is a major bottleneck on chip performance.",
+   "link": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
+   "published": "2026-12-02T17:05:18+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
@@ -160,13 +126,6 @@
    "summary": "A car bomb has exploded in a town in north-central Mexico",
    "link": "https://abcnews.com/International/wireStory/car-bomb-shakes-town-north-central-mexico-injuries-138576271",
    "published": "2026-12-01T19:26:10+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "Suspicious package investigated at British airbase that includes US personnel",
-   "summary": "Authorities are investigating reports of a suspicious package at a British air force base housing U.S. and NATO intelligence personnel",
-   "link": "https://abcnews.com/International/wireStory/suspicious-package-investigated-british-airbase-includes-us-personnel-138576062",
-   "published": "2026-12-01T19:26:14+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
@@ -184,24 +143,10 @@
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "Testing of Ebola vaccine begins in Congo, where more than 6,000 people have died",
-   "summary": "The first vaccine designed specifically to protect against a rare virus that causes Ebola has begun testing in Congo, where the disease has killed more than 6,000 people in the cou",
-   "link": "https://abcnews.com/International/wireStory/testing-ebola-vaccine-begins-congo-6000-people-died-138562980",
-   "published": "2026-12-01T21:38:20+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
    "headline": "US Coast Guard ramps up presence in Puerto Rico as drug operations in the Caribbean face scrutiny",
    "summary": "The top commander of the U.S. Coast Guard is visiting Puerto Rico as scrutiny over drug operations in the Caribbean intensifies",
    "link": "https://abcnews.com/International/wireStory/us-coast-guard-ramps-presence-puerto-rico-drug-138578402",
    "published": "2026-12-01T21:38:35+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "Delcy Rodríguez says Venezuela will issue pardons in December for protest participants",
-   "summary": "Venezuela’s acting President Delcy Rodríguez plans to issue pardons in December for those involved in opposition-led protests",
-   "link": "https://abcnews.com/International/wireStory/delcy-rodrguez-venezuela-issue-pardons-december-protest-participants-138580877",
-   "published": "2026-12-01T22:34:43+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
@@ -226,6 +171,13 @@
   },
   {
    "outlet": "Associated Press, via ABC News",
+   "headline": "A royal look for the perfect shot at Thailand’s Buddhist temples",
+   "summary": "At Bangkok’s Buddhist temples, tourists dress in traditional Thai clothing to pose for photographs",
+   "link": "https://abcnews.com/International/wireStory/royal-perfect-shot-thailands-buddhist-temples-138585488",
+   "published": "2026-12-02T05:46:21+00:00"
+  },
+  {
+   "outlet": "Associated Press, via ABC News",
    "headline": "Billionaire Warren Buffett’s best and worst investments over the years",
    "summary": "Over decades honing a considered, steady approach to investing, Warren Buffett became one of the world’s richest people and most accomplished investors",
    "link": "https://abcnews.com/Business/wireStory/billionaire-warren-buffetts-best-worst-investments-years-138591398",
@@ -237,13 +189,6 @@
    "summary": "Cambodian Prime Minister Hun Manet has ordered an investigation into claims that citizens are being lured to Russia with job offers, only to be forced into fighting in Ukraine",
    "link": "https://abcnews.com/International/wireStory/cambodia-investigate-viral-plea-purportedly-man-forced-fight-138592351",
    "published": "2026-12-02T09:42:34+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "China and North Korea draw closer as Xi says he and Kim agree to deepen cooperation",
-   "summary": "China and North Korea are celebrating their deepening cooperation during North Korean leader Kim Jong Un's state visit to China",
-   "link": "https://abcnews.com/International/wireStory/china-north-korea-draw-closer-xi-kim-agree-138591813",
-   "published": "2026-12-02T11:06:26+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
@@ -303,24 +248,10 @@
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "At least 7 migrants deported from the US injured in building fire",
-   "summary": "A fire has broken out in a building housing migrants deported from the U.S. in the Central African Republic, injuring several inmates",
-   "link": "https://abcnews.com/International/wireStory/7-migrants-deported-us-injured-central-african-republic-138593900",
-   "published": "2026-12-02T14:02:20+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
    "headline": "Clashes in Indonesia's Papua region after protests leave 17 dead",
    "summary": "Violence across Indonesia’s Papua region has killed at least 17 people as tensions surged around the anniversary of Papua’s 1961 declaration of independence",
    "link": "https://abcnews.com/International/wireStory/violent-clashes-indonesias-papua-region-after-independence-anniversary-138597074",
    "published": "2026-12-02T14:10:36+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "El Niño fuels Amazon wildfires as offenders replace chain saws with flames: officials",
-   "summary": "Brazilian authorities say environmental offenders are increasingly using fire to clear the Amazon rainforest as climate change makes it hotter and drier",
-   "link": "https://abcnews.com/International/wireStory/el-nio-fuels-amazon-wildfires-offenders-replace-chain-138598686",
-   "published": "2026-12-02T14:16:48+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
@@ -331,24 +262,17 @@
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "UNESCO recognizes Palestinian bread as intangible world heritage",
-   "summary": "UNESCO added ka'ak al-Quds, Jerusalem’s ring-shaped sesame bread, to its Intangible Cultural Heritage list on Wednesday",
-   "link": "https://abcnews.com/International/wireStory/unesco-recognizes-palestinian-bread-intangible-world-heritage-138599708",
-   "published": "2026-12-02T15:44:40+00:00"
+   "headline": "Paraguay charges ex-first lady with laundering $350,000 in cash used to furnish summer home",
+   "summary": "Paraguayan prosecutors have charged former first lady Leticia Ocampos with illicit enrichment and money laundering",
+   "link": "https://abcnews.com/International/wireStory/paraguay-charges-lady-laundering-350000-cash-furnish-summer-138603979",
+   "published": "2026-12-02T17:48:57+00:00"
   },
   {
-   "outlet": "BBC News",
-   "headline": "More than 220 migrants die after boat capsizes off Mauritania, official says",
-   "summary": "It is the latest in a series of tragedies along the dangerous migration route to Spain's Canary Islands.",
-   "link": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-01T17:24:49+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-   "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
-   "link": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-01T17:47:29+00:00"
+   "outlet": "Associated Press, via ABC News",
+   "headline": "British police arrest 2 in London suburb on suspicion of aiding Iranian intelligence",
+   "summary": "Counterterror police have arrested a man and woman in a London suburb on suspicion of assisting Iran’s foreign intelligence service",
+   "link": "https://abcnews.com/International/wireStory/british-police-arrest-2-london-suburb-suspicion-aiding-138605996",
+   "published": "2026-12-02T17:56:13+00:00"
   },
   {
    "outlet": "BBC News",
@@ -373,17 +297,17 @@
   },
   {
    "outlet": "BBC News",
-   "headline": "Mass trial of more than 560 alleged gang members begins in El Salvador",
-   "summary": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them.",
-   "link": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-01T22:32:29+00:00"
-  },
-  {
-   "outlet": "BBC News",
    "headline": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
    "summary": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
    "link": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-02T00:23:36+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "India wants a bigger parliament – but who wins, who loses?",
+   "summary": "India's delimitation will redraw electoral boundaries and test the balance between population and federal fairness.",
+   "link": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-02T01:15:13+00:00"
   },
   {
    "outlet": "BBC News",
@@ -492,10 +416,10 @@
   },
   {
    "outlet": "BBC News",
-   "headline": "California officials vote to strip John Wayne's name from airport",
-   "summary": "California officials voted to strip the late star's name from an Orange County airport over past racist remarks he'd made.",
-   "link": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-02T12:26:33+00:00"
+   "headline": "Where will Warren Buffett's billions go?",
+   "summary": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.",
+   "link": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-02T13:11:25+00:00"
   },
   {
    "outlet": "BBC News",
@@ -510,20 +434,6 @@
    "summary": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
    "link": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-02T14:53:53+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Paraguay's ex-first lady arrested in wake of bank collapse",
-   "summary": "Leticia Ocampos, wife of jailed former President Santiago Peña, is suspected of money laundering, which she denies.",
-   "link": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-02T15:24:09+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Rubio warns Ukraine war risks spreading into other countries",
-   "summary": "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
-   "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-02T15:39:51+00:00"
   },
   {
    "outlet": "BBC News",
@@ -561,6 +471,34 @@
    "published": "2026-12-02T16:38:35+00:00"
   },
   {
+   "outlet": "BBC News",
+   "headline": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
+   "summary": "Police had accused the long-distance runners of trespassing at the archaeological area in the Atacama desert.",
+   "link": "https://www.bbc.co.uk/news/articles/cqkg7dpwe4dgo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-02T16:57:18+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
+   "summary": "Leticia Ocampos, wife of jailed former President Santiago Peña, denies being a co-perpetrator in the collapse which triggered a financial crisis.",
+   "link": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-02T17:17:36+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Rubio warns Ukraine war risks spreading into other countries",
+   "summary": "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+   "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-02T17:43:20+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Trump condemns decision to strip John Wayne's name from California airport",
+   "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
+   "link": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-02T17:59:24+00:00"
+  },
+  {
    "outlet": "BNO News",
    "headline": "Warren Buffett, billionaire investor who built Berkshire Hathaway, dies at 96",
    "summary": "Warren Buffett, the investor known as the “Oracle of Omaha” who built Berkshire Hathaway into a trillion-dollar company, has died, the company announced. He was 96. Berkshire Hatha",
@@ -594,27 +532,6 @@
    "summary": "U.S. Rep. Ayanna Pressley was taken to a hospital after experiencing severe head pain on the House floor in Washington, D.C., according to her office. Pressley experienced what her",
    "link": "https://bnonews.com/index.php/2026/12/rep-ayanna-pressley-taken-to-hospital-after-head-pain-at-u-s-capitol/",
    "published": "2026-12-02T07:11:28+00:00"
-  },
-  {
-   "outlet": "CBC",
-   "headline": "FAA chief defends Trump's multi-billion dollar call to modernize air-traffic control system",
-   "summary": "The head of the U.S. Federal Aviation Administration faced a grilling on Capitol Hill on Tuesday from lawmakers seeking answers about the nationwide ground stop last month that tri",
-   "link": "https://www.cbc.ca/news/world/faa-administrator-air-traffic-control-ground-stop-hearing-9.7443193?cmp=rss",
-   "published": "2026-12-01T17:18:14+00:00"
-  },
-  {
-   "outlet": "CBC",
-   "headline": "British actor Michael Caine dead at 93",
-   "summary": "Michael Caine, the urbane, Oscar-winning British actor known for movies from Alfie and The Italian Job to Hannah and Her Sisters and the Batman franchise, has died at the age of 93",
-   "link": "https://www.cbc.ca/news/entertainment/michael-caine-obituary-9.7443402?cmp=rss",
-   "published": "2026-12-01T17:33:07+00:00"
-  },
-  {
-   "outlet": "CBC",
-   "headline": "IN PHOTOS | Estonia-Russia border crossing closures",
-   "summary": "Estonia has officially closed its three main land border crossings with Russia over Russian intelligence agencies exploiting border crossings as part of wide-ranging sabotage opera",
-   "link": "https://www.cbc.ca/news/world/estonia-russia-border-crossings-photo-scroller-9.7443082?cmp=rss",
-   "published": "2026-12-01T17:50:54+00:00"
   },
   {
    "outlet": "CBC",
@@ -695,10 +612,24 @@
   },
   {
    "outlet": "CBC",
-   "headline": "Central Kyiv, Kharkiv bus station hit in Russian attacks that kill at least 11 across Ukraine",
-   "summary": "A total of 11 people were killed across Ukraine on Wednesday, with Russia striking a bus station in Kharkiv, and cars and other structures set ablaze near a historic opera house in",
+   "headline": "Central Kyiv, Kharkiv bus station hit in Russian attacks that kill at least 17 across Ukraine",
+   "summary": "At least 17 people were killed across Ukraine on Wednesday, with Russia striking a bus station in Kharkiv, and cars and other structures set ablaze near a historic opera house in K",
    "link": "https://www.cbc.ca/news/world/russia-attack-kharkiv-bus-station-9.7444459?cmp=rss",
    "published": "2026-12-02T11:57:51+00:00"
+  },
+  {
+   "outlet": "CBC",
+   "headline": "Technical glitch that grounded flights won't happen again, says U.S. transportation secretary",
+   "summary": "An IT failure that triggered a nationwide ground stop of aircraft across the U.S. won't happen again, U.S. Transportation Secretary Sean Duffy told lawmakers on Capitol Hill on Wed",
+   "link": "https://www.cbc.ca/news/world/ground-stop-transportation-secretary-sean-duffy-committee-9.7444815?cmp=rss",
+   "published": "2026-12-02T17:00:53+00:00"
+  },
+  {
+   "outlet": "CBC",
+   "headline": "Pope Leo condemns 'racist' Israeli settler attacks on churches in West Bank",
+   "summary": "Pope Leo condemned what he described as \"racist\" and \"anti-Christian\" attacks by Israeli settlers on Christian churches recently in the occupied West Bank, speaking at his general ",
+   "link": "https://www.cbc.ca/news/world/pope-leo-west-bank-violence-9.7444944?cmp=rss",
+   "published": "2026-12-02T17:53:24+00:00"
   },
   {
    "outlet": "Christian Science Monitor",
@@ -727,34 +658,6 @@
    "summary": "Allegiant Air is adding Amazon Leo in-flight Wi-Fi, the last of the major U.S. carriers to pick an internet provider.",
    "link": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html",
    "published": "2026-12-02T06:00:01+00:00"
-  },
-  {
-   "outlet": "Daily Maverick",
-   "headline": "LAB RATS: Young chemists pitch their innovative products to a panel of ‘dragons’",
-   "summary": "Nelson Mandela University’s formulation science honours students spent a year developing products in the lab, then had 15 minutes each to sell them as a viable business proposition",
-   "link": "https://www.dailymaverick.co.za/article/2026-12-01-young-chemists-pitch-their-innovative-products-to-a-panel-of-dragons/",
-   "published": "2026-12-01T21:53:30+00:00"
-  },
-  {
-   "outlet": "Daily Maverick",
-   "headline": "Gqeberha’s new brooms are in, but will they sweep as promised?",
-   "summary": "Residents are ready to do their bit to clean up Nelson Mandela Bay. But volunteer brooms cannot replace municipal services, and the first budget will show whether the new administr",
-   "link": "https://www.dailymaverick.co.za/opinionista/2026-12-01-gqeberhas-new-brooms-are-in-but-will-they-sweep-as-promised/",
-   "published": "2026-12-01T21:53:46+00:00"
-  },
-  {
-   "outlet": "Daily Maverick",
-   "headline": "The Tuesday Morning Media Massacre — when seven SA newspapers died",
-   "summary": "Folding six historic city newspapers and Business Report into a single national title strips South Africa’s urban centres of vital local watchdogs, civic identity and public debate",
-   "link": "https://www.dailymaverick.co.za/opinionista/2026-12-01-the-tuesday-morning-media-massacre-when-seven-sa-newspapers-died/",
-   "published": "2026-12-01T21:56:11+00:00"
-  },
-  {
-   "outlet": "Daily Maverick",
-   "headline": "Rehab and release: Homeward bound — four bewhiskered visitors set to swim from Gqeberha to Antarctica",
-   "summary": "After a brief stay at Bayworld in Gqeberha, four seals have been rehabilitated and are ready to be released into the ocean for their long journey home – towards the waters of Antar",
-   "link": "https://www.dailymaverick.co.za/article/2026-12-01-homeward-bound-four-bewhiskered-visitors-set-to-swim-from-gqeberha-to-antarctica/",
-   "published": "2026-12-01T22:05:53+00:00"
   },
   {
    "outlet": "Daily Maverick",
@@ -902,6 +805,195 @@
    "summary": "One of Africa’s best young soccer coaches, who just happens to be South African, has started off his latest coaching role with a perfect winning record. Rulani Mokwena has won all ",
    "link": "https://www.dailymaverick.co.za/article/2026-12-02-flying-high-in-cairo-rulani-mokwenas-unstoppable-journey-of-ambition-and-triumph-at-pyramids/",
    "published": "2026-12-02T18:36:25+00:00"
+  },
+  {
+   "outlet": "Daily Maverick",
+   "headline": "THE FINANCIAL WELLNESS COACH: How to turn a R2.8m property sale into guaranteed lifelong income",
+   "summary": "These investment strategies could turn R2.8-million from a property sale into sustainable retirement income while balancing emergencies, inheritance and long-term financial securit",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-02-how-to-turn-a-r28m-property-sale-into-guaranteed-lifelong-income/",
+   "published": "2026-12-02T18:48:00+00:00"
+  },
+  {
+   "outlet": "Daily Maverick",
+   "headline": "CALL FOR SCRUTINY OP-ED: When the hunting industry goes to court, who defends South Africa’s wildlife?",
+   "summary": "Two court cases, repeated administrative failures and hundreds of animals earmarked for potential trophy exports. Environment Minister David Maynier must explain how his department",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-02-when-the-hunting-industry-goes-to-court-who-defends-south-africas-wildlife/",
+   "published": "2026-12-02T19:30:00+00:00"
+  },
+  {
+   "outlet": "Daily Maverick",
+   "headline": "OPEN SECRETS: Behind Eskom’s coal contracts lie costly commitments that could undermine the energy transition",
+   "summary": "Last week, Open Secrets released to the public previously undisclosed Eskom coal supply contracts. In a week that saw both the collapse of negotiations towards a new agreement to s",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-02-behind-eskoms-coal-contracts-lie-costly-commitments-that-could-undermine-the-energy-transition/",
+   "published": "2026-12-02T19:30:14+00:00"
+  },
+  {
+   "outlet": "Daily Maverick",
+   "headline": "Business Reflection: Loaded for Bear: How title deeds can revive ‘dead capital’ and boost BBBEE",
+   "summary": "Granting title deeds to state-owned farmland could unlock billions in ‘dead capital’, empowering black farmers, expanding credit and investment, strengthening food security and del",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-02-loaded-for-bear-how-title-deeds-can-revive-dead-capital-and-boost-bbbee/",
+   "published": "2026-12-02T19:45:33+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "Germany: Ford to end Cologne vehicle production",
+   "summary": "About 2,300 jobs in the German city of Cologne would be impacted by the decision. The move is the latest setback for Germany's beleaguered auto sector.",
+   "link": "https://www.dw.com/en/germany-ford-to-end-cologne-vehicle-production/a-80104444?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-01T20:44:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "Warren Buffett: Oracle of Omaha dies",
+   "summary": "US business magnate Warren Buffett was one of the world's most successful investors. His fans loved him for his inspiring quotes and fondly called him the \"Oracle of Omaha.\" Buffet",
+   "link": "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-02T00:26:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "NBA's €10-billion European bet — will it pay off?",
+   "summary": "The NBA is pushing a €10-billion plan to aid development of a European league by 2027 — but opposition from EuroLeague, skeptical economists and an unclear format raise serious dou",
+   "link": "https://www.dw.com/en/nba-s-€10-billion-european-bet-will-it-pay-off/a-80095886?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-02T07:41:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "Thai court upholds Thaksin Shinawatra's acquittal in royal insult case",
+   "summary": "In the latest twist in the legal saga of one of Thailand's most influential political figures, the appeals court upheld a lower court's ruling that his 2015 remarks did not violate",
+   "link": "https://www.dw.com/en/thai-court-upholds-thaksin-shinawatra-s-acquittal-in-royal-insult-case/a-80113181?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-02T08:03:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "Azerbaijan between Ukraine and Russia: a risky balancing act?",
+   "summary": "Azerbaijan is expanding cooperation with Kyiv while maintaining close ties with Moscow. The partnership offers Baku a new market and military expertise but also raises questions ab",
+   "link": "https://www.dw.com/en/azerbaijan-between-ukraine-and-russia-a-risky-balancing-act/a-80106056?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-02T08:23:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "Germany news: Interior Minister Dobrindt hesitant on fireworks ban",
+   "summary": "Despite a survey saying most Germans want restrictions, a top government official is skeptical of a ban. State interior ministers also debating a bill to make it easier to deport h",
+   "link": "https://www.dw.com/en/germany-news-interior-minister-dobrindt-hesitant-on-fireworks-ban/live-80113372?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-02T08:33:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "North Korea's Kim Jong Un seeks stronger strategic ties with China",
+   "summary": "Kim's rare state visit to Beijing highlights North Korea's focus on its most important ally and comes amid speculations of backchannel diplomacy with the US.",
+   "link": "https://www.dw.com/en/north-korea-s-kim-jong-un-seeks-stronger-strategic-ties-with-china/a-80113986?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-02T09:53:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "UAE pulls out of Sudan 'Quad' mediation group",
+   "summary": "Abu Dhabi said its vision for an \"immediate\" and unconditional ceasefire did not have consensus within the group and it would no longer be party to talks regarding Sudan.",
+   "link": "https://www.dw.com/en/uae-pulls-out-of-sudan-quad-mediation-group/a-80115079?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-02T10:39:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "International efforts intensify to revive stalled Libya talks",
+   "summary": "Both of Libya's rival administrations are strengthening ties with Turkey as all sides hope to benefit from the Mediterranean deal that the EU opposes. Is this the beginning of the ",
+   "link": "https://www.dw.com/en/international-efforts-intensify-to-revive-stalled-libya-talks/a-80108729?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-02T10:55:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "Pentagon says China tested a space weapon",
+   "summary": "China says it has always been committed to the peaceful use of outer space, but US President Trump has reacted by saying the US \"also tests weapons in space.\"",
+   "link": "https://www.dw.com/en/pentagon-says-china-tested-a-space-weapon/a-80116497?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-02T12:13:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "Pope Leo condemns 'racist' West Bank church attacks by Israeli settlers",
+   "summary": "The pope said he was particularly close to Palestinian Christian communities after two churches were hit by arson. In a rare move, the Israeli military has dismantled some settler ",
+   "link": "https://www.dw.com/en/pope-leo-condemns-racist-west-bank-church-attacks-by-israeli-settlers/a-80115416?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-02T12:18:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "A lesson for Netflix: Why ancient statues have small penises",
+   "summary": "Netflix has been slapped with a huge fine for a joke about the short penis of Michelangelo's David. If the film producers had lived in ancient times, their judgment of the penis's ",
+   "link": "https://www.dw.com/en/a-lesson-for-netflix-why-ancient-statues-have-small-penises/a-65151780?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-02T12:28:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "Germany's plans for Rwanda deportations face criticism",
+   "summary": "It's only a pilot project, but Germany's plan to send asylum seekers to deportation centers in Rwanda has already sparked strong opposition.",
+   "link": "https://www.dw.com/en/germany-s-plans-for-rwanda-deportations-face-criticism/a-80117312?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-02T12:49:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "Looksmaxxing: The online trend pushing young men to extremes",
+   "summary": "Looksmaxxing starts with skincare and the gym. For some young men, it ends with starvation, steroids and hitting their own faces. A researcher explains why they do it and when it t",
+   "link": "https://www.dw.com/en/looksmaxxing-the-online-trend-pushing-young-men-to-extremes/a-80059034?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-02T12:59:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "Japan's nuclear-powered submarine plans open divisive defense debate",
+   "summary": "Japan now believes it needs a greater military capability to keep its rivals at bay. Anti-nuclear campaigners say submarines are risky, expensive and breach existing constitutional",
+   "link": "https://www.dw.com/en/japan-s-nuclear-powered-submarine-plans-open-divisive-defense-debate/a-80116889?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-02T13:07:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "Germany: AfD politician's past with Russian military-patriotic groups",
+   "summary": "A video of shooting training in Russia and emails sent to a Russian military-patriotic youth organization. How a German AfD politician tried to establish a joint \"military-patrioti",
+   "link": "https://www.dw.com/en/germany-afd-politician-s-past-with-russian-military-patriotic-groups/a-80115855?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-02T14:14:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "Will India's election map reform tilt the political playing field?",
+   "summary": "A plan to expand parliament and redraw constituencies has prompted warnings from opposition politicians that election maps could be rigged to favor one side.",
+   "link": "https://www.dw.com/en/will-india-s-election-map-reform-tilt-the-political-playing-field/a-80118942?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-02T14:35:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "How much influence does China have over Southeast Asia's billionaires?",
+   "summary": "Many of the wealthiest business families in Southeast Asia trace their ancestry to China, raising questions about Beijing's leverage on their longstanding commercial networks in th",
+   "link": "https://www.dw.com/en/how-much-influence-does-china-have-over-southeast-asia-s-billionaires/a-80118019?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-02T14:52:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "Ukraine: Drone strike sparks fire near German Embassy in Kyiv",
+   "summary": "Ukrainian President Volodymyr Zelenskyy said at least 8 people were killed in a Russian drone strike that he said damaged Germany's embassy. The strike came after overnight attacks",
+   "link": "https://www.dw.com/en/ukraine-drone-strike-sparks-fire-near-german-embassy-in-kyiv/a-80116890?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-02T15:14:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "Ford's long history of car production in Germany comes to an end",
+   "summary": "US automaker Ford built cars in Cologne for nearly 100 years. By June 2028, that will end and Ford will no longer build any cars in Germany. It marks the end of an era and serves a",
+   "link": "https://www.dw.com/en/ford-s-long-history-of-car-production-in-germany-comes-to-an-end/a-80118866?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-02T15:17:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "Russia threatens Munich Olympic bid over hockey ban",
+   "summary": "Russia's sports minister has warned that Munich's Olympic bid could be annulled if Russia is excluded from next year's Ice Hockey World Championship in Germany. The IOC has decline",
+   "link": "https://www.dw.com/en/russia-threatens-munich-olympic-bid-over-hockey-ban/a-80119550?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-02T15:31:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "NATO: 'No consensus' on shooting down Russian missiles over Ukraine",
+   "summary": "NATO foreign ministers gathered in Brussels to discuss how to confront Moscow as the war in Ukraine drags on and the US challenges the alliance from within. Follow DW for the lates",
+   "link": "https://www.dw.com/en/nato-no-consensus-on-shooting-down-russian-missiles-over-ukraine/live-80113178?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-02T16:49:00+00:00"
+  },
+  {
+   "outlet": "FactCheck.org",
+   "headline": "Trump Incorrectly Claims ‘Extreme’ Climate Science Was ‘Debunked’",
+   "summary": "Following failed climate talks, President Donald Trump falsely said in a social media post that a United Nations climate group had “debunked, withdrawn, and taken down” prior clima",
+   "link": "https://www.factcheck.org/2026/12/trump-incorrectly-claims-extreme-climate-science-was-debunked/",
+   "published": "2026-12-02T14:42:14+00:00"
   }
  ]
 }
