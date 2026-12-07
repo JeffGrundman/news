@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07T02:31:07.728006+00:00",
+ "built": "2026-12-07T04:15:36.805918+00:00",
  "window_hours": 24,
  "part": "briefing-input-2.json",
  "all_parts": [
@@ -7,6 +7,8 @@
   "briefing-input-2.json"
  ],
  "outlets_here": [
+  "PBS NewsHour",
+  "Politico",
   "Politico Europe",
   "Reason",
   "Semafor",
@@ -18,7 +20,7 @@
   "The Jerusalem Post",
   "The Moscow Times"
  ],
- "story_count": 85,
+ "story_count": 104,
  "feeds_with_problems": [
   "https://san.com/feed/: no items (page began: <!doctype html> <html lang=\"en\"> <head> \t<meta charset=\"utf-8\"> \t<meta name=\"vie)",
   "https://www.positive.news/feed/: HTTP 403",
@@ -29,11 +31,102 @@
  ],
  "stories": [
   {
+   "outlet": "PBS NewsHour",
+   "headline": "WATCH: Senate Democratic leader Chuck Schumer says he won't seek reelection in 2028",
+   "summary": "\"I'm not going to be a lifer,\" Schumer told reporters at a news conference in New York. He said \"this journey of a lifetime will draw to a close\" and he is ready to yield power to ",
+   "link": "https://www.pbs.org/newshour/politics/senate-democratic-leader-chuck-schumer-wont-seek-reelection-in-2028",
+   "published": "2026-12-06T15:16:11+00:00"
+  },
+  {
+   "outlet": "PBS NewsHour",
+   "headline": "Israeli airstrike kills Hamas' military chief and 3 senior commanders in Gaza",
+   "summary": "Nafiz Sobaih was the third leader of Hamas' military wing killed by Israel since the militant group's longtime leader, Yahya Sinwar, was struck in October 2024.",
+   "link": "https://www.pbs.org/newshour/world/israeli-airstrike-kills-hamas-military-chief-and-3-senior-commanders-in-gaza",
+   "published": "2026-12-06T15:45:29+00:00"
+  },
+  {
+   "outlet": "PBS NewsHour",
+   "headline": "Fort Hood families and survivors meet Nidal Hasan's execution with anguish and relief",
+   "summary": "More than 50 family members of victims and survivors returned to Fort Hood to witness the U.S. military's first execution since 1961.",
+   "link": "https://www.pbs.org/newshour/nation/fort-hood-families-and-survivors-meet-nidal-hasans-execution-with-anguish-and-relief",
+   "published": "2026-12-06T16:54:49+00:00"
+  },
+  {
+   "outlet": "PBS NewsHour",
+   "headline": "Mike Waltz vows to be a fighter for Trump as the next press secretary",
+   "summary": "Waltz, speaking at the Reagan National Defense Forum, said his time in Congress and the United Nations has prepared him for a job that will make him one of the most visible represe",
+   "link": "https://www.pbs.org/newshour/politics/mike-waltz-vows-to-be-a-fighter-for-trump-as-the-next-press-secretary",
+   "published": "2026-12-06T17:08:54+00:00"
+  },
+  {
+   "outlet": "PBS NewsHour",
+   "headline": "CIA chief says Russia won't end Ukraine war this winter, touts Trump's 'strategic patience' on Iran",
+   "summary": "In a rare, wide-ranging interview, the American spy chief said he personally delivered a warning of military action from Trump to Cuba's leaders, noted that U.S. intelligence knows",
+   "link": "https://www.pbs.org/newshour/world/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trumps-strategic-patience-on-iran",
+   "published": "2026-12-06T17:52:24+00:00"
+  },
+  {
+   "outlet": "PBS NewsHour",
+   "headline": "Skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+   "summary": "The strike on Faisaliah Tower in Riyadh came a day after the Houthis threatened to hit the building as well as the headquarters of state-owned oil giant Aramco.",
+   "link": "https://www.pbs.org/newshour/world/skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis",
+   "published": "2026-12-06T18:34:55+00:00"
+  },
+  {
+   "outlet": "PBS NewsHour",
+   "headline": "The quest to understand a tick-borne allergy to red meat",
+   "summary": "When alpha-gal syndrome first emerged, it was a baffling medical mystery. Today, diagnoses are rising, yet much about this potentially life-threatening condition remains unexplaine",
+   "link": "https://www.pbs.org/newshour/health/the-quest-to-understand-a-tick-borne-allergy-to-red-meat",
+   "published": "2026-12-06T18:55:40+00:00"
+  },
+  {
+   "outlet": "PBS NewsHour",
+   "headline": "Israeli opposition leader Eisenkot says he has formed a new government for parliament approval",
+   "summary": "The Knesset, or parliament, will vote in the coming days on approval of the government, followed by swearing-in and an official handoff of power. The vote must take place within se",
+   "link": "https://www.pbs.org/newshour/world/israeli-opposition-leader-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval",
+   "published": "2026-12-06T20:07:09+00:00"
+  },
+  {
+   "outlet": "PBS NewsHour",
+   "headline": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South",
+   "summary": "A radar-confirmed tornado destroyed or damaged more than 200 buildings early Sunday in Siloam Springs, a city of fewer than 25,000 people near the Arkansas line with Oklahoma. Othe",
+   "link": "https://www.pbs.org/newshour/nation/tornado-injures-at-least-25-in-arkansas-as-dangerous-storm-system-pushes-across-south",
+   "published": "2026-12-06T20:45:04+00:00"
+  },
+  {
+   "outlet": "PBS NewsHour",
+   "headline": "GOP midterm losses mean new openings and risks for potential 2028 presidential candidates",
+   "summary": "Sensing an opening, politicians who had previously demurred or tiptoed around pursuing their ambitions are now reconsidering their options. Others are making moves to boost their v",
+   "link": "https://www.pbs.org/newshour/politics/gop-midterm-losses-mean-new-openings-and-risks-for-potential-2028-presidential-candidates",
+   "published": "2026-12-06T21:24:54+00:00"
+  },
+  {
+   "outlet": "PBS NewsHour",
+   "headline": "F-16 crashed near Strait of Hormuz after 'incorrect targeting' by another U.S. aircraft, military says",
+   "summary": "U.S. Central Command said on social media that the downing on Friday followed multiple \"aerial drone and missile threats launched toward commercial shipping and American forces in ",
+   "link": "https://www.pbs.org/newshour/world/f-16-crashed-near-strait-of-hormuz-after-incorrect-targeting-by-another-u-s-aircraft-military-says",
+   "published": "2026-12-06T21:49:24+00:00"
+  },
+  {
+   "outlet": "PBS NewsHour",
+   "headline": "Gambian President Adama Barrow secures third term",
+   "summary": "Barrow had been criticized for seeking a third presidential term after he had pledged earlier to introduce a two-term limit.",
+   "link": "https://www.pbs.org/newshour/world/gambian-president-adama-barrow-secures-third-term",
+   "published": "2026-12-06T23:14:59+00:00"
+  },
+  {
+   "outlet": "Politico",
+   "headline": "‘Senator AOC’: Chuck Schumer's retirement avoids a brewing 2028 challenge",
+   "summary": "Rep. Alexandria Ocasio-Cortez has the right of first refusal for the now-open New York Senate seat, more than a dozen Democrats told POLITICO.",
+   "link": "https://www.politico.com/news/2026/12/06/aoc-senate-2028-01195068",
+   "published": "2026-12-06T15:38:12+00:00"
+  },
+  {
    "outlet": "Politico Europe",
-   "headline": "Security Sunday: Machtwechsel in Israel – was ändert sich in Nahost? Mit Melody Sucharewicz",
-   "summary": "Präsentiert von YouTube.",
-   "link": "https://www.politico.eu/podcast/berlin-playbook-podcast/security-sunday-machtwechsel-in-israel-was-andert-sich-in-nahost-mit-melody-sucharewicz/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "published": "2026-12-06T04:10:00+00:00"
+   "headline": "The owl has landed: Europe’s new bank chief is no Draghi or Lagarde",
+   "summary": "A technocrat with a political nose who builds consensus, Pablo Hernández de Cos is neither a hawk nor a dove.",
+   "link": "https://www.politico.eu/article/pablo-hernandez-de-cos-new-european-central-bank-president/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "published": "2026-12-06T07:00:00+00:00"
   },
   {
    "outlet": "Politico Europe",
@@ -58,6 +151,13 @@
   },
   {
    "outlet": "Politico Europe",
+   "headline": "Quantum threat strikes fear into the heart of finance",
+   "summary": "The world was trying to prepare for Q-day. Rapid advances in AI may have set everyone back.",
+   "link": "https://www.politico.eu/article/uk-quantum-computing-finance-cybersecurity-q-day-threat/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "published": "2026-12-06T16:02:55+00:00"
+  },
+  {
+   "outlet": "Politico Europe",
    "headline": "Giorgia Meloni and Marine Le Pen lock arms in Rome",
    "summary": "The French far-right leader’s warm reception in Italy raises the prospect of an alliance on Europe’s right that could reshape the balance of power in Brussels.",
    "link": "https://www.politico.eu/article/giorgia-meloni-marine-le-pen-lock-arms-rome/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
@@ -69,6 +169,27 @@
    "summary": "Democrat Ruben Gallego says lawmakers may leave the controversial measure out of the annual defense package as they work to iron out details.",
    "link": "https://www.politico.eu/article/bill-clamping-down-on-chipmaking-equipment-could-slip-to-next-year-senator-says/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
    "published": "2026-12-06T18:09:23+00:00"
+  },
+  {
+   "outlet": "Politico Europe",
+   "headline": "Microsoft enabling ‘large-scale’ surveillance of Palestinians via Dutch data center, complaint claims",
+   "summary": "Rights groups are filing a request for a privacy probe into biometric data of Palestinians they say is held in the Netherlands.",
+   "link": "https://www.politico.eu/article/microsoft-israel-palestinian-surveillance-data-netherlands/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "published": "2026-12-07T03:00:00+00:00"
+  },
+  {
+   "outlet": "Politico Europe",
+   "headline": "Inside the German far right’s plan to take real power and humiliate Merz",
+   "summary": "If Ulrich Siegmund wins a majority in Saxony-Anhalt on Tuesday, it will be the first time the far right has controlled a regional government since World War II.",
+   "link": "https://www.politico.eu/article/inside-german-far-right-plan-to-take-power-humiliate-merz/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "published": "2026-12-07T03:00:00+00:00"
+  },
+  {
+   "outlet": "Politico Europe",
+   "headline": "How the backlash to Trump is shaping Europe",
+   "summary": "A sneak peek of our POLITICO 28 power ranking reveals the people helping the continent reduce its dependence on Washington.",
+   "link": "https://www.politico.eu/article/europe-donald-trump-politico-28-2027/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "published": "2026-12-07T03:00:00+00:00"
   },
   {
    "outlet": "Reason",
@@ -111,6 +232,13 @@
    "summary": "Wilkinson rightly observes that a larger Court will create some procedural complexities, but only hints at why no reform is actually necessary.",
    "link": "https://reason.com/volokh/2026/12/06/judge-wilkinson-gets-closer-to-actually-defending-this-supreme-court-but-still-misses-the-mark/",
    "published": "2026-12-06T22:02:38+00:00"
+  },
+  {
+   "outlet": "Reason",
+   "headline": "If Justice Barret Wants To \"Regulate The Heck\" Out of AR-15s, She Should \"Grant The Heck\" Out Of Other Cert Petitions",
+   "summary": "The Court should just cut to the chase and grant pending cases concerning large-capacity magazines for this term.",
+   "link": "https://reason.com/volokh/2026/12/06/if-justice-barret-wants-to-regulate-the-heck-out-of-ar-15s-she-should-grant-the-heck-out-of-other-cert-petitions/",
+   "published": "2026-12-07T03:32:09+00:00"
   },
   {
    "outlet": "Semafor",
@@ -205,17 +333,17 @@
   },
   {
    "outlet": "Semafor",
-   "headline": "The right's favorite therapist says he didn't use AI to write columns. Media outlets are taking his word for it.",
-   "summary": "Psychotherapist Jonathan Alpert’s columns all seem to trigger Pangram’s AI detection software.",
-   "link": "https://www.semafor.com/article/12/06/2026/the-rights-favorite-therapist-says-he-didnt-use-ai-to-write-columns-media-outlets-are-taking-his-word-for-it",
-   "published": "2026-12-07T01:18:38+00:00"
-  },
-  {
-   "outlet": "Semafor",
    "headline": "The New York Times’ retention play",
    "summary": "The New York Times has made itself a player in video journalism — and now it's scrambling to keep its talent from going to TV.",
    "link": "https://www.semafor.com/article/12/06/2026/new-york-times-retention-play",
    "published": "2026-12-07T01:18:51+00:00"
+  },
+  {
+   "outlet": "Semafor",
+   "headline": "The right's favorite therapist says he didn't use AI to write columns. Media outlets are taking his word for it.",
+   "summary": "Psychotherapist Jonathan Alpert’s columns all seem to trigger Pangram’s AI detection software.",
+   "link": "https://www.semafor.com/article/12/06/2026/the-rights-favorite-therapist-says-he-didnt-use-ai-to-write-columns-media-outlets-are-taking-his-word-for-it",
+   "published": "2026-12-07T02:54:05+00:00"
   },
   {
    "outlet": "STAT",
@@ -244,13 +372,6 @@
    "summary": "Even victimless vice is bad for the soul.",
    "link": "https://thedispatch.com/newsletter/dispatch-faith/grand-theft-auto-vi-virtue-good-life/",
    "published": "2026-12-06T12:00:00+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Tiger’s zoo escape in India prompts search using drones, commandos … and goats",
-   "summary": "Blood and live goats placed as bait to lure big cat named T37, which had been captured and kept in a zoo in Tamil Nadu after reports it had killed two people India’s southernmost s",
-   "link": "https://www.theguardian.com/world/2026/dec/06/india-tiger-zoo-escape-search-drones-commandos-goats-tamil-nadu-arignar-anna",
-   "published": "2026-12-06T03:26:31+00:00"
   },
   {
    "outlet": "The Guardian",
@@ -310,13 +431,6 @@
   },
   {
    "outlet": "The Guardian",
-   "headline": "Sydney auction clearance rate remains at six-year low before Reserve Bank meeting",
-   "summary": "More than half of properties auctioned in week ending Sunday fail to sell, taking national clearance rate to 44.4%, according to Cotality data Get our daily political email , free ",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/07/sydney-auction-clearance-rate-remains-on-six-year-low-ahead-of-reserve-bank-meeting",
-   "published": "2026-12-06T14:00:59+00:00"
-  },
-  {
-   "outlet": "The Guardian",
    "headline": "Australia lags behind Asian trading partners in electrification, report finds",
    "summary": "WWF-Australia says structural shift across Asia towards electricity and domestic sources of energy leaves Australian economy exposed Sign up for climate and environment editor Adam",
    "link": "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification",
@@ -349,6 +463,13 @@
    "summary": "Aerial footage shows the destruction wreaked upon the small city of Siloam Springs in Arkansas after a tornado ripped through it, devastating much of the town and injuring several ",
    "link": "https://www.theguardian.com/us-news/video/2026/dec/06/aerial-footage-arkansas-tornado-storms-south",
    "published": "2026-12-06T19:50:59+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Southern California beaches close after storm-related sewage spills into ocean",
+   "summary": "Closure affects beaches in Los Angeles and Ventura as discharge poses health risks to swimmers and surfers Several beaches in Los Angeles and Ventura are scheduled to be closed unt",
+   "link": "https://www.theguardian.com/us-news/2026/dec/06/southern-california-beaches-close-sewage-storm-runoff",
+   "published": "2026-12-06T20:00:04+00:00"
   },
   {
    "outlet": "The Guardian",
@@ -454,6 +575,20 @@
    "summary": "Godley was part of rock band 10cc and directed music videos for artists including the Beatles, Duran Duran, the Police and Elton John alongside his creative partner Lol Creme Kevin",
    "link": "https://www.theguardian.com/music/2026/dec/07/kevin-godley-10cc-drummer-singer-songwriter-dies-aged-81",
    "published": "2026-12-07T01:30:55+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Fatal shark bite on NSW south coast believed to be from juvenile great white",
+   "summary": "It’s the sixth fatal shark attack in Australia this year but the first serious bite ever recorded in the Narooma area Get our breaking news email , free app or daily news podcast T",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/07/fatal-shark-bite-on-nsw-south-coast-believed-to-be-from-juvenile-great-white",
+   "published": "2026-12-07T03:37:37+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Hacked personal data of 10m Woolworths customers offered for sale on dark web",
+   "summary": "Supermarket giant apologises after it ‘identified that a sample of data claimed to relate to our customers’ appeared online Get our breaking news email , free app or daily news pod",
+   "link": "https://www.theguardian.com/business/2026/dec/07/hacked-personal-data-woolworths-customers-offered-for-sale-on-dark-web-ntwnfb",
+   "published": "2026-12-07T03:41:14+00:00"
   },
   {
    "outlet": "The Intercept",
