@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09T05:40:37.606755+00:00",
+ "built": "2026-12-09T07:40:23.258429+00:00",
  "window_hours": 24,
  "part": "briefing-input-2.json",
  "all_parts": [
@@ -11,7 +11,6 @@
   "DW News",
   "Foreign Policy",
   "Fortune",
-  "Good News Network",
   "Inside Climate News",
   "KFF Health News",
   "National Review",
@@ -25,7 +24,7 @@
   "Science News",
   "Semafor"
  ],
- "story_count": 146,
+ "story_count": 142,
  "feeds_with_problems": [
   "https://san.com/feed/: no items (page began: <!doctype html> <html lang=\"en\"> <head> \t<meta charset=\"utf-8\"> \t<meta name=\"vie)",
   "https://www.positive.news/feed/: HTTP 403",
@@ -35,13 +34,6 @@
   "https://www.haaretz.com/cmlink/1.4605090: HTTP 403"
  ],
  "stories": [
-  {
-   "outlet": "DW News",
-   "headline": "Why Fields Medal winner Peter Scholze refuses to use AI",
-   "summary": "AI systems are now producing proposed proofs for some of mathematics' hardest problems. Fields Medal winner Peter Scholze says he has never typed a prompt. He explains why, and wha",
-   "link": "https://www.dw.com/en/why-fields-medal-winner-peter-scholze-refuses-to-use-ai/a-80061029?maca=en-rss-en-all-1573-rdf",
-   "published": "2026-12-08T07:40:00+00:00"
-  },
   {
    "outlet": "DW News",
    "headline": "UK youth social media ban set to start in May",
@@ -157,7 +149,7 @@
   {
    "outlet": "DW News",
    "headline": "President Steinmeier's Middle East farewell tour: A focus on diplomacy",
-   "summary": "As Frank-Walter Steinmeier prepares to leave office in 2027, his final trip to the Middle East can be read as a great symbol for his long career. His message was that trust buildin",
+   "summary": "As Frank-Walter Steinmeier prepares to leave office in 2027, his final trip to the Middle East can be read as a great symbol for his long career. His message was that trust-buildin",
    "link": "https://www.dw.com/en/president-steinmeier-s-middle-east-farewell-tour-a-focus-on-diplomacy/a-80172365?maca=en-rss-en-all-1573-rdf",
    "published": "2026-12-08T18:16:00+00:00"
   },
@@ -174,6 +166,13 @@
    "summary": "The Kingdom Tower has become the latest target in a series of Houthi attacks on key Saudi Arabian infrastructure.",
    "link": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-all-1573-rdf",
    "published": "2026-12-09T04:21:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "India news: Cyclone Kaani likely to intensify",
+   "summary": "Cyclone Kaani continues to develop over the Indian Ocean and is likely to turn into a severe cyclonic storm. Sustained winds of 110 to 120 kph.",
+   "link": "https://www.dw.com/en/india-news-cyclone-kaani-likely-to-intensify/live-80174536?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-09T05:52:00+00:00"
   },
   {
    "outlet": "Foreign Policy",
@@ -209,6 +208,13 @@
    "summary": "The beleaguered Nvidia CEO has done extensive business in Taiwan, where his scandal may have yet to fully sink in.",
    "link": "https://foreignpolicy.com/2026/12/08/jensen-huang-nvidia-hearing-geopolitics-china-taiwan/",
    "published": "2026-12-08T22:36:34+00:00"
+  },
+  {
+   "outlet": "Foreign Policy",
+   "headline": "Anger Against Indonesia Erupts in Papua",
+   "summary": "Jakarta’s top-down approach may have fueled the long-standing conflict.",
+   "link": "https://foreignpolicy.com/2026/12/09/west-papua-indonesia-riots-students-independence/",
+   "published": "2026-12-09T06:00:00+00:00"
   },
   {
    "outlet": "Fortune",
@@ -279,48 +285,6 @@
    "summary": "Cybersecurity products could become an important revenue stream for OpenAI as it plans for a potential 2027 IPO.",
    "link": "https://fortune.com/2026/12/08/openai-is-launching-a-binary-scanning-service-to-help-businesses-find-hidden-security-flaws-in-hardware-devices/",
    "published": "2026-12-09T01:11:12+00:00"
-  },
-  {
-   "outlet": "Good News Network",
-   "headline": "Good News in History, December 8",
-   "summary": "800 years ago today, construction of the Daitoku-ji Buddhist temple was completed in Kyoto. This collection of 23 temples, as well as being enshrined as a National Treasure of Japa",
-   "link": "https://www.goodnewsnetwork.org/events061208/",
-   "published": "2026-12-08T08:00:00+00:00"
-  },
-  {
-   "outlet": "Good News Network",
-   "headline": "Local Farmers Volunteer to Harvest Firefighter’s Barley After He Was Injured Battling Crop Fires",
-   "summary": "An incredible story of kindness and community comes now from Australia, where dozens of farmers have volunteered to pull in the barley belonging to a firefighter who was injured ba",
-   "link": "https://www.goodnewsnetwork.org/local-farmers-volunteer-to-harvest-firefighters-barley-after-he-was-injured-battling-crop-fires/",
-   "published": "2026-12-08T12:30:08+00:00"
-  },
-  {
-   "outlet": "Good News Network",
-   "headline": "Farmers and Wildlife Alike Flourishing with Drought-Busting Weather Trends in North Africa",
-   "summary": "Stretching across Africa along the southern edge of the Sahara, the Sahel region has long been synonymous with drought, famine, and advancing desert sands. But decades of growth in",
-   "link": "https://www.goodnewsnetwork.org/farmers-and-wildlife-alike-flourishing-with-drought-busting-weather-trends-in-north-africa/",
-   "published": "2026-12-08T14:00:29+00:00"
-  },
-  {
-   "outlet": "Good News Network",
-   "headline": "After Child Called 911 Saying She Was Hungry, Police Officers Pool Money for Groceries",
-   "summary": "Oklahoma City police officers went grocery shopping for a family in need after a child called 911 saying she was hungry. “She knew that you’re supposed to call 911 when you need he",
-   "link": "https://www.goodnewsnetwork.org/244522-2/",
-   "published": "2026-12-08T16:30:17+00:00"
-  },
-  {
-   "outlet": "Good News Network",
-   "headline": "Celebrity Designer for Bravo Stars, Taylor Swift, Beyoncé Steps in After Viral Couple Loses Engagement Ring",
-   "summary": "A picture-perfect sunset proposal turned into what the groom-to-be later called “our perfect disaster” when a powerful El Niño-fueled wave swept the 4-carat diamond engagement ring",
-   "link": "https://www.goodnewsnetwork.org/celebrity-jeweler-replaces-lost-engagement-ring/",
-   "published": "2026-12-08T17:19:16+00:00"
-  },
-  {
-   "outlet": "Good News Network",
-   "headline": "Nearly 200,000 Acorns Collected to Rebuild Appalachian Forests Devastated by Hurricane Helene",
-   "summary": "A remarkable 193,664 acorns have been collected across the southern Appalachians to help restore native oak woodlands destroyed during 2024’s Hurricane Helene. The October collecti",
-   "link": "https://www.goodnewsnetwork.org/nearly-200000-acorns-collected-to-rebuild-appalachian-forests-devastated-by-hurricane-helene/",
-   "published": "2026-12-08T19:30:55+00:00"
   },
   {
    "outlet": "Inside Climate News",
@@ -489,6 +453,13 @@
    "summary": "After numerous studies projected the possible impact of aid cuts, these researchers gathered actual numbers. Here's what they found.",
    "link": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia",
    "published": "2026-12-09T00:00:54+00:00"
+  },
+  {
+   "outlet": "NPR",
+   "headline": "House panel says CIA interfered with findings about 'Havana syndrome'",
+   "summary": "The House Intelligence Committee said Tuesday that U.S. intelligence officials dismissed findings of medical experts on brain injuries and mocked victims of the mysterious ailment.",
+   "link": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
+   "published": "2026-12-09T06:49:16+00:00"
   },
   {
    "outlet": "PBS NewsHour",
