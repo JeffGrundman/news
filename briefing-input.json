@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T09:31:52.732836+00:00",
+ "built": "2026-12-10T11:16:45.501752+00:00",
  "window_hours": 24,
  "part": "briefing-input.json",
  "all_parts": [
@@ -18,10 +18,11 @@
   "Christian Science Monitor",
   "CNBC"
  ],
- "story_count": 117,
+ "story_count": 114,
  "feeds_with_problems": [
   "https://san.com/feed/: no items (page began: <!doctype html> <html lang=\"en\"> <head> \t<meta charset=\"utf-8\"> \t<meta name=\"vie)",
   "https://www.positive.news/feed/: HTTP 403",
+  "https://www.factcheck.org/feed/: HTTP 403",
   "https://www.thestar.com.my/rss/News/World: HTTP 404",
   "https://kyivindependent.com/feed/: HTTP 404",
   "https://www.timesofisrael.com/feed/: HTTP 403",
@@ -128,10 +129,38 @@
   },
   {
    "outlet": "Associated Press, via ABC News",
+   "headline": "Russia hammers 2 Ukrainian regions as US mediators seek a prisoner swap by Christmas",
+   "summary": "Russian forces have launched a massive overnight air attack on two regions of Ukraine, according to the Defense Ministry in Moscow",
+   "link": "https://abcnews.com/International/wireStory/russia-hammers-2-ukrainian-regions-us-mediators-seek-138780210",
+   "published": "2026-12-09T11:18:57+00:00"
+  },
+  {
+   "outlet": "Associated Press, via ABC News",
+   "headline": "Germany shaken as AfD wins post, first for a far-right party since Nazis",
+   "summary": "Germany is reacting to a far-right leader becoming a state governor for the first time since the Nazi era",
+   "link": "https://abcnews.com/International/wireStory/germany-shaken-afd-wins-post-state-governor-party-138779194",
+   "published": "2026-12-09T11:30:18+00:00"
+  },
+  {
+   "outlet": "Associated Press, via ABC News",
+   "headline": "UK says Iranian state actors likely carried out July cyberattack",
+   "summary": "The U.K. government says Iran likely carried out a cyberattack in July that disrupted a British company",
+   "link": "https://abcnews.com/International/wireStory/uk-iranian-state-actors-carried-july-cyberattack-disrupted-138779010",
+   "published": "2026-12-09T11:30:21+00:00"
+  },
+  {
+   "outlet": "Associated Press, via ABC News",
    "headline": "World stocks are mixed after a rebound on Wall St ahead of the Fed’s rate decision",
    "summary": "World shares are mixed ahead of a decision on interest rates by the Federal Reserve",
    "link": "https://abcnews.com/Business/wireStory/world-stocks-mixed-after-rebound-wall-st-ahead-138775673",
    "published": "2026-12-09T11:32:15+00:00"
+  },
+  {
+   "outlet": "Associated Press, via ABC News",
+   "headline": "Thai court to rule next year in trial of an Australian man accused of killing a teenage girl",
+   "summary": "A court in Thailand will rule in February in the trial of an Australian man accused of killing a 17-year-old girl",
+   "link": "https://abcnews.com/International/wireStory/thai-court-rule-year-trial-australian-man-accused-138779193",
+   "published": "2026-12-09T11:32:21+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
@@ -153,6 +182,13 @@
    "summary": "Russia's top military commander says Moscow's forces are closing in on the southern Ukrainian city of Zaporizhzhia",
    "link": "https://abcnews.com/Business/wireStory/russian-military-claims-troops-closing-major-ukrainian-city-138783378",
    "published": "2026-12-09T13:35:06+00:00"
+  },
+  {
+   "outlet": "Associated Press, via ABC News",
+   "headline": "Why Indonesia's treason probe shakes the country's political establishment",
+   "summary": "Indonesia’s widening treason investigation has become one of the biggest political crises of President Prabowo Subianto’s administration",
+   "link": "https://abcnews.com/International/wireStory/indonesias-treason-probe-shakes-countrys-political-establishment-138773589",
+   "published": "2026-12-09T14:30:11+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
@@ -184,24 +220,10 @@
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "Malaria cases and deaths rose in 2025 as funding gaps persisted, WHO says",
-   "summary": "The World Health Organization reports that malaria cases and deaths rose worldwide in 2025",
-   "link": "https://abcnews.com/International/wireStory/malaria-cases-deaths-rose-2025-funding-gaps-persisted-138785824",
-   "published": "2026-12-09T15:52:17+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
    "headline": "Yemen's Iran-backed Houthi rebels strike a second skyscraper in the Saudi capital",
    "summary": "Authorities in Saudi Arabia say an aerial attack has struck one of the most prominent skyscrapers in Saudi Arabia and left at least 13 people injured",
    "link": "https://abcnews.com/Business/wireStory/yemens-iran-backed-houthi-rebels-strike-skyscraper-saudi-138784670",
    "published": "2026-12-09T15:52:27+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "EU rolls out economic defenses aimed at China in all but name",
-   "summary": "The European Commission has announced new economic measures to protect its industries and secure critical supplies for technologies like electric vehicles and AI",
-   "link": "https://abcnews.com/International/wireStory/eu-rolls-economic-defenses-aimed-china-138786101",
-   "published": "2026-12-09T15:56:28+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
@@ -228,13 +250,6 @@
    "outlet": "Associated Press, via ABC News",
    "headline": "Meta faces a UK investigation into restrictions for third-party AI agents on WhatsApp",
    "summary": "Britain’s competition regulator has launched an investigation into Meta for potentially breaking U.K. competition law by blocking rival AI agents on WhatsApp",
-   "link": "https://abcnews.com/International/wireStory/meta-faces-uk-investigation-restrictions-party-ai-agents-138792549",
-   "published": "2026-12-09T17:48:33+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "Meta faces a UK investigation into restrictions for third-party AI agents on WhatsApp",
-   "summary": "Britain’s competition regulator has launched an investigation into Meta for potentially breaking U.K. competition law by blocking rival AI agents on WhatsApp",
    "link": "https://abcnews.com/Business/wireStory/meta-faces-uk-investigation-restrictions-party-ai-agents-138791027",
    "published": "2026-12-09T17:48:44+00:00"
   },
@@ -254,24 +269,10 @@
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "Hundreds flee critical crossroads as forces intensify attack on gangs",
-   "summary": "Hundreds of people are fleeing the community of Carrefour on the outskirts of Haiti’s capital as local and foreign forces step up their attack against gangs that have long controll",
-   "link": "https://abcnews.com/International/wireStory/hundreds-flee-critical-crossroads-haiti-forces-intensify-attack-138794331",
-   "published": "2026-12-09T19:14:28+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
    "headline": "Dutch police say Rotterdam hydrogen pipeline fire may have been started deliberately",
    "summary": "Dutch police say they are investigating the possibility that a fire in a hydrogen pipeline in Rotterdam's port area may have been started deliberately",
    "link": "https://abcnews.com/International/wireStory/dutch-police-rotterdam-hydrogen-pipeline-fire-started-deliberately-138799708",
    "published": "2026-12-09T21:12:32+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "Canadian Prime Minister Mark Carney will skip Toronto rally for Indian Prime Minister Narendra Modi",
-   "summary": "A senior Canadian official says Prime Minister Mark Carney will skip Indian Prime Minister Narendra Modi’s rally in Toronto, a senior official in Carney’s office said Wednesday",
-   "link": "https://abcnews.com/International/wireStory/canadian-prime-minister-mark-carney-skip-toronto-rally-138797880",
-   "published": "2026-12-09T21:12:46+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
@@ -331,20 +332,6 @@
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "What to know as Israel's parliament is set to vote on a new government that would replace Netanyahu",
-   "summary": "Israel’s parliament is set to vote on a new government led by Gadi Eisenkot, ending Benjamin Netanyahu’s record run",
-   "link": "https://abcnews.com/International/wireStory/israels-parliament-set-vote-new-government-replace-netanyahu-138809228",
-   "published": "2026-12-10T07:13:07+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "Putin is set to hold his annual year-end news conference",
-   "summary": "Russian President Vladimir Putin is set to hold his year-end news conference and call-in show",
-   "link": "https://abcnews.com/International/wireStory/putin-set-hold-annual-year-end-news-conference-138808106",
-   "published": "2026-12-10T07:13:13+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
    "headline": "Why the power struggle between Lebanon's government and Hezbollah is intensifying",
    "summary": "Hezbollah supporters have been blocking roads in Lebanon, creating chaos in Beirut and beyond",
    "link": "https://abcnews.com/International/wireStory/power-struggle-lebanons-government-hezbollah-intensifying-138807378",
@@ -356,13 +343,6 @@
    "summary": "New Zealand aviation safety investigators say 13,000 Airbus aircraft worldwide have switches that, if faulty, could shut down a plane engine without warning",
    "link": "https://abcnews.com/Business/wireStory/new-zealand-finds-design-problems-airbus-jet-switch-138787125",
    "published": "2026-12-10T07:13:46+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "Brazil’s soccer-loving girls watch closely and dream big as Women’s World Cup draw approaches",
-   "summary": "The excitement of young female footballers in Brazil ahead of Friday's Women's World Cup draw adds to the evidence that the sport is growing in Latin America’s powerhouse and could",
-   "link": "https://abcnews.com/International/wireStory/brazils-soccer-loving-girls-watch-closely-dream-big-138807979",
-   "published": "2026-12-10T07:13:56+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
@@ -422,24 +402,10 @@
   },
   {
    "outlet": "BBC News",
-   "headline": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-   "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
-   "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-09T10:33:42+00:00"
-  },
-  {
-   "outlet": "BBC News",
    "headline": "Tiny footprints lead to new nests of the elusive dormouse",
    "summary": "More than 30 volunteers spent six months on the Gower Peninsula looking for signs of the fluffy creature.",
    "link": "https://www.bbc.co.uk/news/articles/cmz742w13v29o?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-09T11:25:28+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "They exposed alleged corruption, now two Nigerian journalists face prison",
-   "summary": "The two journalists initially faced 12 charges, including criminal defamation and conspiracy but prosecutors dropped seven after the defence challenged them.",
-   "link": "https://www.bbc.co.uk/news/articles/c6grepy1xyxxo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-09T12:16:54+00:00"
   },
   {
    "outlet": "BBC News",
@@ -513,7 +479,7 @@
   },
   {
    "outlet": "BBC News",
-   "headline": "Chinese graduates are paying to secure office jobs - only to find it's not what they signed up for",
+   "headline": "Chinese graduates are paying to secure office jobs - only to find they may have been scammed",
    "summary": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
    "link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-09T23:05:22+00:00"
@@ -527,24 +493,10 @@
   },
   {
    "outlet": "BBC News",
-   "headline": "What can Germany's far-right AfD do with its new power in east?",
-   "summary": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.",
-   "link": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-10T00:26:50+00:00"
-  },
-  {
-   "outlet": "BBC News",
    "headline": "Why this super El Niño is raising new questions about our changing climate",
    "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
    "link": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-10T00:27:23+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
-   "summary": "Bridal fashion show on wheels seeks to showcase local talent amid years of conflict in eastern Congo.",
-   "link": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-10T00:28:17+00:00"
   },
   {
    "outlet": "BBC News",
@@ -569,13 +521,6 @@
   },
   {
    "outlet": "BBC News",
-   "headline": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-   "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
-   "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-10T03:59:52+00:00"
-  },
-  {
-   "outlet": "BBC News",
    "headline": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
    "summary": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
    "link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
@@ -583,7 +528,7 @@
   },
   {
    "outlet": "BBC News",
-   "headline": "Colombian president says his helicopter was targeted in fatal drone attack",
+   "headline": "Colombian president says his helicopter was targeted in drone attack that killed woman",
    "summary": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
    "link": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-10T06:07:39+00:00"
@@ -601,6 +546,55 @@
    "summary": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools.",
    "link": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-10T07:27:46+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Nigeria demands justice after citizen is shot dead by South African police",
+   "summary": "Xenophobic attacks targeting foreign nationals, including Nigerians, have risen in South Africa",
+   "link": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T07:52:24+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Elephants join search for Indian tiger on the loose for six days",
+   "summary": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India.",
+   "link": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T09:53:36+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+   "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
+   "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T10:10:25+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
+   "summary": "Ecuador's government launched a long-running security operation against gangs after murder rates soared.",
+   "link": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T10:18:59+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+   "summary": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
+   "link": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T10:27:49+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+   "summary": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
+   "link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T10:55:51+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Tax rebates to help councils clear up illegal waste sites",
+   "summary": "Landowners and farmers have criticised the government for failing to offer the rebate to other victims of waste crime.",
+   "link": "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T11:10:54+00:00"
   },
   {
    "outlet": "BNO News",
@@ -646,13 +640,6 @@
   },
   {
    "outlet": "Carbon Brief",
-   "headline": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
-   "summary": "Fossil-fuel importing nations looking for new oil-and-gas supplies from volatile international markets in the wake of the Hormuz crisis “reminds… The post Seeking new fossil-fuel i",
-   "link": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
-   "published": "2026-12-09T10:22:00+00:00"
-  },
-  {
-   "outlet": "Carbon Brief",
    "headline": "UN land report: Five key takeaways for climate, food, nature and people",
    "summary": "Land degradation and desertification pose a “grave and immediate threat” to people and nature, according to a new UN report.… The post UN land report: Five key takeaways for climat",
    "link": "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people",
@@ -660,24 +647,10 @@
   },
   {
    "outlet": "CBC",
-   "headline": "Iran-backed Houthi rebels strike landmark skyscraper in Saudi capital, injuring 13",
-   "summary": "Saudi Arabia's Kingdom Tower, a skyscraper famous for its bottle-opener-shaped inverted arch, was damaged in a Houthi attack in the early hours of Wednesday in yet another strike b",
-   "link": "https://www.cbc.ca/news/world/houthi-attack-kingdom-tower-saudi-ariabia-9.7453773?cmp=rss",
-   "published": "2026-12-09T09:36:59+00:00"
-  },
-  {
-   "outlet": "CBC",
    "headline": "U.K. blames Iran for July cyberattack, charges dual national with spying on Foreign Office staff",
    "summary": "The U.K. government said Wednesday that Iran likely carried out an international cyberattack in July that disrupted a British company. Separately, a British-Iranian dual national w",
    "link": "https://www.cbc.ca/news/world/uk-iran-cyberattack-foreign-office-surveillance-9.7453788?cmp=rss",
    "published": "2026-12-09T12:45:19+00:00"
-  },
-  {
-   "outlet": "CBC",
-   "headline": "U.S. Supreme Court takes up Trump administration's controversial 3rd-country deportations",
-   "summary": "The Supreme Court's conservative justices signalled skepticism on Wednesday toward a challenge to a contentious policy used by Donald Trump's administration to rapidly deport migra",
-   "link": "https://www.cbc.ca/news/world/us-scotus-third-country-deportation-case-9.7453786?cmp=rss",
-   "published": "2026-12-09T13:08:35+00:00"
   },
   {
    "outlet": "CBC",
@@ -783,6 +756,13 @@
    "summary": "A proposed Israeli minority government will face a confidence vote in the country's parliament Thursday and is already dealing with threats from outgoing Prime Minister Benjamin Ne",
    "link": "https://www.cbc.ca/news/world/eisenkot-netanyahu-confidence-vote-analysis-9.7454990?cmp=rss",
    "published": "2026-12-10T00:38:45+00:00"
+  },
+  {
+   "outlet": "CBC",
+   "headline": "Modi's visit a stunning reversal of Canada-India diplomatic ties",
+   "summary": "When Indian Prime Minister Narendra Modi touches down in Toronto this week, he and Prime Minister Mark Carney will be capping one of the fastest diplomatic turnarounds in recent Ca",
+   "link": "https://www.cbc.ca/news/world/india-modi-visit-canada-diplomatic-renewal-9.7453139?cmp=rss",
+   "published": "2026-12-10T09:00:00+00:00"
   },
   {
    "outlet": "Christian Science Monitor",

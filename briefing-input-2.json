@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T09:31:52.732836+00:00",
+ "built": "2026-12-10T11:16:45.501752+00:00",
  "window_hours": 24,
  "part": "briefing-input-2.json",
  "all_parts": [
@@ -27,19 +27,13 @@
  "feeds_with_problems": [
   "https://san.com/feed/: no items (page began: <!doctype html> <html lang=\"en\"> <head> \t<meta charset=\"utf-8\"> \t<meta name=\"vie)",
   "https://www.positive.news/feed/: HTTP 403",
+  "https://www.factcheck.org/feed/: HTTP 403",
   "https://www.thestar.com.my/rss/News/World: HTTP 404",
   "https://kyivindependent.com/feed/: HTTP 404",
   "https://www.timesofisrael.com/feed/: HTTP 403",
   "https://www.haaretz.com/cmlink/1.4605090: HTTP 403"
  ],
  "stories": [
-  {
-   "outlet": "Daily Maverick",
-   "headline": "IN PICTURES: China’s aviation power on display, and more from around the world",
-   "summary": "Moving, tragic, surprising, inspiring, terrifying, shocking ... a selection of recent images from our planet.",
-   "link": "https://www.dailymaverick.co.za/article/2026-12-09-chinas-aviation-power-on-display-and-more-from-around-the-world/",
-   "published": "2026-12-09T20:55:09+00:00"
-  },
   {
    "outlet": "Daily Maverick",
    "headline": "ANALYSIS: The DA faces difficult choices before 2029",
@@ -209,25 +203,18 @@
    "published": "2026-12-10T10:22:33+00:00"
   },
   {
+   "outlet": "Daily Maverick",
+   "headline": "Indignity and inequality is not normal: To see or not to see",
+   "summary": "On the Constitution’s 30th anniversary, the real audit is not only of the state, but of ourselves.",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-10-indignity-and-inequality-is-not-normal-to-see-or-not-to-see/",
+   "published": "2026-12-10T11:30:19+00:00"
+  },
+  {
    "outlet": "DW News",
    "headline": "G20 summit: Can it overcome growing geopolitical divisions?",
    "summary": "As trade disputes and geopolitical tensions deepen, experts say the G20 remains vital for global economic cooperation. But can leaders deliver meaningful results?",
    "link": "https://www.dw.com/en/g20-summit-can-it-overcome-growing-geopolitical-divisions/a-80174194?maca=en-rss-en-all-1573-rdf",
    "published": "2026-12-09T11:26:00+00:00"
-  },
-  {
-   "outlet": "DW News",
-   "headline": "Germany: Merz vows to protect rights of everyone, including minorities",
-   "summary": "Chancellor Friedrich Merz promised to protect the rights of everyone in Germany after the AfD's Ulrich Siegmund settled into his seat as premier of Saxony-Anhalt.",
-   "link": "https://www.dw.com/en/germany-merz-vows-to-protect-rights-of-everyone-including-minorities/live-80174550?maca=en-rss-en-all-1573-rdf",
-   "published": "2026-12-09T13:29:00+00:00"
-  },
-  {
-   "outlet": "DW News",
-   "headline": "Rohingya fear return to Myanmar as Malaysia ramps up deportations",
-   "summary": "Even after an ICJ genocide ruling, Malaysia says it plans on sending nearly 6,800 refugees back to war-torn Myanmar. The persecuted Rohingya minority say they face danger if forced",
-   "link": "https://www.dw.com/en/rohingya-fear-return-to-myanmar-as-malaysia-ramps-up-deportations/a-80181444?maca=en-rss-en-all-1573-rdf",
-   "published": "2026-12-09T14:31:00+00:00"
   },
   {
    "outlet": "DW News",
@@ -259,9 +246,9 @@
   },
   {
    "outlet": "DW News",
-   "headline": "AfD government in Saxony-Anhalt: How far-right is it?",
+   "headline": "AfD in Saxony-Anhalt: How far-right is the new government?",
    "summary": "The AfD has appointed an all-male cabinet for Saxony-Anhalt. Several of the new state ministers have neo-Nazi backgrounds or stand accused of having had ties to far-right extremist",
-   "link": "https://www.dw.com/en/afd-government-in-saxony-anhalt-how-far-right-is-it/a-80183494?maca=en-rss-en-all-1573-rdf",
+   "link": "https://www.dw.com/en/afd-in-saxony-anhalt-how-far-right-is-the-new-government/a-80183494?maca=en-rss-en-all-1573-rdf",
    "published": "2026-12-09T16:42:00+00:00"
   },
   {
@@ -356,18 +343,25 @@
    "published": "2026-12-10T09:25:00+00:00"
   },
   {
-   "outlet": "Foreign Policy",
-   "headline": "In Ukraine, the ‘King of Battle’ Fights for Its Crown",
-   "summary": "Ukraine increasingly relies on drones, but old-school cannons have found a niche.",
-   "link": "https://foreignpolicy.com/2026/12/09/ukraine-war-artillery-russia-drones-warfare/",
-   "published": "2026-12-09T10:00:36+00:00"
+   "outlet": "DW News",
+   "headline": "EU reaches key agreement on digital euro",
+   "summary": "The digital euro is intended to complement cash and be Europe's response to a growing dependency on US payment systems such as Visa and MasterCard.",
+   "link": "https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-10T09:40:00+00:00"
   },
   {
-   "outlet": "Foreign Policy",
-   "headline": "How to Repair America’s Seismic Rupture With South Africa",
-   "summary": "Decades of distrust have burst into the open. Here’s what to do now.",
-   "link": "https://foreignpolicy.com/2026/12/09/south-africa-us-trump-ramaphosa-g20/",
-   "published": "2026-12-09T10:20:28+00:00"
+   "outlet": "DW News",
+   "headline": "EU agrees deal to speed up military movements across the bloc",
+   "summary": "The European Union has reached a provisional agreement to simplify cross-border military transport. The deal comes amid uncertainty over future US military support for Europe and U",
+   "link": "https://www.dw.com/en/eu-agrees-deal-to-speed-up-military-movements-across-the-bloc/a-80188258?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-10T10:08:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "How China's WTO membership changed global trade forever",
+   "summary": "The shockwaves from China joining the World Trade Organization are still reshaping the global economy after 25 years. Was membership a huge error by the West, or have the benefits ",
+   "link": "https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-10T10:25:00+00:00"
   },
   {
    "outlet": "Foreign Policy",
@@ -441,34 +435,6 @@
   },
   {
    "outlet": "Fortune",
-   "headline": "Princess Diana’s ‘revenge dress’ sold for $64,000 in 1997. It just fetched $7.2 million at auction—making it the ultimate alternative asset",
-   "summary": "The black silk dress Diana wore in 1994 sold for almost 20 times Sotheby's high estimate. It's the latest trophy in a record-setting year for collectibles bought by the ultra-wealt",
-   "link": "https://fortune.com/2026/12/09/how-much-did-princess-diana-revenge-dress-sell-for-at-auction-alternative-assets/",
-   "published": "2026-12-09T21:54:06+00:00"
-  },
-  {
-   "outlet": "Fortune",
-   "headline": "Democrats don’t want to vote for a GOP stock trading ban because they want to make sure another Trump could never happen again",
-   "summary": "“The issue is attracting more support because the American people—their estimation of corruption is off the charts,” one political scientist said.",
-   "link": "https://fortune.com/2026/12/09/democrats-dont-want-to-vote-for-republican-stock-trading-ban-trump-corruption-nvidia/",
-   "published": "2026-12-09T22:21:27+00:00"
-  },
-  {
-   "outlet": "Fortune",
-   "headline": "‘Lack of candor’ cost Jensen Huang $189 million. Nvidia’s delayed filing shows he’s back at a $1 salary",
-   "summary": "Nvidia filed its quarterly report on the last day of an extension, admitting management failed to set “an appropriate tone at the top.”",
-   "link": "https://fortune.com/2026/12/09/nvidia-10-q-filing-jensen-huang-investigation/",
-   "published": "2026-12-09T22:25:01+00:00"
-  },
-  {
-   "outlet": "Fortune",
-   "headline": "McKinsey sees $12 trillion up for grabs in the AI economy, and it’s not all the ‘deflation’ that Sam Altman talks about",
-   "summary": "Innovators have historically kept about 2% of the value they created. McKinsey says consumers will be the primary beneficiary of AI’s $12 trillion.",
-   "link": "https://fortune.com/2026/12/10/mckinsey-ai-deflation-12-trillion-value-at-stake-consumers-middle-managers/",
-   "published": "2026-12-10T05:01:00+00:00"
-  },
-  {
-   "outlet": "Fortune",
    "headline": "The brutal price of being working class: $10,400 a year less than privately educated peers—even with the exact same degree and 10 years’ experience",
    "summary": "Even when working-class graduates land impressive jobs and climb the corporate ranks, their paychecks trail behind their peers.",
    "link": "https://fortune.com/2026/12/10/price-of-working-class-10400-less-than-privately-educated-peers-even-with-the-exact-same-degree/",
@@ -510,11 +476,32 @@
    "published": "2026-12-10T08:24:00+00:00"
   },
   {
-   "outlet": "Inside Climate News",
-   "headline": "Sea Otters Could Help Restore Oregon’s Kelp Forests. But Crab Fishers Have Concerns.",
-   "summary": "NEWPORT, Ore.—Sea otters are hard to avoid in this coastal city. You’ll find them depicted in public sculptures, gracing gift shop windows and appearing on an array of postcards. E",
-   "link": "https://insideclimatenews.org/news/09122026/oregon-sea-otter-reintroduction/",
-   "published": "2026-12-09T10:00:00+00:00"
+   "outlet": "Fortune",
+   "headline": "Your 401(k) is already an AI bet. In 2027, agents could start spending your money—and their mistakes could cost you",
+   "summary": "Small-business savers are pouring into a market where 10 stocks hold 40% of the S&P 500, as AI shopping agents and stablecoins arrive with thinner protections",
+   "link": "https://fortune.com/2026/12/10/ai-401k-stablecoins-consumer-risks-2027/",
+   "published": "2026-12-10T09:51:00+00:00"
+  },
+  {
+   "outlet": "Fortune",
+   "headline": "A reality check on AI: Consumers would rather see ads than pay for a subscription",
+   "summary": "Also: All the news and watercooler chat from Fortune.",
+   "link": "https://fortune.com/2026/12/10/consumers-rather-see-ads-than-pay-for-ai/",
+   "published": "2026-12-10T10:21:08+00:00"
+  },
+  {
+   "outlet": "Fortune",
+   "headline": "Jeff Bezos has just invested in Liverpool FC—the highest-earning soccer club in the Premier League. Here’s how Hannah Pym plans to make the club even bigger",
+   "summary": "England’s Premier League is the world’s richest soccer league. Liverpool FC, a 20-time league champion, generated $915 million in revenue in the 2024–25 season",
+   "link": "https://fortune.com/2026/12/10/jeff-bezos-invested-liverpool-fc-highest-earning-soccer-club-premier-league-hannah-pym/",
+   "published": "2026-12-10T10:28:37+00:00"
+  },
+  {
+   "outlet": "Fortune",
+   "headline": "Nvidia discloses subpoena over Megaspeed and warns chip smuggling scandal may include ‘one customer’ in Taiwan",
+   "summary": "Everything you need to know before you reach the office this morning.",
+   "link": "https://fortune.com/2026/12/10/nvidia-subpoena-megaspeed-one-customer-taiwan/",
+   "published": "2026-12-10T10:35:51+00:00"
   },
   {
    "outlet": "Inside Climate News",
@@ -524,53 +511,32 @@
    "published": "2026-12-09T18:52:49+00:00"
   },
   {
-   "outlet": "KFF Health News",
-   "headline": "Telehealth Is a Boon for Older Patients, but Will It Get Taken Away?",
-   "summary": "Federal policies on virtual medical care aren’t permanent, which can leave some users in the lurch.",
-   "link": "https://kffhealthnews.org/aging/telehealth-telemedicine-older-patients-virtual-care-congress-authorization-new-old-age/",
-   "published": "2026-12-09T10:00:00+00:00"
+   "outlet": "Inside Climate News",
+   "headline": "Peatland Drainage Has Been a Major Contributor to Climate Change Since 1800",
+   "summary": "Thomas Biebighauser was in the seventh grade when he fell in love with wetlands. Soon after, he became obsessed with how they’re drained. Biking through the Minnesotan countryside ",
+   "link": "https://insideclimatenews.org/news/10122026/peatland-drainage-global-warming/",
+   "published": "2026-12-10T09:55:00+00:00"
+  },
+  {
+   "outlet": "Inside Climate News",
+   "headline": "Emboldened by Election Gains, Pennsylvania Democrats Launch 100-Day Solar Strategy",
+   "summary": "On a Tuesday morning in early December, students at South Philadelphia’s Furness High School assembled in the century-old school’s auditorium. On stage, state Rep. Elizabeth Fiedle",
+   "link": "https://insideclimatenews.org/news/10122026/pennsylvania-democrats-100-day-solar-strategy/",
+   "published": "2026-12-10T10:00:00+00:00"
   },
   {
    "outlet": "KFF Health News",
-   "headline": "ACA Sign-Ups Expected To Decline Again With Enrollees Encountering New Hurdles",
-   "summary": "Those challenges, combined with another year of premium hikes, have led to projections that the number of people who opt for Affordable Care Act coverage is likely to be smaller th",
-   "link": "https://kffhealthnews.org/insurance/obamacare-aca-marketplace-open-enrollment-new-rules-proof-identity/",
-   "published": "2026-12-09T10:00:00+00:00"
+   "headline": "In Election Focused on Affordability, Voters in This California City Doubled a Soda Tax",
+   "summary": "Americans used their ballots in November to lodge complaints about inflation and affordability. But residents of Berkeley, California, voted to pay more for one common grocery list",
+   "link": "https://kffhealthnews.org/elections/berkeley-california-doubles-soda-tax-groceries-affordability-public-health/",
+   "published": "2026-12-10T10:00:00+00:00"
   },
   {
-   "outlet": "National Review",
-   "headline": "Republicans Shouldn’t Give Away the Farm",
-   "summary": "The Senate is ready to allow wasteful spending on food stamps for two more years in exchange for farm subsidies.",
-   "link": "https://www.nationalreview.com/article/republicans-shouldn-t-give-away-the-farm",
-   "published": "2026-12-09T11:00:00+00:00"
-  },
-  {
-   "outlet": "National Review",
-   "headline": "The Hoary ‘Humanitude’ of All of a Sudden",
-   "summary": "Hamaguchi’s sentimental political dialectic.",
-   "link": "https://www.nationalreview.com/article/the-hoary-humanitude-of-all-of-a-sudden",
-   "published": "2026-12-09T11:00:00+00:00"
-  },
-  {
-   "outlet": "National Review",
-   "headline": "JD Vance and the Great Socialism Panic",
-   "summary": "The vice president is merely trying to identify why the electorate broke so heavily for the Democrats, and what to do about it.",
-   "link": "https://www.nationalreview.com/article/jd-vance-and-the-great-socialism-panic",
-   "published": "2026-12-09T11:00:00+00:00"
-  },
-  {
-   "outlet": "National Review",
-   "headline": "Progressives Oppose Big Corporations — Except When They Don’t",
-   "summary": "New York City’s proposal would wipe out small businesses contracting with Amazon.",
-   "link": "https://www.nationalreview.com/article/progressives-oppose-big-corporations-except-when-they-don-t",
-   "published": "2026-12-09T11:00:00+00:00"
-  },
-  {
-   "outlet": "National Review",
-   "headline": "The Kremlin Is Eating Its Own to Fund the Failing Ukraine War",
-   "summary": "Russia’s long-standing bargain with its ultra-rich is now dead.",
-   "link": "https://www.nationalreview.com/article/the-kremlin-is-eating-its-own-to-fund-the-failing-ukraine-war",
-   "published": "2026-12-09T11:00:00+00:00"
+   "outlet": "KFF Health News",
+   "headline": "Listen to the Latest ‘KFF Health News Minute’",
+   "summary": "The \"KFF Health News Minute\" brings original healthcare and health policy reporting from our newsroom to the airwaves each week.",
+   "link": "https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/",
+   "published": "2026-12-10T10:00:31+00:00"
   },
   {
    "outlet": "National Review",
@@ -580,18 +546,46 @@
    "published": "2026-12-09T16:37:21+00:00"
   },
   {
-   "outlet": "NPR",
-   "headline": "Syrians celebrate the anniversary of the fall of a dictator",
-   "summary": "Two years, Syrian dictator Bashar al-Assad jumped on a plane to Moscow as rebels stormed the capital Damascus after a lighting campaign across the country. Today, Syrians celebrate",
-   "link": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
-   "published": "2026-12-09T10:00:00+00:00"
+   "outlet": "National Review",
+   "headline": "Not Free",
+   "summary": "The lessons of rent control, from Berlin to Ed Koch.",
+   "link": "https://www.nationalreview.com/article/not-free",
+   "published": "2026-12-10T11:00:00+00:00"
   },
   {
-   "outlet": "NPR",
-   "headline": "Thousands 'sleep out' in solidarity with homeless this year",
-   "summary": "This year marks the 15th in which people sleep outside to raise money and awareness for efforts to reduce homelessness. But this year has also brought a rise in efforts to criminal",
-   "link": "https://www.npr.org/2026/12/09/nx-s1-6049612/thousands-sleep-out-in-solidarity-with-homeless-this-year",
-   "published": "2026-12-09T10:00:00+00:00"
+   "outlet": "National Review",
+   "headline": "Democrats’ Affordability Agenda: Hold on to Your Wallet",
+   "summary": "The proposals that progressives are waving around will only make life more expensive.",
+   "link": "https://www.nationalreview.com/article/democrats-affordability-agenda-hold-on-to-your-wallet",
+   "published": "2026-12-10T11:00:00+00:00"
+  },
+  {
+   "outlet": "National Review",
+   "headline": "This Is the Editorial Zohran Mamdani Warned You About",
+   "summary": "The New York City mayor predicted that National Review would fight his ‘tax the rich’ scheme. For once, he was correct.",
+   "link": "https://www.nationalreview.com/article/this-is-the-editorial-zohran-mamdani-warned-you-about",
+   "published": "2026-12-10T11:00:00+00:00"
+  },
+  {
+   "outlet": "National Review",
+   "headline": "Art, Theater, Pizza, and Massive Resistance",
+   "summary": "A visit to the city of my birth finds good memories and Yale behaving badly, but what’s new about that?",
+   "link": "https://www.nationalreview.com/article/art-theater-pizza-and-massive-resistance",
+   "published": "2026-12-10T11:00:00+00:00"
+  },
+  {
+   "outlet": "National Review",
+   "headline": "‘Slopaganda,’ the Word for Our Times",
+   "summary": "How the ubiquity of AI slop harms our politics and public.",
+   "link": "https://www.nationalreview.com/article/slopaganda-the-word-for-our-times",
+   "published": "2026-12-10T11:00:00+00:00"
+  },
+  {
+   "outlet": "National Review",
+   "headline": "Communism Has Always Been Antisemitic",
+   "summary": "Despite a supposed commitment to racial equality, the left has a long history of violence toward Jews.",
+   "link": "https://www.nationalreview.com/article/communism-has-always-been-antisemitic",
+   "published": "2026-12-10T11:00:00+00:00"
   },
   {
    "outlet": "NPR",
@@ -620,6 +614,13 @@
    "summary": "The gold-decorated saber accompanied the feared French general into the Battle of Marengo. The buyer will get a piece of the legend, with one condition: it cannot permanently leave",
    "link": "https://www.npr.org/2026/12/10/nx-s1-6071489/napoleon-sword-auction-paris",
    "published": "2026-12-10T07:13:14+00:00"
+  },
+  {
+   "outlet": "NPR",
+   "headline": "What to know about Israel's new government",
+   "summary": "Israel's parliament is expected to vote Thursday to approve a new government led by Gadi Eisenkot. Israel's 38th government is expected to be sworn in Thursday afternoon local time",
+   "link": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government",
+   "published": "2026-12-10T09:44:44+00:00"
   },
   {
    "outlet": "PBS NewsHour",
@@ -763,13 +764,6 @@
   },
   {
    "outlet": "Politico",
-   "headline": "Why Zelenskyy doesn’t think Trump wants Ukraine to win",
-   "summary": "",
-   "link": "https://www.politico.com/video/2026/12/09/why-zelenskyy-doesnt-think-trump-wants-ukraine-to-win-2251490",
-   "published": "2026-12-09T10:45:00+00:00"
-  },
-  {
-   "outlet": "Politico",
    "headline": "Marco Rubio leaves door open for White House bid",
    "summary": "The secretary of State said he loves his job but did not explicitly commit to staying at the State Department through the end of President Donald Trump’s term.",
    "link": "https://www.politico.com/news/2026/12/09/marco-rubio-door-open-2028-01202151",
@@ -783,18 +777,25 @@
    "published": "2026-12-10T00:15:12+00:00"
   },
   {
-   "outlet": "Politico Europe",
-   "headline": "Arthur Mensch",
-   "summary": "France",
-   "link": "https://www.politico.eu/list/politico-28-class-of-2027/arthur-mensch/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "published": "2026-12-10T03:00:54+00:00"
+   "outlet": "Politico",
+   "headline": "Republicans say ‘no amnesty.’ We asked them what that means.",
+   "summary": "We asked dozens of top Republican lawmakers, former and current Trump administration officials and activists about where they draw the line on future immigration policy.",
+   "link": "https://www.politico.com/news/2026/12/10/gop-amnesty-immigration-fight-01198863",
+   "published": "2026-12-10T10:00:00+00:00"
   },
   {
-   "outlet": "Politico Europe",
-   "headline": "Patrick Collison",
-   "summary": "Ireland",
-   "link": "https://www.politico.eu/list/politico-28-class-of-2027/patrick-collison/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "published": "2026-12-10T03:00:54+00:00"
+   "outlet": "Politico",
+   "headline": "Dems descend on Downing Street",
+   "summary": "",
+   "link": "https://www.politico.com/video/2026/12/10/dems-descend-on-downing-street-2252167",
+   "published": "2026-12-10T10:45:00+00:00"
+  },
+  {
+   "outlet": "Politico",
+   "headline": "Democratic advisers to 2028 hopefuls meet Labour officials in London",
+   "summary": "The allied operatives are expected to share lessons learned from campaigning and governing at a historic moment for both center-left parties.",
+   "link": "https://www.politico.com/news/2026/12/10/democrats-labour-presidential-2028-01202405",
+   "published": "2026-12-10T10:55:00+00:00"
   },
   {
    "outlet": "Politico Europe",
@@ -853,6 +854,20 @@
    "published": "2026-12-10T08:24:31+00:00"
   },
   {
+   "outlet": "Politico Europe",
+   "headline": "coming soon",
+   "summary": "",
+   "link": "https://www.politico.eu/sponsored-content/coming-soon/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "published": "2026-12-10T09:43:12+00:00"
+  },
+  {
+   "outlet": "Politico Europe",
+   "headline": "Le Pen’s party to spare French government over budget — for now",
+   "summary": "The far-right National Rally won't try to topple the government during two key votes on Friday.",
+   "link": "https://www.politico.eu/article/marine-le-pen-party-to-spare-french-government-over-budget-for-now/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "published": "2026-12-10T10:59:16+00:00"
+  },
+  {
    "outlet": "PolitiFact",
    "headline": "Fact-checking Attorney General Todd Blanche on $300 million TikTok settlement, Trump’s monuments",
    "summary": "The U.S. government’s plan for a $300 million TikTok settlement “wasn’t” secret, and its announcement was “exactly and completely accurate” about its use.",
@@ -861,31 +876,17 @@
   },
   {
    "outlet": "ProPublica",
-   "headline": "We Mapped Where Toxic Waste Threatens to Spew From Oklahoma Oil Wells",
-   "summary": "The post We Mapped Where Toxic Waste Threatens to Spew From Oklahoma Oil Wells appeared first on ProPublica .",
-   "link": "https://www.propublica.org/article/oklahoma-oil-gas-wells-pollution-purge-risk-map",
-   "published": "2026-12-09T10:00:00+00:00"
-  },
-  {
-   "outlet": "ProPublica",
-   "headline": "Living Near a Risky Oil Well in Oklahoma? Here’s What to Know.",
-   "summary": "The post Living Near a Risky Oil Well in Oklahoma? Here’s What to Know. appeared first on ProPublica .",
-   "link": "https://www.propublica.org/article/oklahoma-risky-oil-wells-pollution-resource-guide",
-   "published": "2026-12-09T10:05:00+00:00"
-  },
-  {
-   "outlet": "ProPublica",
-   "headline": "How We Identified Oklahoma Oil Wells at Risk of Expelling Toxic Wastewater",
-   "summary": "The post How We Identified Oklahoma Oil Wells at Risk of Expelling Toxic Wastewater appeared first on ProPublica .",
-   "link": "https://www.propublica.org/article/oklahoma-oil-well-purges-pollution-model",
-   "published": "2026-12-09T10:10:00+00:00"
-  },
-  {
-   "outlet": "ProPublica",
    "headline": "Incoming Veterans Committee Chairs “Incredibly Disturbed” by ProPublica VA Investigation, Promise Hearings",
    "summary": "The post Incoming Veterans Committee Chairs “Incredibly Disturbed” by ProPublica VA Investigation, Promise Hearings appeared first on ProPublica .",
    "link": "https://www.propublica.org/article/veterans-affairs-committees-va-care-accountability-trump",
    "published": "2026-12-09T22:00:00+00:00"
+  },
+  {
+   "outlet": "ProPublica",
+   "headline": "A Tartan Suit. A Leather Satchel. I Knew What to Look For on the D.C. Metro. But I Wasn’t Sure Who.",
+   "summary": "The post A Tartan Suit. A Leather Satchel. I Knew What to Look For on the D.C. Metro. But I Wasn’t Sure Who. appeared first on ProPublica .",
+   "link": "https://www.propublica.org/article/smithsonian-overhaul-metro-reporting-story",
+   "published": "2026-12-10T10:00:00+00:00"
   }
  ]
 }

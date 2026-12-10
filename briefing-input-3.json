@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T09:31:52.732836+00:00",
+ "built": "2026-12-10T11:16:45.501752+00:00",
  "window_hours": 24,
  "part": "briefing-input-3.json",
  "all_parts": [
@@ -10,6 +10,7 @@
  ],
  "outlets_here": [
   "Reason",
+  "Rest of World",
   "Science News",
   "Semafor",
   "STAT",
@@ -19,10 +20,11 @@
   "The Guardian",
   "The Intercept"
  ],
- "story_count": 125,
+ "story_count": 129,
  "feeds_with_problems": [
   "https://san.com/feed/: no items (page began: <!doctype html> <html lang=\"en\"> <head> \t<meta charset=\"utf-8\"> \t<meta name=\"vie)",
   "https://www.positive.news/feed/: HTTP 403",
+  "https://www.factcheck.org/feed/: HTTP 403",
   "https://www.thestar.com.my/rss/News/World: HTTP 404",
   "https://kyivindependent.com/feed/: HTTP 404",
   "https://www.timesofisrael.com/feed/: HTTP 403",
@@ -191,6 +193,13 @@
    "published": "2026-12-10T09:00:27+00:00"
   },
   {
+   "outlet": "Rest of World",
+   "headline": "The case against a zero-sum AI race",
+   "summary": "A winner-take-all AI contest between the U.S. and China can slow global adoption, hamper open model innovation, and make the technology less safe for everyone.",
+   "link": "https://restofworld.org/2026/us-china-ai-race-safety/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+   "published": "2026-12-10T11:00:00+00:00"
+  },
+  {
    "outlet": "Science News",
    "headline": "Using apps to detect skin cancer? Proceed with caution",
    "summary": "A study of 10 AI-based skin-scanning apps reveal they cannot reliably tell whether a suspicious-looking mole is cancerous or benign.",
@@ -203,48 +212,6 @@
    "summary": "AI companies found a weakness in encryption. Few details are public, but suspicion is aimed at elliptic curve cryptography.",
    "link": "https://www.sciencenews.org/article/ai-internet-security-encryption-data",
    "published": "2026-12-09T18:13:48+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "South Africa’s central bank turns up heat on payment industry",
-   "summary": "The bank’s governor says smaller instant transactions should be free and warns of vested interests and rent-seekers.",
-   "link": "https://www.semafor.com/article/12/09/2026/south-africas-central-bank-turns-up-heat-on-payment-industry",
-   "published": "2026-12-09T12:43:30+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "JPMorgan hack rumor shows investor distress at cyber risk",
-   "summary": "JPMorgan denied a social-media rumor that it had been hacked, but the bank’s stock dipped anyway in a sign of how jumpy investors have become.",
-   "link": "https://www.semafor.com/article/12/09/2026/jpmorgan-hack-rumor-shows-investor-distress-at-cyber-risk",
-   "published": "2026-12-09T13:05:01+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Indictment of Chinese businessman for chip diversion compounds Nvidia’s problems",
-   "summary": "Lawmakers say their scrutiny of Nvidia’s China ties is only beginning, and new charges provide more ammunition to press Huang when he returns to Capitol Hill on Thursday.",
-   "link": "https://www.semafor.com/article/12/09/2026/indictment-of-chinese-businessman-for-chip-diversion-compounds-nvidias-problems",
-   "published": "2026-12-09T13:05:05+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Iranian attacks follow Doha diplomacy",
-   "summary": "A Houthi projectile struck Kingdom Tower, a building that has long defined the Riyadh skyline.",
-   "link": "https://www.semafor.com/article/12/09/2026/iranian-attacks-follow-doha-diplomacy",
-   "published": "2026-12-09T13:35:08+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "South African mineral exports boom",
-   "summary": "The rise was driven by the surge in precious metals earnings that masked weaknesses elsewhere.",
-   "link": "https://www.semafor.com/article/12/09/2026/south-africa-recorded-rapid-growth-in-the-value-of-its-exports-in-the-12-months-through-september",
-   "published": "2026-12-09T14:23:17+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Kenya pushes for more people to qualify for bank loans",
-   "summary": "The plan is to create a national credit-scoring system based on the experience of the Hustler Fund.",
-   "link": "https://www.semafor.com/article/12/09/2026/kenyas-government-backed-hustler-fund-plans-to-roll-out-national-credit-scoring-system",
-   "published": "2026-12-09T14:33:03+00:00"
   },
   {
    "outlet": "Semafor",
@@ -378,6 +345,48 @@
    "summary": "The world is short some $140 billion a year to secure the critical resource.",
    "link": "https://www.semafor.com/article/12/09/2026/uae-secured-43-billion-in-water-financing",
    "published": "2026-12-10T05:27:46+00:00"
+  },
+  {
+   "outlet": "Semafor",
+   "headline": "Democrats challenge UAE’s UN bid",
+   "summary": "Congressional Democrats are raising objections to Emirati candidate Lana Nusseibeh’s bid to become UN secretary general.",
+   "link": "https://www.semafor.com/article/12/10/2026/democrats-challenge-uaes-un-bid",
+   "published": "2026-12-10T09:47:26+00:00"
+  },
+  {
+   "outlet": "Semafor",
+   "headline": "Republican FTC nominee in trouble",
+   "summary": "Chris Mufarrige, who leads the FTC’s Bureau of Consumer Protection, was advanced by the Senate Commerce Committee in a party-line vote this week.",
+   "link": "https://www.semafor.com/article/12/10/2026/republican-ftc-nominee-in-trouble",
+   "published": "2026-12-10T09:47:47+00:00"
+  },
+  {
+   "outlet": "Semafor",
+   "headline": "White House communications shop faces questions over its future",
+   "summary": "Steven Cheung’s impending departure from the White House has officials worried.",
+   "link": "https://www.semafor.com/article/12/10/2026/white-house-communications-shop-faces-questions-over-its-future",
+   "published": "2026-12-10T09:47:58+00:00"
+  },
+  {
+   "outlet": "Semafor",
+   "headline": "House and Senate locked in a funding staredown",
+   "summary": "House lawmakers overwhelmingly cleared a funding bill that lasts until March and are insisting the Senate will have to take up their patch.",
+   "link": "https://www.semafor.com/article/12/10/2026/house-and-senate-locked-in-a-funding-staredown",
+   "published": "2026-12-10T09:48:11+00:00"
+  },
+  {
+   "outlet": "Semafor",
+   "headline": "Huang heads to House Intelligence Committee for classified hearing",
+   "summary": "Expectations are low for new information.",
+   "link": "https://www.semafor.com/article/12/10/2026/huang-heads-to-house-intel-committee-for-classified-hearing",
+   "published": "2026-12-10T09:49:36+00:00"
+  },
+  {
+   "outlet": "Semafor",
+   "headline": "Cotton moves to bolster US AI models over Chinese competitors",
+   "summary": "The measure would direct Commerce Secretary Howard Lutnick to take actions to bolster the adoption of open models produced by the US AI industry.",
+   "link": "https://www.semafor.com/article/12/10/2026/cotton-moves-to-bolster-us-ai-models-over-chinese-competitors",
+   "published": "2026-12-10T10:11:22+00:00"
   },
   {
    "outlet": "STAT",
@@ -605,10 +614,38 @@
   },
   {
    "outlet": "The Diplomat",
+   "headline": "Thailand Is Finally Taking Action on Toxic Rivers. Will China Follow Suit?",
+   "summary": "Petitions, protests, and science drive Thailand’s struggle to regulate Myanmar’s polluting rare earth mines.",
+   "link": "https://thediplomat.com/2026/12/thailand-is-finally-taking-action-on-toxic-rivers-will-china-follow-suit/",
+   "published": "2026-12-09T18:11:00+00:00"
+  },
+  {
+   "outlet": "The Diplomat",
    "headline": "China, Russia, Mongolia Hold Trilateral Security Meeting",
    "summary": "Countries like Mongolia risk being sucked into the orbit of great power problems.",
    "link": "https://thediplomat.com/2026/12/china-russia-mongolia-hold-trilateral-security-meeting/",
    "published": "2026-12-09T20:11:00+00:00"
+  },
+  {
+   "outlet": "The Diplomat",
+   "headline": "Vietnam, Indonesia on Cusp of Concluding Trade Agreements With US",
+   "summary": "The two nations have been in talks with the Trump administration since the \"liberation day\" tariff announcement in April 2025.",
+   "link": "https://thediplomat.com/2026/12/vietnam-indonesia-on-cusp-of-concluding-trade-agreements-with-us/",
+   "published": "2026-12-09T23:43:00+00:00"
+  },
+  {
+   "outlet": "The Diplomat",
+   "headline": "Philippine Anti-Corruption Court Orders Arrest of Senator Over Solar Project Fraud",
+   "summary": "The arrest warrant seems to have ruled Loren Legarda out of any role in the final stages of Vice President Sara Duterte's impeachment trial.",
+   "link": "https://thediplomat.com/2026/12/philippine-anti-corruption-court-orders-arrest-of-senator-over-solar-project-fraud/",
+   "published": "2026-12-10T00:58:00+00:00"
+  },
+  {
+   "outlet": "The Diplomat",
+   "headline": "The Indonesian State’s Growing Control Over Online Expression",
+   "summary": "Citizens' right to speak and to access information in the digital space now depends on the government's judgment of what is fit to circulate.",
+   "link": "https://thediplomat.com/2026/12/the-indonesian-states-growing-control-over-online-expression/",
+   "published": "2026-12-10T03:18:00+00:00"
   },
   {
    "outlet": "The Dispatch",
@@ -668,10 +705,10 @@
   },
   {
    "outlet": "The Guardian",
-   "headline": "Experts alarmed over Harvard manager’s ‘propaganda’ role for Rwanda-backed rebel movement",
-   "summary": "Bojana Coulibaly’s activities championing Rwanda-backed M23, which is accused of war crimes in the Democratic Republic of the Congo, drew concerns for years. Harvard said she has l",
-   "link": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
-   "published": "2026-12-09T11:00:38+00:00"
+   "headline": "‘Highly likely’ Iran was behind cyber-attack on UK firm, says security minister",
+   "summary": "Dan Jarvis says state actors probably carried out global campaign in July that reportedly hit British power plant Iran was probably behind a cyber-attack that hit a UK company in J",
+   "link": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister",
+   "published": "2026-12-09T11:45:11+00:00"
   },
   {
    "outlet": "The Guardian",
@@ -822,16 +859,16 @@
   },
   {
    "outlet": "The Guardian",
-   "headline": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
-   "summary": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say Seven leading fashion retailers, including River Island and Anthropol",
-   "link": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
+   "headline": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+   "summary": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN The United Arab Emirates tried to “bully” a UN investigator who uncovered ",
+   "link": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
    "published": "2026-12-10T06:00:20+00:00"
   },
   {
    "outlet": "The Guardian",
-   "headline": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
-   "summary": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN The United Arab Emirates tried to “bully” a UN investigator who uncovered ",
-   "link": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
+   "headline": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
+   "summary": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say Seven leading fashion retailers, including River Island and Anthropol",
+   "link": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
    "published": "2026-12-10T06:00:20+00:00"
   },
   {
@@ -864,13 +901,6 @@
   },
   {
    "outlet": "The Guardian",
-   "headline": "Australia cyber-attacks: Bunnings hit as Chemist Warehouse goes offline and Woolworths faces class action threat",
-   "summary": "At least 15 companies report data breaches as cybersecurity minister says businesses need to provide ‘security over service’ Reader callout: tell us your experience with the Woolwo",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
-   "published": "2026-12-10T07:59:43+00:00"
-  },
-  {
-   "outlet": "The Guardian",
    "headline": "Microplastics and ‘forever chemicals’ increasingly detected in food, says UN report",
    "summary": "Pollutants enter food chain through soil and water before being absorbed by crops and consumed by livestock Tiny plastic fragments, “forever chemicals” and traces of the metals use",
    "link": "https://www.theguardian.com/world/2026/dec/10/microplastics-and-forever-chemicals-increasingly-detected-in-food-says-un-report",
@@ -878,17 +908,17 @@
   },
   {
    "outlet": "The Guardian",
-   "headline": "Vladimir Putin to hold annual televised news conference – Europe live",
-   "summary": "Russia’s president to face questions from the media in televised event that often runs for hours Oh, Putin is here . The event is about to get under way. Continue reading...",
-   "link": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
-   "published": "2026-12-10T09:14:37+00:00"
+   "headline": "Australia cyber-attacks: Bunnings hit as Chemist Warehouse briefly offline and Woolworths faces class action threat",
+   "summary": "At least 15 companies report data breaches as cybersecurity minister says businesses need to provide ‘security over service’ Reader callout: tell us your experience with the Woolwo",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+   "published": "2026-12-10T09:28:31+00:00"
   },
   {
-   "outlet": "The Intercept",
-   "headline": "Trading Away Our Humanity to Artificial Intelligence",
-   "summary": "Our constant awareness — and my wariness — of a future mediated by AI technology. The post Trading Away Our Humanity to Artificial Intelligence appeared first on The Intercept .",
-   "link": "https://theintercept.com/2026/12/09/humanity-artificial-intelligence/",
-   "published": "2026-12-09T11:04:00+00:00"
+   "outlet": "The Guardian",
+   "headline": "Vladimir Putin holds annual televised news conference – Europe live",
+   "summary": "Russia’s president is facing questions from the media in televised event that often runs for hours Meanwhile, just as the Q&A session gets under way, we are getting the news that a",
+   "link": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
+   "published": "2026-12-10T10:45:20+00:00"
   },
   {
    "outlet": "The Intercept",
