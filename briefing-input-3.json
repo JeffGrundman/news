@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T08:18:37.114566+00:00",
+ "built": "2026-12-10T09:31:52.732836+00:00",
  "window_hours": 24,
  "part": "briefing-input-3.json",
  "all_parts": [
@@ -19,7 +19,7 @@
   "The Guardian",
   "The Intercept"
  ],
- "story_count": 126,
+ "story_count": 125,
  "feeds_with_problems": [
   "https://san.com/feed/: no items (page began: <!doctype html> <html lang=\"en\"> <head> \t<meta charset=\"utf-8\"> \t<meta name=\"vie)",
   "https://www.positive.news/feed/: HTTP 403",
@@ -29,13 +29,6 @@
   "https://www.haaretz.com/cmlink/1.4605090: HTTP 403"
  ],
  "stories": [
-  {
-   "outlet": "Reason",
-   "headline": "Brickbat: Not Playing",
-   "summary": "A woman in a knit cap and mittens sits on a park bench with her face in her hands, as if crying.",
-   "link": "https://reason.com/2026/12/09/brickbat-not-playing-2/",
-   "published": "2026-12-09T09:00:51+00:00"
-  },
   {
    "outlet": "Reason",
    "headline": "Today in Supreme Court History: December 9, 2015",
@@ -189,6 +182,13 @@
    "summary": "What’s on your mind?",
    "link": "https://reason.com/volokh/2026/12/10/open-thread-414/",
    "published": "2026-12-10T08:00:00+00:00"
+  },
+  {
+   "outlet": "Reason",
+   "headline": "Brickbat: Caught on Camera",
+   "summary": "Police in Kingston, Ontario herd a handcuffed prisoner (whose face is blurred) into a holding cell.",
+   "link": "https://reason.com/2026/12/10/brickbat-caught-on-camera-2/",
+   "published": "2026-12-10T09:00:27+00:00"
   },
   {
    "outlet": "Science News",
@@ -381,41 +381,6 @@
   },
   {
    "outlet": "STAT",
-   "headline": "STAT+: The FDA’s new technology chief sees AI, other tools as ‘supporting our experts’",
-   "summary": "The FDA is ramping up regulation of AI. Now it has its first deputy commissioner of technology to oversee those efforts.",
-   "link": "https://www.statnews.com/2026/12/09/fda-technology-chief-jared-seehafer-interview/?utm_campaign=rss",
-   "published": "2026-12-09T09:30:00+00:00"
-  },
-  {
-   "outlet": "STAT",
-   "headline": "The NIH wants to mandate preprints. Will the policy erode trust in federally funded research?",
-   "summary": "NIH Director Jay Bhattacharya wants agency-funded researchers to publish their work on preprint servers. Some experts worry about the impact on trust in science.",
-   "link": "https://www.statnews.com/2026/12/09/nih-preprint-policy-change-experts-see-proposed-mandate-as-speed-vs-trust/?utm_campaign=rss",
-   "published": "2026-12-09T09:30:00+00:00"
-  },
-  {
-   "outlet": "STAT",
-   "headline": "Opinion: Cancer patients don’t have time for treatments that don’t work",
-   "summary": "Cancer patients don’t have time for treatments that don’t work, write Amanda G. Paulovich, Janet Woodcock, and Charles W. Drescher.",
-   "link": "https://www.statnews.com/2026/12/09/predictive-diagnostic-tests-cancer-treatment-which-will-work/?utm_campaign=rss",
-   "published": "2026-12-09T09:30:00+00:00"
-  },
-  {
-   "outlet": "STAT",
-   "headline": "Opinion: I tried to use AI to organize my way out of postpartum anxiety",
-   "summary": "“The tool that started as my guide became the toxic friend,” Josephine Mora writes.",
-   "link": "https://www.statnews.com/2026/12/09/postpartum-anxiety-ai-organization-mental-health/?utm_campaign=rss",
-   "published": "2026-12-09T09:30:00+00:00"
-  },
-  {
-   "outlet": "STAT",
-   "headline": "STAT+: Oura joins ARPA-H’s heart failure AI moonshot",
-   "summary": "Smart ring maker Oura is the latest company to join a federal “moonshot” project to develop AI tools to treat heart failure patients.",
-   "link": "https://www.statnews.com/2026/12/09/oura-arpa-h-heart-failure-smart-ring-ai-moonshot/?utm_campaign=rss",
-   "published": "2026-12-09T09:30:00+00:00"
-  },
-  {
-   "outlet": "STAT",
    "headline": "Journal editors: Diabetes Association CEO must go",
    "summary": "It’s not over. Six months after the American Diabetes Association split apart over a political protest, the after-tremors continue.",
    "link": "https://www.statnews.com/2026/12/09/health-news-journal-editors-say-diabetes-association-ceo-must-go/?utm_campaign=rss",
@@ -483,6 +448,34 @@
    "summary": "The Trump administration is urging the Supreme Court to review a prescription drug pricing transparency law in Oregon over concerns that it violates the First Amendment.",
    "link": "https://www.statnews.com/pharmalot/2026/12/09/trump-administration-wants-supreme-court-to-review-oregon-drug-pricing-transparency-law/?utm_campaign=rss",
    "published": "2026-12-09T19:49:21+00:00"
+  },
+  {
+   "outlet": "STAT",
+   "headline": "Opinion: A chronic pain condition upended my life. It also made me lose the plot",
+   "summary": "Chronic pain upended my life. So why was it such a hard story to tell?",
+   "link": "https://www.statnews.com/2026/12/10/why-chronic-pain-is-so-hard-to-talk-about/?utm_campaign=rss",
+   "published": "2026-12-10T09:30:00+00:00"
+  },
+  {
+   "outlet": "STAT",
+   "headline": "Alzheimer’s research success brings ‘hope’ to Down syndrome community",
+   "summary": "Advocates for people with Down syndrome are hopeful that recent successes in Alzheimer's drug research could lead to new therapies for the community.",
+   "link": "https://www.statnews.com/2026/12/10/alzheimers-research-success-brings-hope-down-syndrome-community/?utm_campaign=rss",
+   "published": "2026-12-10T09:30:00+00:00"
+  },
+  {
+   "outlet": "STAT",
+   "headline": "Opinion: STAT+: Combined B.S./M.D. programs trap teenagers who aren’t ready to commit to medicine",
+   "summary": "Are B.S./M.D. programs a \"golden ticket\" — or a trap?",
+   "link": "https://www.statnews.com/2026/12/10/combined-bs-md-programs-commitment-medicine-mistake/?utm_campaign=rss",
+   "published": "2026-12-10T09:30:00+00:00"
+  },
+  {
+   "outlet": "STAT",
+   "headline": "STAT+: In a first, mouse embryos were grown entirely outside the womb until organs began forming",
+   "summary": "Scientists have grown mouse embryos from fertilization through the stage of development when organs begin forming entirely outside the uterus",
+   "link": "https://www.statnews.com/2026/12/10/lab-grown-mouse-embryos-organ-development-scientific-first/?utm_campaign=rss",
+   "published": "2026-12-10T09:30:00+00:00"
   },
   {
    "outlet": "The Conversation",
@@ -581,13 +574,6 @@
    "summary": "AI models are beginning to undermine cryptography – in theory. But potential future AIs pose a threat to your privacy today. Here’s how.",
    "link": "https://theconversation.com/ai-helped-find-a-weakness-in-internet-security-what-it-means-for-your-digital-privacy-298656",
    "published": "2026-12-09T23:16:13+00:00"
-  },
-  {
-   "outlet": "The Diplomat",
-   "headline": "Why PM Modi Visited a Disputed Hill in Tamil Nadu on December 6",
-   "summary": "Hindutva outfits appear to be replicating their “Ayodhya strategy” to gain a toehold in the southern Indian state.",
-   "link": "https://thediplomat.com/2026/12/why-pm-modi-visited-a-disputed-hill-in-tamil-nadu-on-december-6/",
-   "published": "2026-12-09T09:02:00+00:00"
   },
   {
    "outlet": "The Diplomat",
@@ -714,13 +700,6 @@
    "summary": "Opposition tables vote as it repeals key parts of Benjamin Netanyahu’s policies undermining independent judiciary Israel’s opposition has repealed key parts of Benjamin Netanyahu’s",
    "link": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu",
    "published": "2026-12-09T17:28:04+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Who’s who in the all-male AfD cabinet appointed by Ulrich Siegmund in Saxony-Anhalt?",
-   "summary": "Here are some of the most prominent figures in the far-right party who’ll be running the German state Alternative für Deutschland’s Ulrich Siegmund, the first far-right politician ",
-   "link": "https://www.theguardian.com/world/2026/dec/09/whos-who-in-the-all-male-afd-cabinet-appointed-by-ulrich-siegmund-in-saxony-anhalt",
-   "published": "2026-12-09T18:14:40+00:00"
   },
   {
    "outlet": "The Guardian",
@@ -885,10 +864,24 @@
   },
   {
    "outlet": "The Guardian",
-   "headline": "Bunnings becomes latest Australian company hit by cyber-attack as Woolworths faces class action threat",
-   "summary": "At least 15 businesses report data breaches as cybersecurity minister says businesses need to provide ‘security over service’ As Australia is hit by a wave of cyber-attacks, how ar",
+   "headline": "Australia cyber-attacks: Bunnings hit as Chemist Warehouse goes offline and Woolworths faces class action threat",
+   "summary": "At least 15 companies report data breaches as cybersecurity minister says businesses need to provide ‘security over service’ Reader callout: tell us your experience with the Woolwo",
    "link": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
    "published": "2026-12-10T07:59:43+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Microplastics and ‘forever chemicals’ increasingly detected in food, says UN report",
+   "summary": "Pollutants enter food chain through soil and water before being absorbed by crops and consumed by livestock Tiny plastic fragments, “forever chemicals” and traces of the metals use",
+   "link": "https://www.theguardian.com/world/2026/dec/10/microplastics-and-forever-chemicals-increasingly-detected-in-food-says-un-report",
+   "published": "2026-12-10T08:00:22+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Vladimir Putin to hold annual televised news conference – Europe live",
+   "summary": "Russia’s president to face questions from the media in televised event that often runs for hours Oh, Putin is here . The event is about to get under way. Continue reading...",
+   "link": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
+   "published": "2026-12-10T09:14:37+00:00"
   },
   {
    "outlet": "The Intercept",
