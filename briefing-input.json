@@ -1,28 +1,28 @@
 {
- "built": "2026-12-10T11:16:45.501752+00:00",
+ "built": "2026-12-11T10:54:08.322215+00:00",
  "window_hours": 24,
  "part": "briefing-input.json",
  "all_parts": [
   "briefing-input.json",
   "briefing-input-2.json",
-  "briefing-input-3.json",
-  "briefing-input-4.json"
+  "briefing-input-3.json"
  ],
  "outlets_here": [
   "Ars Technica",
   "Associated Press, via ABC News",
   "BBC News",
   "BNO News",
-  "Carbon Brief",
   "CBC",
   "Christian Science Monitor",
-  "CNBC"
+  "CNBC",
+  "Daily Maverick",
+  "DW News",
+  "FactCheck.org"
  ],
- "story_count": 114,
+ "story_count": 137,
  "feeds_with_problems": [
   "https://san.com/feed/: no items (page began: <!doctype html> <html lang=\"en\"> <head> \t<meta charset=\"utf-8\"> \t<meta name=\"vie)",
   "https://www.positive.news/feed/: HTTP 403",
-  "https://www.factcheck.org/feed/: HTTP 403",
   "https://www.thestar.com.my/rss/News/World: HTTP 404",
   "https://kyivindependent.com/feed/: HTTP 404",
   "https://www.timesofisrael.com/feed/: HTTP 403",
@@ -31,563 +31,255 @@
  "stories": [
   {
    "outlet": "Ars Technica",
-   "headline": "Vinyl in 2026: The state of an unlikely music-industry survivor",
-   "summary": "And what do you need if you want to join in on the fun?",
-   "link": "https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor/",
-   "published": "2026-12-09T12:00:04+00:00"
+   "headline": "Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog",
+   "summary": "\"Launch capacity remains the biggest constraint to unlocking the global space economy.\"",
+   "link": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
+   "published": "2026-12-10T15:00:00+00:00"
   },
   {
    "outlet": "Ars Technica",
-   "headline": "A soldier made $400,000 betting on Maduro raid. Now he’s going on trial.",
-   "summary": "Jury will decide if special forces soldier broke insider trading laws betting on military actions on Polymarket.",
-   "link": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/",
-   "published": "2026-12-09T14:58:49+00:00"
+   "headline": "The US needs rare earth minerals. This startup has a cleaner way to get them.",
+   "summary": "Alta says it's ready to scale up e-waste process for rare earths used in magnets for consumer gadgets, weapons.",
+   "link": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
+   "published": "2026-12-10T15:15:14+00:00"
   },
   {
    "outlet": "Ars Technica",
-   "headline": "Chiding EPA, scientists say it’s clear climate change impacts health",
-   "summary": "Review calls emissions an “indisputable danger to human health.”",
-   "link": "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/",
-   "published": "2026-12-09T15:13:00+00:00"
+   "headline": "The 2027 Rivian R2 more than lives up to the hype",
+   "summary": "The electric midsize SUV goes right to the head of the pack.",
+   "link": "https://arstechnica.com/cars/2026/12/the-2027-rivian-r2-is-the-best-suv-weve-driven-this-year/",
+   "published": "2026-12-10T16:19:39+00:00"
   },
   {
    "outlet": "Ars Technica",
-   "headline": "Kodak revives microfilm production as analog backup with 500-year shelf life",
-   "summary": "Microfilm offers analog backup against risk of cyberattacks, digital data loss.",
-   "link": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
-   "published": "2026-12-09T17:57:19+00:00"
+   "headline": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+   "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+   "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+   "published": "2026-12-10T17:25:57+00:00"
   },
   {
    "outlet": "Ars Technica",
-   "headline": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
-   "summary": "Until recently, European dogs were genetically a lot like their Bronze Age ancestors.",
-   "link": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
-   "published": "2026-12-09T19:11:57+00:00"
+   "headline": "Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser",
+   "summary": "Egg: \"Let’s go on a campaign. Siege a castle, squash a rebel lord!\"",
+   "link": "https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser/",
+   "published": "2026-12-10T18:41:42+00:00"
   },
   {
    "outlet": "Ars Technica",
-   "headline": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
-   "summary": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.",
-   "link": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
-   "published": "2026-12-09T19:24:38+00:00"
+   "headline": "Polymarket sues Utah, says gambling ban violates First Amendment speech rights",
+   "summary": "Polymarket claims speech violation after being forced to halt trading in Utah.",
+   "link": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/",
+   "published": "2026-12-10T19:06:48+00:00"
   },
   {
    "outlet": "Ars Technica",
-   "headline": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
-   "summary": "Has the sleeping giant of the US space industry finally awoken?",
-   "link": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
-   "published": "2026-12-09T19:50:20+00:00"
+   "headline": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+   "summary": "Panos Panay hints at smart glasses and various form factors.",
+   "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+   "published": "2026-12-10T19:48:22+00:00"
   },
   {
    "outlet": "Ars Technica",
-   "headline": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations",
-   "summary": "Court says 1988 video privacy law applies even when consumers don't buy a video.",
-   "link": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/",
-   "published": "2026-12-09T20:25:04+00:00"
+   "headline": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+   "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+   "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+   "published": "2026-12-10T21:02:53+00:00"
   },
   {
    "outlet": "Ars Technica",
-   "headline": "Google will spin up quantum computer at MIT in 2028",
-   "summary": "Google is being paid an undisclosed sum to build and operate the computer for MIT.",
-   "link": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
-   "published": "2026-12-09T20:36:12+00:00"
-  },
-  {
-   "outlet": "Ars Technica",
-   "headline": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-   "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
-   "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-   "published": "2026-12-09T21:15:28+00:00"
-  },
-  {
-   "outlet": "Ars Technica",
-   "headline": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
-   "summary": "Also: New teaser for Apple TV's Neuromancer , an adaptation of William Gibson's seminal novel.",
-   "link": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/",
-   "published": "2026-12-09T21:29:30+00:00"
-  },
-  {
-   "outlet": "Ars Technica",
-   "headline": "US babies may need extra measles shot as virus runs wild, pediatricians say",
-   "summary": "A \"dose zero\" is recommended for babies 6–11 months old in certain circumstances.",
-   "link": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/",
-   "published": "2026-12-09T21:49:28+00:00"
-  },
-  {
-   "outlet": "Ars Technica",
-   "headline": "Microsoft finally addresses years of complaints about Windows Search",
-   "summary": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
-   "link": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
-   "published": "2026-12-09T22:18:23+00:00"
-  },
-  {
-   "outlet": "Ars Technica",
-   "headline": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
-   "summary": "\"There is a time for many words, and there is also a time for sleep.\"",
-   "link": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
-   "published": "2026-12-09T23:04:03+00:00"
+   "headline": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+   "summary": "Jay Bhattacharya says another investigation will be conducted outside NIH.",
+   "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+   "published": "2026-12-10T22:31:22+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "Russia hammers 2 Ukrainian regions as US mediators seek a prisoner swap by Christmas",
-   "summary": "Russian forces have launched a massive overnight air attack on two regions of Ukraine, according to the Defense Ministry in Moscow",
-   "link": "https://abcnews.com/International/wireStory/russia-hammers-2-ukrainian-regions-us-mediators-seek-138780210",
-   "published": "2026-12-09T11:18:57+00:00"
+   "headline": "Britain hits Eritrea with a sweeping visa ban over refused migrant returns",
+   "summary": "Britain says it will block Eritreans from visiting the U.K. in its first blanket visa ban against a country",
+   "link": "https://abcnews.com/International/wireStory/britain-hits-eritrea-sweeping-visa-ban-refused-migrant-138811792",
+   "published": "2026-12-10T12:26:50+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "Germany shaken as AfD wins post, first for a far-right party since Nazis",
-   "summary": "Germany is reacting to a far-right leader becoming a state governor for the first time since the Nazi era",
-   "link": "https://abcnews.com/International/wireStory/germany-shaken-afd-wins-post-state-governor-party-138779194",
-   "published": "2026-12-09T11:30:18+00:00"
+   "headline": "Essence Festival of Culture moves to Atlanta in 2027 after 30 years in New Orleans",
+   "summary": "The Essence Festival of Culture will move to Atlanta next year, marking a shift after more than three decades in New Orleans",
+   "link": "https://abcnews.com/Business/wireStory/essence-festival-culture-moves-atlanta-2027-after-30-138814442",
+   "published": "2026-12-10T14:19:10+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "UK says Iranian state actors likely carried out July cyberattack",
-   "summary": "The U.K. government says Iran likely carried out a cyberattack in July that disrupted a British company",
-   "link": "https://abcnews.com/International/wireStory/uk-iranian-state-actors-carried-july-cyberattack-disrupted-138779010",
-   "published": "2026-12-09T11:30:21+00:00"
+   "headline": "Canada will create foreign spy service to gather intelligence on trade and diplomacy",
+   "summary": "Canada plans to create a foreign intelligence service to spy on trade, diplomacy and global politics",
+   "link": "https://abcnews.com/International/wireStory/canada-create-foreign-spy-service-gather-intelligence-trade-138819326",
+   "published": "2026-12-10T16:11:30+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "World stocks are mixed after a rebound on Wall St ahead of the Fed’s rate decision",
-   "summary": "World shares are mixed ahead of a decision on interest rates by the Federal Reserve",
-   "link": "https://abcnews.com/Business/wireStory/world-stocks-mixed-after-rebound-wall-st-ahead-138775673",
-   "published": "2026-12-09T11:32:15+00:00"
+   "headline": "India and UK discuss closer trade ties and iron out differences over whisky",
+   "summary": "India has agreed to release impounded shipments of Scotch whisky after talks with British finance ministers in New Delhi",
+   "link": "https://abcnews.com/Business/wireStory/india-uk-discuss-closer-trade-ties-iron-differences-138818921",
+   "published": "2026-12-10T16:11:34+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "Thai court to rule next year in trial of an Australian man accused of killing a teenage girl",
-   "summary": "A court in Thailand will rule in February in the trial of an Australian man accused of killing a 17-year-old girl",
-   "link": "https://abcnews.com/International/wireStory/thai-court-rule-year-trial-australian-man-accused-138779193",
-   "published": "2026-12-09T11:32:21+00:00"
+   "headline": "The average US 30-year mortgage rate rises to 7.23%, its first increase in three weeks",
+   "summary": "The average long-term U.S. mortgage rate rose for the first time in three weeks, a setback for prospective homebuyers already facing mounting borrowing costs in the wake of a sharp",
+   "link": "https://abcnews.com/Business/wireStory/average-us-30-year-mortgage-rate-rises-723-138821375",
+   "published": "2026-12-10T17:42:09+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "Trump reportedly emails Federal Reserve governors directly",
-   "summary": "President Donald Trump has emailed members of the Federal Reserve’s board of governors, arguing U.S. interest rates are too high and should be lowered",
-   "link": "https://abcnews.com/Business/wireStory/trump-reportedly-emails-federal-reserve-governors-directly-press-138777349",
-   "published": "2026-12-09T12:38:16+00:00"
+   "headline": "Farm bill pauses at finish line with the nation’s food and fuel support at stake",
+   "summary": "Congressional negotiators have reached a bipartisan agreement on a new farm bill, the first since 2018",
+   "link": "https://abcnews.com/Business/wireStory/farm-bill-pauses-finish-line-nations-food-fuel-138824601",
+   "published": "2026-12-10T19:14:14+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "North Korea turns to crowdfunding for warship construction program",
-   "summary": "North Korea’s state media has reported that it's running a smartphone-based donation program to raise various state funds, though it’s supposed to be a tax-free socialist nation",
-   "link": "https://abcnews.com/International/wireStory/north-korea-turns-crowdfunding-warship-construction-program-138781361",
-   "published": "2026-12-09T12:48:18+00:00"
+   "headline": "Zelenskyy says Russia is preparing more disruption in Europe and boosting its Kaliningrad forces",
+   "summary": "Ukrainian President Volodymyr Zelenskyy says Russia is preparing more destabilization operations in Europe and increasing its military presence in its Kaliningrad exclave",
+   "link": "https://abcnews.com/International/wireStory/zelenskyy-russia-preparing-disruption-europe-boosting-kaliningrad-forces-138819540",
+   "published": "2026-12-10T19:15:22+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "Russian military claims troops are closing in on a major Ukrainian city",
-   "summary": "Russia's top military commander says Moscow's forces are closing in on the southern Ukrainian city of Zaporizhzhia",
-   "link": "https://abcnews.com/Business/wireStory/russian-military-claims-troops-closing-major-ukrainian-city-138783378",
-   "published": "2026-12-09T13:35:06+00:00"
+   "headline": "EU delays budget talks until January after Spain says it can’t approve a deal",
+   "summary": "European Council President António Costa has postponed key budget talks until late January",
+   "link": "https://abcnews.com/Business/wireStory/eu-delays-budget-talks-january-after-spain-approve-138813105",
+   "published": "2026-12-10T19:15:50+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "Why Indonesia's treason probe shakes the country's political establishment",
-   "summary": "Indonesia’s widening treason investigation has become one of the biggest political crises of President Prabowo Subianto’s administration",
-   "link": "https://abcnews.com/International/wireStory/indonesias-treason-probe-shakes-countrys-political-establishment-138773589",
-   "published": "2026-12-09T14:30:11+00:00"
+   "headline": "Pope Leo calls his predecessor's divisive text on divorce 'prophetic'",
+   "summary": "Pope Leo XIV has embraced Pope Francis’ approach to ministering to Catholic families, calling it “prophetic.”",
+   "link": "https://abcnews.com/International/wireStory/pope-leo-calls-predecessors-divisive-text-divorce-prophetic-138814846",
+   "published": "2026-12-10T19:16:00+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "System failures delay or cancel more than 100 domestic flights across Japan",
-   "summary": "System failures have caused over 100 domestic flight cancellations or delays at airports across Japan, affecting thousands of passengers",
-   "link": "https://abcnews.com/International/wireStory/system-failures-delay-cancel-100-domestic-flights-japan-138782848",
-   "published": "2026-12-09T14:36:23+00:00"
+   "headline": "US jobless claims tick up to 193,000 but layoffs remain rare",
+   "summary": "The number of Americans filing for unemployment benefits rose last week, but layoffs remain rare and most Americans enjoy job security",
+   "link": "https://abcnews.com/Business/wireStory/us-jobless-claims-tick-193000-layoffs-remain-rare-138814352",
+   "published": "2026-12-10T19:16:05+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "Nobel Peace Prize winner Navi Pillay says the international legal order she helped build will endure",
-   "summary": "Nobel Peace Prize winner Navi Pillay says the international legal order established after World War II will endure its current challenges",
-   "link": "https://abcnews.com/International/wireStory/nobel-peace-prize-winner-navi-pillay-international-legal-138788286",
-   "published": "2026-12-09T15:52:09+00:00"
+   "headline": "Myanmar opium poppy cultivation hits a 21-year high during civil war turmoil, according to UN",
+   "summary": "A U.N. report says that opium poppy cultivation in Myanmar has reached a 21-year high",
+   "link": "https://abcnews.com/International/wireStory/myanmar-opium-poppy-cultivation-hits-21-year-high-138827174",
+   "published": "2026-12-10T22:15:08+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "UK prosecutors charge influencer Andrew Tate with 4 new counts of sexual activity",
-   "summary": "British prosecutors have charged influencer Andrew Tate with four new counts of sexual activity with a 15-year-old girl",
-   "link": "https://abcnews.com/International/wireStory/uk-prosecutors-charge-influencer-andrew-tate-4-new-138787491",
-   "published": "2026-12-09T15:52:10+00:00"
+   "headline": "Moderate earthquake in Venezuela sends residents reeling from June quakes into the streets",
+   "summary": "A moderate earthquake has shaken northern Venezuela, sending residents still reeling from a pair of destructive June quakes into the streets",
+   "link": "https://abcnews.com/International/wireStory/magnitude-43-earthquake-venezuela-sends-residents-reeling-june-138830405",
+   "published": "2026-12-10T22:32:01+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "New Zealand finds design problems with an Airbus jet switch that killed an engine during a flight",
-   "summary": "New Zealand aviation safety investigators say 13,000 Airbus aircraft worldwide have switches that, if faulty, could shut down a plane engine without warning",
-   "link": "https://abcnews.com/International/wireStory/new-zealand-finds-design-problems-airbus-jet-switch-138787118",
-   "published": "2026-12-09T15:52:13+00:00"
+   "headline": "Indonesia's Parliament chooses new VP as president seeks to fend off challenges",
+   "summary": "Indonesian lawmakers are holding a special session to elect a new vice president",
+   "link": "https://abcnews.com/International/wireStory/indonesias-parliament-chooses-new-vp-president-seeks-fend-138833519",
+   "published": "2026-12-11T01:40:29+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "Yemen's Iran-backed Houthi rebels strike a second skyscraper in the Saudi capital",
-   "summary": "Authorities in Saudi Arabia say an aerial attack has struck one of the most prominent skyscrapers in Saudi Arabia and left at least 13 people injured",
-   "link": "https://abcnews.com/Business/wireStory/yemens-iran-backed-houthi-rebels-strike-skyscraper-saudi-138784670",
-   "published": "2026-12-09T15:52:27+00:00"
+   "headline": "Nvidia CEO Jensen Huang's apology does little to calm roiling anger on Capitol Hill",
+   "summary": "Embattled Nvidia CEO Jensen Huang has apologized for exercising “poor judgment about security.”",
+   "link": "https://abcnews.com/Business/wireStory/nvidia-ceo-jensen-huangs-apology-calm-roiling-anger-138812144",
+   "published": "2026-12-11T04:11:10+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "US home sales slump deepened in November as sales hit slowest pace in over 16 years",
-   "summary": "The national housing slump deepened last month as rising mortgage rates froze out many would-be homebuyers, dragging sales of previously occupied U.S. homes to their slowest pace i",
-   "link": "https://abcnews.com/Business/wireStory/us-home-sales-slump-deepened-november-sales-ground-138787143",
-   "published": "2026-12-09T15:58:40+00:00"
+   "headline": "India’s Modi visits Canada with a free trade deal in sight 2 years after diplomatic expulsions",
+   "summary": "Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi are expected to announce Saturday that they’ve concluded free trade talks, two years after their countri",
+   "link": "https://abcnews.com/International/wireStory/indias-modi-visits-canada-free-trade-deal-sight-138838411",
+   "published": "2026-12-11T05:40:39+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "Storms tear through Paraguay's capital, killing at least 8 and cutting power",
-   "summary": "Violent storms fueled by El Niño have killed at least eight people in central Paraguay",
-   "link": "https://abcnews.com/International/wireStory/storms-tear-paraguays-capital-killing-8-cutting-power-138789499",
-   "published": "2026-12-09T16:25:05+00:00"
+   "headline": "Cyberattacks are hitting state agencies. Many have lost grant funding for web security",
+   "summary": "Cyberattacks disrupting government agencies around the country are highlighting the vulnerability of the state and local websites, portals and systems that run daily life in the U.",
+   "link": "https://abcnews.com/Business/wireStory/cyberattacks-hitting-state-agencies-lost-grant-funding-web-138839196",
+   "published": "2026-12-11T06:20:19+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "Canada unveils new foreign policy to cut US reliance",
-   "summary": "Canada unveiled a foreign policy aimed at reducing its reliance on the United States and resisting pressure from major powers, formalizing the approach Prime Minister Mark Carney l",
-   "link": "https://abcnews.com/International/wireStory/canada-unveils-new-foreign-policy-cut-us-reliance-138790384",
-   "published": "2026-12-09T16:53:40+00:00"
+   "headline": "Thai prime minister survives no-confidence vote after debate over abuse of power allegations",
+   "summary": "Thai Prime Minister Anutin Charnvirakul has won a no-confidence vote in Parliament",
+   "link": "https://abcnews.com/International/wireStory/thai-prime-minister-survives-confidence-vote-after-debate-138840092",
+   "published": "2026-12-11T07:53:16+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "Meta faces a UK investigation into restrictions for third-party AI agents on WhatsApp",
-   "summary": "Britain’s competition regulator has launched an investigation into Meta for potentially breaking U.K. competition law by blocking rival AI agents on WhatsApp",
-   "link": "https://abcnews.com/Business/wireStory/meta-faces-uk-investigation-restrictions-party-ai-agents-138791027",
-   "published": "2026-12-09T17:48:44+00:00"
+   "headline": "Hemp industry calls ban that takes effect Friday devastating as hope dims for a last-minute deal",
+   "summary": "A federal ban on popular hemp-derived THC gummies, seltzers and other products is taking effect Friday, with advocates losing faith that a last-minute deal might save the multibill",
+   "link": "https://abcnews.com/Business/wireStory/hemp-industry-calls-ban-takes-effect-friday-devastating-138840002",
+   "published": "2026-12-11T07:53:19+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "System failures delay or cancel more than 100 domestic flights across Japan",
-   "summary": "System failures caused more than 100 domestic flight cancellations or delays across Japan",
-   "link": "https://abcnews.com/Business/wireStory/system-failures-delay-cancel-100-domestic-flights-japan-138786011",
-   "published": "2026-12-09T18:32:37+00:00"
+   "headline": "Cyclone Kaani makes rare landfall in Maldives but no significant damage reported",
+   "summary": "Cyclone Kaani has made landfall in the southern atolls of the Maldives, but no significant damage has been reported in the archipelago nation",
+   "link": "https://abcnews.com/International/wireStory/cyclone-kaani-makes-rare-landfall-maldives-significant-damage-138839896",
+   "published": "2026-12-11T07:53:56+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "No. 12 Arizona signs multiyear deal with Amazon to broadcast basketball games",
-   "summary": "No. 13 Arizona has reached a multiyear agreement with Amazon to broadcast its basketball games on the streaming giant starting in the 2027-28 season",
-   "link": "https://abcnews.com/Business/wireStory/12-arizona-signs-multiyear-deal-amazon-broadcast-basketball-138794931",
-   "published": "2026-12-09T19:11:45+00:00"
+   "headline": "Cambodia Supreme Court affirms defamation conviction with $1.5M damages for top opposition figure",
+   "summary": "Cambodia’s highest court has affirmed the defamation conviction of Teav Vannol, president of the opposition Candelight Party",
+   "link": "https://abcnews.com/International/wireStory/cambodia-supreme-court-affirms-defamation-conviction-15m-damages-138839711",
+   "published": "2026-12-11T07:54:00+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "Dutch police say Rotterdam hydrogen pipeline fire may have been started deliberately",
-   "summary": "Dutch police say they are investigating the possibility that a fire in a hydrogen pipeline in Rotterdam's port area may have been started deliberately",
-   "link": "https://abcnews.com/International/wireStory/dutch-police-rotterdam-hydrogen-pipeline-fire-started-deliberately-138799708",
-   "published": "2026-12-09T21:12:32+00:00"
+   "headline": "Asian shares sink after inflation report sends US stocks tumbling",
+   "summary": "Shares have tumbled in Asia after the latest update on inflation pulled U.S. stocks sharply lower",
+   "link": "https://abcnews.com/Business/wireStory/asian-shares-sink-after-inflation-report-sends-us-138837742",
+   "published": "2026-12-11T07:56:18+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "China executes former official in rare capital punishment case involving bribery",
-   "summary": "China has executed a former official for accepting $325 million in bribes over three decades",
-   "link": "https://abcnews.com/International/wireStory/china-executes-former-official-rare-capital-punishment-case-138797260",
-   "published": "2026-12-09T21:12:47+00:00"
+   "headline": "'Dracula' and 'Frankenstein' movies will enter the public domain in 2027",
+   "summary": "The iconic 1931 films “Dracula” and “Frankenstein” are set to enter the U.S. public domain in 2027",
+   "link": "https://abcnews.com/Business/wireStory/shadows-dracula-frankenstein-movies-enter-public-domain-2027-138838846",
+   "published": "2026-12-11T08:06:32+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say",
-   "summary": "Armed assailants have abducted at least 25 students and killed a teacher in north-central Nigeria, according to police",
-   "link": "https://abcnews.com/International/wireStory/gunmen-kill-teacher-kidnap-25-students-north-central-138798254",
-   "published": "2026-12-09T21:19:33+00:00"
+   "headline": "Democrats ran on affordability. How much can they do to actually bring costs down?",
+   "summary": "Democrats won robust new majorities in Congress, promising to make life more affordable",
+   "link": "https://abcnews.com/Business/wireStory/democrats-ran-affordability-bring-costs-138838649",
+   "published": "2026-12-11T08:13:33+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "Ginette Kolinka, France's most prominent remaining survivor of Auschwitz, dies at 101",
-   "summary": "Ginette Kolinka, France's most prominent remaining survivor of the Auschwitz-Birkenau death camp, has died at 101",
-   "link": "https://abcnews.com/International/wireStory/ginette-kolinka-frances-prominent-remaining-survivor-auschwitz-dies-138801066",
-   "published": "2026-12-09T22:57:35+00:00"
+   "headline": "India’s Modi visits Canada with a free trade deal in sight 2 years after expulsions",
+   "summary": "Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi are expected to announce Saturday that they’ve concluded free trade talks, two years after their countri",
+   "link": "https://abcnews.com/Business/wireStory/indias-modi-visits-canada-free-trade-deal-sight-138838418",
+   "published": "2026-12-11T08:15:21+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "Canada unveils new foreign policy to cut US reliance, building on Davos speech",
-   "summary": "Canada unveiled a foreign policy aimed at reducing its reliance on the United States and resisting pressure from major powers, formalizing the approach Prime Minister Mark Carney l",
-   "link": "https://abcnews.com/Business/wireStory/canada-unveils-new-foreign-policy-cut-us-reliance-138803665",
-   "published": "2026-12-10T00:44:41+00:00"
+   "headline": "Ukraine's Zelenskyy says he's 'afraid' of the presidential election in France",
+   "summary": "Volodymyr Zelenskyy has expressed concern about the upcoming French presidential election",
+   "link": "https://abcnews.com/International/wireStory/ukraines-zelenskyy-afraid-presidential-election-france-138838409",
+   "published": "2026-12-11T08:18:35+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "House passes bill to curb stock trading by government officials",
-   "summary": "The House has passed a bill to curb stock trading by government officials as lawmakers sought to use the final days of a lame-duck Congress to show voters they are acting on concer",
-   "link": "https://abcnews.com/Business/wireStory/house-passes-bill-curb-stock-trading-government-officials-138802825",
-   "published": "2026-12-10T00:46:13+00:00"
+   "headline": "China confirms Xi’s G20 trip, doesn't say if trade truce with the US will be extended",
+   "summary": "Chinese President Xi Jinping will attend the Group of 20 summit in Florida next week and deliver a speech on global economic growth",
+   "link": "https://abcnews.com/Business/wireStory/china-confirms-xis-g20-trip-declines-trade-truce-138840211",
+   "published": "2026-12-11T08:58:08+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "Napoleon’s sword outlived his empire. Now it could fetch millions — but must stay in France",
-   "summary": "Napoleon's iconic saber, a gold-decorated sword, is going up for auction in Paris on Thursday",
-   "link": "https://abcnews.com/International/wireStory/napoleons-sword-outlived-empire-now-fetch-millions-stay-138807371",
-   "published": "2026-12-10T05:24:28+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "Pro sports embrace lucrative betting deals as athletes break laws",
-   "summary": "Sports betting scandals haven’t stopped airwaves and stadiums from touting betting promotions",
-   "link": "https://abcnews.com/Business/wireStory/pro-sports-embrace-lucrative-betting-deals-athletes-break-138807381",
-   "published": "2026-12-10T05:32:40+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "Vietnam defense expo showcases domestic weapons",
-   "summary": "Vietnam is showcasing its growing arms industry as it modernizes its military and seeks to reduce its reliance on Russian weapons",
-   "link": "https://abcnews.com/Business/wireStory/vietnam-defense-expo-showcases-domestic-weapons-hanoi-seeks-138807834",
-   "published": "2026-12-10T05:34:24+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "Why the power struggle between Lebanon's government and Hezbollah is intensifying",
-   "summary": "Hezbollah supporters have been blocking roads in Lebanon, creating chaos in Beirut and beyond",
-   "link": "https://abcnews.com/International/wireStory/power-struggle-lebanons-government-hezbollah-intensifying-138807378",
-   "published": "2026-12-10T07:13:28+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "New Zealand finds design problems with an Airbus jet switch that killed an engine during a flight",
-   "summary": "New Zealand aviation safety investigators say 13,000 Airbus aircraft worldwide have switches that, if faulty, could shut down a plane engine without warning",
-   "link": "https://abcnews.com/Business/wireStory/new-zealand-finds-design-problems-airbus-jet-switch-138787125",
-   "published": "2026-12-10T07:13:46+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "Inflation likely stayed high last month even as gas prices fell",
-   "summary": "Inflation likely remained elevated last month even as gas costs fell in the latest sign that stubbornly high prices are straining Americans’ budgets",
-   "link": "https://abcnews.com/Business/wireStory/inflation-stayed-high-month-gas-prices-fell-138808774",
-   "published": "2026-12-10T07:14:30+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "Japanese police believe an 85-year-old man killed a dentist then himself with a revolver",
-   "summary": "Police in the western Japanese city of Hiroshima are investigating a shooting in which an 85-year-old South Korean man is believed to have killed a dentist then himself with a revo",
-   "link": "https://abcnews.com/International/wireStory/japanese-police-85-year-man-killed-dentist-revolver-138808769",
-   "published": "2026-12-10T07:14:36+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "Israel will have a new prime minister if parliament backs Eisenkot's government",
-   "summary": "Israel will get a new prime minister if parliament votes to approve opposition leader Gadi Eisenkot’s government and unseat Benjamin Netanyahu, the country’s longest-serving premie",
-   "link": "https://abcnews.com/International/wireStory/israel-new-prime-minister-parliament-backs-eisenkots-government-138807166",
-   "published": "2026-12-10T07:14:52+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "Home shoppers have options for taking some of the sting out of sharply higher mortgage rates",
-   "summary": "This year’s upward march in mortgage rates has pushed the limits of affordability for many prospective homebuyers, helping keep the U.S. housing market in a deep sales slump",
-   "link": "https://abcnews.com/Business/wireStory/home-shoppers-options-taking-sting-sharply-higher-mortgage-138808290",
-   "published": "2026-12-10T07:16:06+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "How and why fake news sparked deadly unrest in Indonesia’s Papua region",
-   "summary": "Thousands have fled their homes after deadly riots swept across Indonesia’s restive Papua region in early December, killing at least 62 people and displacing more than 11,100",
-   "link": "https://abcnews.com/International/wireStory/fake-news-sparked-deadly-unrest-indonesias-papua-region-138808108",
-   "published": "2026-12-10T07:18:15+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "Asian stocks climb and US futures fall after the Fed hikes rates",
-   "summary": "Asian stocks have climbed and U.S. futures are trading lower after the Federal Reserve raised its benchmark interest rate as expected, despite President Donald Trump’s repeated cal",
-   "link": "https://abcnews.com/Business/wireStory/asian-stocks-climb-us-futures-fall-after-fed-138806688",
-   "published": "2026-12-10T07:18:52+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "China passenger car exports soar nearly 43% in November",
-   "summary": "China has exported more than 10 million vehicles so far this year, with shipments soaring nearly 43% in November from the year before",
-   "link": "https://abcnews.com/Business/wireStory/china-passenger-car-exports-soar-43-november-total-138809507",
-   "published": "2026-12-10T08:17:25+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "North Korea performs ballistic missile tests for 2nd consecutive day",
-   "summary": "North Korea has fired several short-range ballistic missiles toward the sea for a second straight day, according to South Korea's military",
-   "link": "https://abcnews.com/International/wireStory/north-korea-performs-ballistic-missile-tests-2nd-consecutive-138809505",
-   "published": "2026-12-10T09:11:33+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Tiny footprints lead to new nests of the elusive dormouse",
-   "summary": "More than 30 volunteers spent six months on the Gower Peninsula looking for signs of the fluffy creature.",
-   "link": "https://www.bbc.co.uk/news/articles/cmz742w13v29o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-09T11:25:28+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Iran in public shutdown over flu outbreak and gas shortages",
-   "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
-   "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-09T12:49:43+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Anthropic tries to block Claude AI from being used to crack security systems",
-   "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-   "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-09T13:08:04+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Watch: Rare twin tropical cyclones in the Indian Ocean",
-   "summary": "Rare twin tropical cyclones have formed in the Indian Ocean as Tomasz Schafernaker explains.",
-   "link": "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-09T13:41:24+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
-   "summary": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
-   "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-09T14:14:29+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
-   "summary": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
-   "link": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-09T15:45:58+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Elephant grave offers rare glimpse into life of early humans",
-   "summary": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
-   "link": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-09T16:15:16+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
-   "summary": "The strapless evening dress was worn by the princess to a dinner in 1994, hours after the then-Prince Charles admitted to an affair during their marriage.",
-   "link": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-09T16:55:04+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-   "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
-   "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-09T19:25:51+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
-   "summary": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record.",
-   "link": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-09T19:29:10+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-   "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
-   "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-09T21:02:37+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Chinese graduates are paying to secure office jobs - only to find they may have been scammed",
-   "summary": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
-   "link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-09T23:05:22+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Has Australia's under-16s social media ban worked, one year on?",
-   "summary": "One year on from the world-first of under-16s on social media, the BBC's Katy Watson looks at how effective it has been.",
-   "link": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-09T23:09:13+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Why this super El Niño is raising new questions about our changing climate",
-   "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
-   "link": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-10T00:27:23+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "'I don't think Vance has it in the bag' - some top Republicans sceptical of VP's 2028 chances",
-   "summary": "Vance’s statements after the party's midterms defeat have rankled some, while others are waiting to see how the race shapes up.",
-   "link": "https://www.bbc.co.uk/news/articles/c64gn9g0141wo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-10T00:30:51+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "2027 'virtually certain' to be world's hottest on record, says Met Office",
-   "summary": "The warming effect of El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.",
-   "link": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-10T00:31:09+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
-   "summary": "More children reported using eight out of ten platforms than they did before the ban came into effect.",
-   "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-10T03:04:24+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
-   "summary": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
-   "link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-10T05:49:20+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Colombian president says his helicopter was targeted in drone attack that killed woman",
-   "summary": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
-   "link": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-10T06:07:39+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Indian state races to fight spread of deadly Nipah virus",
-   "summary": "At least five people have died from the virus and nearly 700 have been quarantined in Telangana state.",
-   "link": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-10T07:08:53+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
-   "summary": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools.",
-   "link": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-10T07:27:46+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Nigeria demands justice after citizen is shot dead by South African police",
-   "summary": "Xenophobic attacks targeting foreign nationals, including Nigerians, have risen in South Africa",
-   "link": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-10T07:52:24+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Elephants join search for Indian tiger on the loose for six days",
-   "summary": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India.",
-   "link": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-10T09:53:36+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-   "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
-   "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-10T10:10:25+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
-   "summary": "Ecuador's government launched a long-running security operation against gangs after murder rates soared.",
-   "link": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-10T10:18:59+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
-   "summary": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
-   "link": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-10T10:27:49+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-   "summary": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
-   "link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-10T10:55:51+00:00"
+   "headline": "Nigerian authorities confirm major data breach of world leaders' travel documents",
+   "summary": "The Nigerian government has confirmed a large-scale data breach of its migration database",
+   "link": "https://abcnews.com/International/wireStory/nigerian-authorities-confirm-large-scale-data-breach-world-138840373",
+   "published": "2026-12-11T09:10:53+00:00"
   },
   {
    "outlet": "BBC News",
@@ -597,235 +289,704 @@
    "published": "2026-12-10T11:10:54+00:00"
   },
   {
-   "outlet": "BNO News",
-   "headline": "Colombian president says drone aimed at his helicopter killed 1",
-   "summary": "Colombian President Abelardo de la Espriella says a drone aimed at his helicopter missed the aircraft and killed a woman nearby in southwestern Colombia. Another person is in criti",
-   "link": "https://bnonews.com/index.php/2026/12/colombian-president-says-drone-aimed-at-his-helicopter-killed-1/",
-   "published": "2026-12-09T22:10:01+00:00"
+   "outlet": "BBC News",
+   "headline": "Kenya's capital risks running out of water by April 2027 if rains fail",
+   "summary": "Nairobi Water warns of 'Day Zero' as it introduces new rationing for residents of Kenya's capital.",
+   "link": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T11:18:16+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+   "summary": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
+   "link": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T11:20:41+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
+   "summary": "El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels.",
+   "link": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T11:22:42+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+   "summary": "The airport is now warning passengers to be on alert for scam calls or emails.",
+   "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T11:25:53+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Second terminal to reopen at Holyhead Port in the new year",
+   "summary": "The UK's second largest port has faced disruption for more than two years, partly due to weather damage.",
+   "link": "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T12:09:06+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+   "summary": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory.",
+   "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T13:44:50+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+   "summary": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
+   "link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T15:21:37+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "ChatGPT spots man is having stroke in chat about tech support",
+   "summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
+   "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T16:09:02+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+   "summary": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
+   "link": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T17:31:39+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Canada has been quietly building its first ever foreign spy service, Carney says",
+   "summary": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
+   "link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T18:01:01+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "President Trump is now an FBI Special Agent. What does that mean?",
+   "summary": "The BBC's Bernd Debusmann explains why the US president's new badge might be real - but the powers are not.",
+   "link": "https://www.bbc.co.uk/news/videos/c61k9yw283veo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T18:59:39+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+   "summary": "Nine people were still missing following the attack on Wednesday, local authorities said.",
+   "link": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T19:23:11+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "AI firms want Australia to change copyright laws - artists are crying foul",
+   "summary": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
+   "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T19:28:58+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "BBC Inside Science",
+   "summary": "The latest from the 2026 American Geophysical Union meeting in San Francisco.",
+   "link": "https://www.bbc.co.uk/sounds/play/w3ct978q?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T21:00:00+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+   "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
+   "link": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T21:05:53+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+   "summary": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
+   "link": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T22:12:55+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Looking back at the career of American Pie singer Don McLean",
+   "summary": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.",
+   "link": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T22:16:10+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+   "summary": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
+   "link": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T23:43:05+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+   "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
+   "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-11T00:12:22+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "India-Bangladesh water treaty set to expire with no deal in sight",
+   "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
+   "link": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-11T00:42:04+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Watch: BBC inside court as Thomas Markle pleads not guilty",
+   "summary": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images",
+   "link": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-11T00:57:03+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+   "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+   "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-11T02:42:20+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Anthony Albanese reassures Australians after high profile cyber attacks",
+   "summary": "The Australian prime minister says he will raise the issue with tech leaders at the G20 summit in Miami.",
+   "link": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-11T03:11:04+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+   "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+   "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-11T04:17:38+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+   "summary": "The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.",
+   "link": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-11T06:02:24+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Cubans' mental health at breaking point as US blockade bites",
+   "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
+   "link": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-11T06:03:06+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "The woman erasing tattoos of her ex's name after saying he coerced her into them",
+   "summary": "Joke is in the process of removing around 250 tattoos, which she says were a result of coercion.",
+   "link": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-11T08:58:59+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Riverbank hero finds pulling up invasive plants 'extremely satisfying'",
+   "summary": "Nick Cheales, from Peebles, has cleared away huge swathes of Himalayan balsam along the River Tweed.",
+   "link": "https://www.bbc.co.uk/news/articles/c38x028kqwvno?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-11T09:28:48+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+   "summary": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
+   "link": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-11T09:45:23+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+   "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+   "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-11T09:53:07+00:00"
   },
   {
    "outlet": "BNO News",
-   "headline": "1 killed, 2 injured in shooting near nursing home in Chicago",
-   "summary": "One person was killed and two others were injured in a shooting near a nursing home on Chicago’s South Side, according to local media reports. The shooting happened Wednesday after",
-   "link": "https://bnonews.com/index.php/2026/12/1-killed-2-wounded-in-shooting-near-nursing-home-in-chicago/",
-   "published": "2026-12-09T22:27:11+00:00"
+   "headline": "Don McLean, singer-songwriter behind ‘American Pie,’ dead at 81",
+   "summary": "Don McLean, the American singer-songwriter best known for his 1971 hit “American Pie,” has died in California. He was 81. McLean died on Thursday at Desert Regional Medical Center ",
+   "link": "https://bnonews.com/index.php/2026/12/don-mclean-singer-songwriter-behind-american-pie-dead-at-81/",
+   "published": "2026-12-10T21:59:52+00:00"
   },
   {
    "outlet": "BNO News",
-   "headline": "8 killed, dozens injured in Ukrainian missile and drone attack in southern Russia",
-   "summary": "A missile and drone attack killed eight people in the southern Russian city of Taganrog, regional authorities claimed. Nearly 80 others sought medical attention. The attack hit Tag",
-   "link": "https://bnonews.com/index.php/2026/12/8-killed-dozens-injured-in-ukrainian-missile-and-drone-attack-in-southern-russia/",
-   "published": "2026-12-09T22:52:48+00:00"
+   "headline": "Gadi Eisenkot sworn in as Israel’s Prime Minister, replacing Netanyahu",
+   "summary": "Gadi Eisenkot, a former Israeli military chief, has been sworn in as Israel’s Prime Minister after parliament approved his minority government. He replaces Benjamin Netanyahu, the ",
+   "link": "https://bnonews.com/index.php/2026/12/gadi-eisenkot-sworn-in-as-israels-prime-minister-replacing-netanyahu/",
+   "published": "2026-12-10T22:13:10+00:00"
   },
   {
    "outlet": "BNO News",
-   "headline": "Russian drone hits shopping mall in Chernihiv, Ukraine; 1 killed, 35 injured",
-   "summary": "Russian drone strikes hit a shopping mall, homes and a preschool in the northern Ukrainian city of Chernihiv, killing one person and injuring 35 others, according to city officials",
-   "link": "https://bnonews.com/index.php/2026/12/russian-drone-strikes-kill-1-injure-35-in-chernihiv-ukraine/",
-   "published": "2026-12-09T23:07:02+00:00"
+   "headline": "Navy veteran pleads guilty to $140,000 in VA disability fraud",
+   "summary": "A U.S. Navy veteran from Oregon has pleaded guilty to fraudulently collecting more than $140,000 in disability benefits from the U.S. Department of Veterans Affairs (VA) while conc",
+   "link": "https://bnonews.com/index.php/2026/12/navy-veteran-pleads-guilty-to-140000-in-va-disability-fraud/",
+   "published": "2026-12-11T03:58:56+00:00"
   },
   {
    "outlet": "BNO News",
-   "headline": "19-year-old sentenced for setting fire to Catholic church in Louisiana",
-   "summary": "A 19-year-old Louisiana teen has been sentenced to five years in federal prison for setting fire to a Catholic church after stealing televisions from the building, according to fed",
-   "link": "https://bnonews.com/index.php/2026/12/19-year-old-sentenced-for-setting-fire-to-catholic-church-in-louisiana/",
-   "published": "2026-12-10T03:27:16+00:00"
+   "headline": "Gavin Newsom’s former chief of staff sentenced to 2 years in campaign theft case",
+   "summary": "Dana Williamson, a former chief of staff to California Gov. Gavin Newsom, has been sentenced to two years in federal prison in a fraud case involving $225,000 stolen from a campaig",
+   "link": "https://bnonews.com/index.php/2026/12/gavin-newsoms-former-chief-of-staff-sentenced-to-2-years-in-campaign-theft-case/",
+   "published": "2026-12-11T04:28:28+00:00"
   },
   {
    "outlet": "BNO News",
-   "headline": "Malik Beasley pleads guilty in NBA betting scheme, admits fixing his stats",
-   "summary": "Former National Basketball Association (NBA) player Malik Beasley has pleaded guilty in federal court in New York after accepting bribes to manipulate his performance in Milwaukee ",
-   "link": "https://bnonews.com/index.php/2026/12/malik-beasley-pleads-guilty-in-nba-betting-scheme-admits-fixing-his-stats/",
-   "published": "2026-12-10T04:15:49+00:00"
+   "headline": "Former Ecuadorian military pilot arrested on U.S. charges of training Chinese air force pilots",
+   "summary": "A former Ecuadorian military pilot has been arrested in Ecuador at the request of the United States on charges of training Chinese air force pilots without U.S. authorization, acco",
+   "link": "https://bnonews.com/index.php/2026/12/former-ecuadorian-military-pilot-arrested-on-u-s-charges-of-training-chinese-air-force-pilots/",
+   "published": "2026-12-11T04:39:57+00:00"
   },
   {
-   "outlet": "Carbon Brief",
-   "headline": "UN land report: Five key takeaways for climate, food, nature and people",
-   "summary": "Land degradation and desertification pose a “grave and immediate threat” to people and nature, according to a new UN report.… The post UN land report: Five key takeaways for climat",
-   "link": "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people",
-   "published": "2026-12-10T06:00:00+00:00"
-  },
-  {
-   "outlet": "CBC",
-   "headline": "U.K. blames Iran for July cyberattack, charges dual national with spying on Foreign Office staff",
-   "summary": "The U.K. government said Wednesday that Iran likely carried out an international cyberattack in July that disrupted a British company. Separately, a British-Iranian dual national w",
-   "link": "https://www.cbc.ca/news/world/uk-iran-cyberattack-foreign-office-surveillance-9.7453788?cmp=rss",
-   "published": "2026-12-09T12:45:19+00:00"
+   "outlet": "BNO News",
+   "headline": "U.S. Army soldier sentenced for plot to send military secrets to China",
+   "summary": "A former U.S. Army soldier from Oregon has been sentenced to 70 months in federal prison for his role in a scheme to send sensitive military information and equipment to people in ",
+   "link": "https://bnonews.com/index.php/2026/12/u-s-army-soldier-sentenced-for-plot-to-send-military-secrets-to-china/",
+   "published": "2026-12-11T04:55:31+00:00"
   },
   {
    "outlet": "CBC",
-   "headline": "Explosives, street clashes and a security court: Lebanon's high-stakes showdown with Hezbollah",
-   "summary": "Protests have erupted across Beirut after Lebanon's government referred a massive seizure of Hezbollah-linked explosives to the country's highest security court for the first time.",
-   "link": "https://www.cbc.ca/news/world/explosives-street-clashes-and-a-security-court-lebanon-s-high-stakes-showdown-with-hezbollah-9.7453778?cmp=rss",
-   "published": "2026-12-09T15:06:22+00:00"
+   "headline": "Putin vows to capture parts of Donetsk before considering any 'agreements'",
+   "summary": "President Vladimir Putin boasted at a nationally televised news conference Thursday that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making",
+   "link": "https://www.cbc.ca/news/world/putin-yearend-news-conference-ukraine-nato-9.7455493?cmp=rss",
+   "published": "2026-12-10T14:39:47+00:00"
   },
   {
    "outlet": "CBC",
-   "headline": "Some 13,000 Airbus jets may have risk of sudden engine shutdown, investigators warn",
-   "summary": "New Zealand aviation safety investigators found more than 13,000 Airbus aircraft worldwide are installed with switches that, if faulty, could shut down a plane engine without warni",
-   "link": "https://www.cbc.ca/news/world/airbus-jets-engine-shutdown-risk-9.7454040?cmp=rss",
-   "published": "2026-12-09T16:17:54+00:00"
+   "headline": "Judge rejects Luigi Mangione's double jeopardy claims, allowing state murder case to proceed",
+   "summary": "Luigi Mangione can be still be prosecuted on state murder charges in the killing of UnitedHealthcare CEO Brian Thompson after his guilty plea in a parallel federal case, a judge ru",
+   "link": "https://www.cbc.ca/news/world/luigi-mangione-murder-trial-double-jeopardy-claim-9.7455631?cmp=rss",
+   "published": "2026-12-10T15:16:01+00:00"
   },
   {
    "outlet": "CBC",
-   "headline": "Influencer Andrew Tate faces 4 sexual offence charges involving 15-year-old",
-   "summary": "Manosphere influencer Andrew Tate is facing four new charges stemming from alleged sexual offences involving a 15-year-old girl, U.K. officials said Wednesday.",
-   "link": "https://www.cbc.ca/news/entertainment/andrew-tate-charges-15-year-old-9.7454400?cmp=rss",
-   "published": "2026-12-09T19:00:35+00:00"
+   "headline": "Salman Rushdie attacker sentenced to additional 10 years in federal prison",
+   "summary": "The man who stabbed author Salman Rushdie on a lecture stage was sentenced on Thursday to an additional 10 years in federal prison for the attack, which jurors deemed an act of ter",
+   "link": "https://www.cbc.ca/news/world/salman-rushdie-hadi-matar-sentence-federal-prison-9.7456279?cmp=rss",
+   "published": "2026-12-10T20:19:56+00:00"
   },
   {
    "outlet": "CBC",
-   "headline": "Canada's Collin Cameron and Mark Arendz win Para biathlon gold medals",
-   "summary": "Canada opened the 2026-27 Para biathlon World Cup circuit with three medals as Collin Cameron and Mark Arendz skied to gold while Brittany Hudak took silver on Wednesday in Vuokatt",
-   "link": "https://www.cbc.ca/sports/paralympics/cameron-arendz-hudak-canada-para-biathlon-recap-finland-9.7454565?cmp=rss",
-   "published": "2026-12-09T19:03:12+00:00"
+   "headline": "Israeli Prime Minister Benjamin Netanyahu ousted from power by Gadi Eisenkot",
+   "summary": "Former Israeli army chief Gadi Eisenkot ousted Benjamin Netanyahu as prime minister on Thursday, winning parliamentary approval for a fragile minority government that ends the vete",
+   "link": "https://www.cbc.ca/news/world/israel-confidence-vote-netanyahu-eisenkot-9.7454683?cmp=rss",
+   "published": "2026-12-10T20:25:45+00:00"
   },
   {
    "outlet": "CBC",
-   "headline": "U.S. Federal Reserve lifts key interest rate despite Trump's pressure",
-   "summary": "The U.S. Federal Reserve brushed off President Donald Trump's complaints that interest rates are too high and hiked its benchmark rate on Wednesday, while suggesting more rate hike",
-   "link": "https://www.cbc.ca/news/business/federal-reserve-december-trump-9.7454613?cmp=rss",
-   "published": "2026-12-09T19:23:11+00:00"
+   "headline": "'Our entire country is gone': Palestinian father, 4 children survive building collapse",
+   "summary": "Omar Abu Dalfa was sleeping Thursday when a wall collapsed on him and his family in the middle of the night. While Abu Dalfa and his family escaped, others were not as lucky.",
+   "link": "https://www.cbc.ca/news/world/gaza-building-collapses-kills-three-bad-weather-9.7456330?cmp=rss",
+   "published": "2026-12-10T21:12:22+00:00"
   },
   {
    "outlet": "CBC",
-   "headline": "Senior member of Trump administration doesn't anticipate Canada-U.S. trade deal before 2027",
-   "summary": "A key member of the Trump administration said he doesn't expect Canada and the United States to reach a trade deal before the end of the year.",
-   "link": "https://www.cbc.ca/news/world/canada-us-trade-deal-negotiations-progress-marco-rubio-december-2026-9.7454718?cmp=rss",
-   "published": "2026-12-09T20:50:00+00:00"
+   "headline": "Ottawa athlete sets off on transatlantic journey — in a souped-up rowboat",
+   "summary": "On Thursday, Ottawa's Matt Christie and three other rowers dipped their oars into waters near the Canary Islands, off the west coast of Africa. Their final destination: the island ",
+   "link": "https://www.cbc.ca/news/canada/ottawa/ottawa-athlete-sets-off-on-transatlantic-journey-in-a-souped-up-rowboat-9.7456056?cmp=rss",
+   "published": "2026-12-10T21:33:28+00:00"
   },
   {
    "outlet": "CBC",
-   "headline": "What to know for the Women's World Cup draw",
-   "summary": "CBC Sports' daily newsletter breaks down this Friday's Women's World Cup draw in Brazil, including how it works, why it matters, and where Canada caught a break.",
-   "link": "https://www.cbc.ca/sports/soccer/the-buzzer-newsletter-womens-world-cup-draw-preview-9.7454836?cmp=rss",
-   "published": "2026-12-09T21:32:31+00:00"
+   "headline": "FBI hack compromised personal info of at least 100,000 people: lawmaker",
+   "summary": "A hack this fall of the FBI's recruitment portal compromised the personal information of at least 100,000 people, including White House personnel, federal judges and congressional ",
+   "link": "https://www.cbc.ca/news/world/fbi-hack-scope-revealed-9.7456440?cmp=rss",
+   "published": "2026-12-10T21:50:51+00:00"
   },
   {
    "outlet": "CBC",
-   "headline": "Ex-NBA player Malik Beasley pleads guilty in sports betting case",
-   "summary": "Former NBA player Malik Beasley pleaded guilty Wednesday to allegations he altered how he played in certain games to reward sports gamblers and ease his own debts.",
-   "link": "https://www.cbc.ca/sports/basketball/nba/malik-beasley-guilty-plea-sports-gambling-nba-9.7454852?cmp=rss",
-   "published": "2026-12-09T21:36:34+00:00"
+   "headline": "U.S. senators question Pentagon's posture against Canada",
+   "summary": "The Trump administration's ramped-up rhetoric about Canada's military drew sharp criticism on Thursday from both Republican and Democrat senators.",
+   "link": "https://www.cbc.ca/news/world/hegseth-trump-canada-defence-senate-hearing-9.7456266?cmp=rss",
+   "published": "2026-12-10T22:10:00+00:00"
   },
   {
    "outlet": "CBC",
-   "headline": "Trump administration notifies WTO of plans to block Canadian businesses from selling to U.S. government",
-   "summary": "The Trump administration has taken a formal step towards trying to prevent Canadian businesses from selling goods and services to the U.S. government, CBC News has confirmed.",
-   "link": "https://www.cbc.ca/news/politics/trump-block-procurement-canadian-goods-trade-war-9.7454798?cmp=rss",
-   "published": "2026-12-09T21:50:00+00:00"
-  },
-  {
-   "outlet": "CBC",
-   "headline": "Hundreds flee Haiti's Carrefour as police, forces step up push to oust gangs",
-   "summary": "Hundreds of people are fleeing the community of Carrefour on the outskirts of Haiti's capital as local and foreign forces step up their attack against gangs that have long controll",
-   "link": "https://www.cbc.ca/news/world/haiti-carrefour-civilians-flee-carrefour-9.7454786?cmp=rss",
-   "published": "2026-12-09T21:52:04+00:00"
-  },
-  {
-   "outlet": "CBC",
-   "headline": "Governor General criticized for saying war crime allegations against Israel are 'very credible'",
-   "summary": "Gov. Gen. Louise Arbour is facing criticism after saying there are \"very credible\" allegations that Israel has committed war crimes against the people of Gaza.",
-   "link": "https://www.cbc.ca/news/politics/louise-arbour-israel-war-crimes-comments-9.7454780?cmp=rss",
-   "published": "2026-12-09T21:56:44+00:00"
-  },
-  {
-   "outlet": "CBC",
-   "headline": "U.S. confirms FBI Director Kash Patel went to Russia in recent days — but shares little about why",
-   "summary": "FBI Director Kash Patel made an unannounced visit to Russia in recent days for what U.S. Attorney General Todd Blanche described Wednesday as discussions with his law enforcement c",
-   "link": "https://www.cbc.ca/news/world/kash-patel-russia-trip-9.7455024?cmp=rss",
-   "published": "2026-12-09T23:09:54+00:00"
-  },
-  {
-   "outlet": "CBC",
-   "headline": "Anger grows over Universal Harry Potter ad appearing to urge former fans to 'let go' of beef with J.K. Rowling",
-   "summary": "A commercial for the Wizarding World of Harry Potter theme park is at the centre of a growing backlash on social media, where many are voicing anger over what they say is a barely ",
-   "link": "https://www.cbc.ca/news/entertainment/harry-potter-universal-theme-park-ad-9.7454580?cmp=rss",
-   "published": "2026-12-09T23:13:08+00:00"
-  },
-  {
-   "outlet": "CBC",
-   "headline": "Why Tesla and SpaceX couldn’t agree on a merger | About That",
-   "summary": "Negotiations between SpaceX and Tesla were terminated, shelving what would have been the largest corporate merger in history. Andrew Chang breaks down how interconnected the two AI",
-   "link": "https://www.cbc.ca/player/play/9.7455107?cmp=rss",
-   "published": "2026-12-09T23:51:59+00:00"
-  },
-  {
-   "outlet": "CBC",
-   "headline": "Israel's likely coalition government is already facing threats from political rival Netanyahu",
-   "summary": "A proposed Israeli minority government will face a confidence vote in the country's parliament Thursday and is already dealing with threats from outgoing Prime Minister Benjamin Ne",
-   "link": "https://www.cbc.ca/news/world/eisenkot-netanyahu-confidence-vote-analysis-9.7454990?cmp=rss",
-   "published": "2026-12-10T00:38:45+00:00"
-  },
-  {
-   "outlet": "CBC",
-   "headline": "Modi's visit a stunning reversal of Canada-India diplomatic ties",
-   "summary": "When Indian Prime Minister Narendra Modi touches down in Toronto this week, he and Prime Minister Mark Carney will be capping one of the fastest diplomatic turnarounds in recent Ca",
-   "link": "https://www.cbc.ca/news/world/india-modi-visit-canada-diplomatic-renewal-9.7453139?cmp=rss",
-   "published": "2026-12-10T09:00:00+00:00"
+   "headline": "The U.S. presidential race will soon heat up. Here are the early contenders for each party",
+   "summary": "The presidential primaries for 2028 for both U.S. parties are considered wide open. For Republican candidates, there are compelling questions as to how they will navigate Donald Tr",
+   "link": "https://www.cbc.ca/news/world/us-2028-elections-preview-9.7436876?cmp=rss",
+   "published": "2026-12-11T09:00:00+00:00"
   },
   {
    "outlet": "Christian Science Monitor",
-   "headline": "In the shadow of Boko Haram, a Nigerian father finds his sons – a decade later",
-   "summary": "The Nigerian government says the “worst days are over” in its fight with Islamist insurgents. But families are still searching for missing loved ones.",
-   "link": "https://www.csmonitor.com/World/Africa/2026/1209/boko-haram-nigeria-missing-icrc?icid=rss",
-   "published": "2026-12-09T18:46:00+00:00"
+   "headline": "Russia’s aim to return to world hockey triggers backlash",
+   "summary": "Russia prompts an ethical debate over whether countries with hostile relations should be excluded from international sporting competitions or allowed to participate.",
+   "link": "https://www.csmonitor.com/World/Europe/2026/1210/russia-sports-bans-hockey-canada-international?icid=rss",
+   "published": "2026-12-10T15:36:03+00:00"
   },
   {
    "outlet": "Christian Science Monitor",
-   "headline": "Mining is booming in Mongolia. Where does that leave its desert herders?",
-   "summary": "This sweeping country is home to the largest intact grasslands on the planet, and 20 times as many livestock as people. All of this is coming face-to-face with pressures from minin",
-   "link": "https://www.csmonitor.com/World/Asia-South-Central/2026/1209/mongolia-mining-boom-pastoralism?icid=rss",
-   "published": "2026-12-09T19:02:33+00:00"
+   "headline": "Letter from Kyrgyzstan: How young herders are trying to keep pastoralism alive",
+   "summary": "For one week, an international cohort with the Inter-Regional School for Young Pastoralists leaves their flocks to bring pastoralism into the future.",
+   "link": "https://www.csmonitor.com/World/Asia-South-Central/2026/1210/kyrgyzstan-young-pastoralist-herders-summit?icid=rss",
+   "published": "2026-12-10T19:24:37+00:00"
+  },
+  {
+   "outlet": "Christian Science Monitor",
+   "headline": "Pledging ‘healing’ and a new direction, Israel’s Eisenkot replaces Netanyahu",
+   "summary": "With a call for “calm” and “healing,” Gadi Eisenkot takes the reins as Israel’s new prime minister.",
+   "link": "https://www.csmonitor.com/World/Middle-East/2026/1210/eisenkot-israel-netanyahu-government-knesset?icid=rss",
+   "published": "2026-12-10T22:29:21+00:00"
   },
   {
    "outlet": "CNBC",
-   "headline": "Lululemon says it will exit footwear category, reports declining sales",
-   "summary": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
-   "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-   "published": "2026-12-09T12:51:21+00:00"
+   "headline": "Why Gen Z is choosing screen-free gifts this holiday season",
+   "summary": "Nearly 80% of Gen Z consumers say they are drawn to nostalgic, screen-free gifts, according to PwC's Holiday Outlook survey.",
+   "link": "https://www.cnbc.com/2026/12/10/gen-z-screen-free-gifts-holiday.html",
+   "published": "2026-12-10T18:05:25+00:00"
   },
   {
    "outlet": "CNBC",
-   "headline": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
-   "summary": "CNBC's revamped offerings will give users access to on-air and digital reporting as well as AI-powered tools, including stock recommendations and a chatbot.",
-   "link": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
-   "published": "2026-12-09T14:24:02+00:00"
+   "headline": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
+   "summary": "Maserati is planning a new Levante SUV for 2028 and a Quattroporte-inspired crossover for 2030.",
+   "link": "https://www.cnbc.com/2026/12/10/new-maserati-plan-includes-chinese-tie-ups-and-an-island-in-dubai.html",
+   "published": "2026-12-10T20:17:50+00:00"
   },
   {
    "outlet": "CNBC",
-   "headline": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
-   "summary": "Southwest is planning a 70,000-square-foot airport lounge in Denver, which would be the biggest in the Americas.",
-   "link": "https://www.cnbc.com/2026/12/09/southwest-airlines-denver-lounge.html",
-   "published": "2026-12-09T17:22:45+00:00"
+   "headline": "Skydance strikes exclusive partnership with James Cameron’s Lightstorm",
+   "summary": "Under the agreement, Cameron will write and produce film and television and will direct what Skydance called two \"event-scale theatrical tentpoles.\"",
+   "link": "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html",
+   "published": "2026-12-10T20:48:22+00:00"
   },
   {
    "outlet": "CNBC",
-   "headline": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
-   "summary": "PepsiCo is shaking up its U.S. leadership team and reversing plans to integrate the North American supply chains of its food and beverage units.",
-   "link": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
-   "published": "2026-12-09T19:05:14+00:00"
+   "headline": "Michigan auto industry under pressure from China, Southern states",
+   "summary": "Michigan is the home of the \"Motor City,\" but a new report finds the state needs to move faster to counter rising competition from China and Southern states.",
+   "link": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
+   "published": "2026-12-10T21:00:01+00:00"
   },
   {
    "outlet": "CNBC",
-   "headline": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
-   "summary": "If federal restrictions on hemp-based THC products take effect, it could have broad ripple effects for an industry that has grown rapidly.",
-   "link": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
-   "published": "2026-12-09T20:15:16+00:00"
+   "headline": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
+   "summary": "The plan allocates $700 million to two Tennessee plants and $700 million to Nissan’s Canton, Mississippi, assembly plant.",
+   "link": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
+   "published": "2026-12-11T09:00:01+00:00"
   },
   {
-   "outlet": "CNBC",
-   "headline": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
-   "summary": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
-   "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
-   "published": "2026-12-09T22:35:23+00:00"
+   "outlet": "Daily Maverick",
+   "headline": "BANKING ON TECH: AI’s promises and perils are a central theme for banks at global summit",
+   "summary": "The new technology is presenting both a threat to traditional banks and an opportunity for them to use it internally and be more efficient.",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-10-ais-promises-and-perils-are-a-central-theme-for-banks-at-global-summit/",
+   "published": "2026-12-10T20:41:22+00:00"
   },
   {
-   "outlet": "CNBC",
-   "headline": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
-   "summary": "Legislators and auto executives have said the ban is needed for national security and to protect the U.S. market from unfair business practices by China.",
-   "link": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
-   "published": "2026-12-09T23:24:09+00:00"
+   "outlet": "Daily Maverick",
+   "headline": "BLOWN AWAY: Inside a humpback superpod with photographers Chris and Monique Fallows",
+   "summary": "When legendary wildlife photographers Chris and Monique Fallows came across a superpod of 304 humpback whales off the West Coast, the visual result was bound to be spectacular.",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-10-inside-a-humpback-superpod-with-photographers-chris-and-monique-fallows/",
+   "published": "2026-12-10T20:51:05+00:00"
+  },
+  {
+   "outlet": "Daily Maverick",
+   "headline": "After The Bell: Roadblocks, retail and fading greetings — the 12 signs of Christmas in Johannesburg",
+   "summary": "A festive Johannesburg reflection on roadblocks, subdued spending, AI-driven shopping, disappearing Christmas cards and the enduring value of human connection.",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-10-roadblocks-retail-and-fading-greetings-the-12-signs-of-christmas-in-johannesburg/",
+   "published": "2026-12-10T20:53:15+00:00"
+  },
+  {
+   "outlet": "Daily Maverick",
+   "headline": "FUNDING CRISIS: Treasury tells NSFAS to live within its budget as it faces R20bn hole",
+   "summary": "NSFAS owes universities and TVET colleges R20.1bn. Treasury says the shortfall must be met from within the education budget.",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-10-treasury-tells-nsfas-to-live-within-its-budget-as-it-faces-r20bn-hole/",
+   "published": "2026-12-10T21:33:08+00:00"
+  },
+  {
+   "outlet": "Daily Maverick",
+   "headline": "CHARL KINNEAR MURDER: ‘You are withholding’ — judge rebukes top Ipid investigator in Modack trial",
+   "summary": "A senior Ipid investigator faced fierce judicial scrutiny over prison intelligence linking the 28s gang to Charl Kinnear’s murder, as the evidential phase of Nafiz Modack’s trial c",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-10-you-are-withholding-judge-rebukes-top-ipid-investigator-in-modack-trial/",
+   "published": "2026-12-10T22:02:35+00:00"
+  },
+  {
+   "outlet": "Daily Maverick",
+   "headline": "CHASING HOME GLORY: Fierce battle for batting spots gives Proteas welcome headache ahead of 2027 World Cup",
+   "summary": "With less than a year left before the 2027 Cricket World Cup is jointly hosted by South Africa, Zimbabwe and Namibia, competition for places in the final Proteas team is fierce.",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-10-fierce-battle-for-batting-spots-gives-proteas-welcome-headache-ahead-of-2027-world-cup/",
+   "published": "2026-12-10T22:20:19+00:00"
+  },
+  {
+   "outlet": "Daily Maverick",
+   "headline": "UNCOOPERATIVE GOVERNANCE: Guess who’s back? City manager returns from suspension with R8m in pay",
+   "summary": "After more than three years on suspension, during which she was paid R8m in salary, Nelson Mandela Bay city manager Noxolo Nqwazi has returned to office while charges of contraveni",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-10-guess-whos-back-city-manager-returns-from-suspension-with-r8m-in-pay/",
+   "published": "2026-12-10T22:39:30+00:00"
+  },
+  {
+   "outlet": "Daily Maverick",
+   "headline": "Knesset vote: Israel’s Benjamin Netanyahu ousted by ex-army chief Gadi Eisenkot",
+   "summary": "Benjamin Netanyahu’s long political dominance is over after Israel’s parliament narrowly approved Gadi Eisenkot’s broad but brittle minority coalition, setting the stage for fierce",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-11-israels-benjamin-netanyahu-ousted-by-ex-army-chief-gadi-eisenkot/",
+   "published": "2026-12-11T00:17:44+00:00"
+  },
+  {
+   "outlet": "Daily Maverick",
+   "headline": "RIGHTS OF NATURE TRIBUNAL: Antarctica on trial — what Cape Town’s ‘ecocide’ finding could mean for polar governance",
+   "summary": "An international ‘rights of nature’ tribunal sitting in Cape Town, led by lawyers and activists who won the titanic fight against Shell’s seismic surveys in the Constitutional Cour",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-11-antarctica-on-trial-what-cape-towns-ecocide-finding-could-mean-for-polar-governance/",
+   "published": "2026-12-11T00:46:32+00:00"
+  },
+  {
+   "outlet": "Daily Maverick",
+   "headline": "MAJORITY RULING: ‘Brutal and genocidal’ — high court upholds UCT’s Gaza resolutions in split decision",
+   "summary": "In a 2-1 ruling, the Western Cape Division of the High Court has dismissed Professor Adam Mendelsohn’s bid to overturn the University of Cape Town’s so-called ‘Gaza resolutions’. T",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-11-brutal-and-genocidal-high-court-upholds-ucts-gaza-resolutions-in-split-decision/",
+   "published": "2026-12-11T01:09:29+00:00"
+  },
+  {
+   "outlet": "Daily Maverick",
+   "headline": "Trump congratulates Israel’s new PM Eisenkot",
+   "summary": "Dec 10 (Reuters) - US President Donald Trump congratulated new Israeli Prime Minister Gadi Eisenkot in a call on Thursday after the former Israeli army chief won parliamentary appr",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-11-trump-congratulates-israels-new-pm-eisenkot/",
+   "published": "2026-12-11T04:56:58+00:00"
+  },
+  {
+   "outlet": "Daily Maverick",
+   "headline": "Congo’s Ebola cases exceed 13,000 as insecurity hampers the response",
+   "summary": "DAKAR, Dec 10 (Reuters) - The number of confirmed Ebola cases in Democratic Republic of Congo now exceeds 13,000, government data showed on Thursday, as attacks on health facilitie",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-11-congos-ebola-cases-exceed-13000-as-insecurity-hampers-the-response/",
+   "published": "2026-12-11T04:59:02+00:00"
+  },
+  {
+   "outlet": "Daily Maverick",
+   "headline": "Rio de Janeiro lawmakers approve tourist fee",
+   "summary": "RIO DE JANEIRO, Dec 10 (Reuters) - Rio de Janeiro’s lawmakers on Thursday approved a bill that creates a fee of as much as 20 reais ($3.49) per night to be paid by each tourist vis",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-11-rio-de-janeiro-lawmakers-approve-tourist-fee/",
+   "published": "2026-12-11T05:00:46+00:00"
+  },
+  {
+   "outlet": "Daily Maverick",
+   "headline": "Paraguay races to restore services after storm leaves thousands without power",
+   "summary": "ASUNCION, Dec 10 (Reuters) - Large swathes of Paraguay remained without electricity and internet connectivity on Thursday, as recovery efforts continued after heavy storms and wind",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-11-paraguay-races-to-restore-services-after-storm-leaves-thousands-without-power/",
+   "published": "2026-12-11T05:02:10+00:00"
+  },
+  {
+   "outlet": "Daily Maverick",
+   "headline": "WHAT WE’RE WATCHING: Wicker – A rare adult filmic folktale that weaves romance and raunch",
+   "summary": "Move over Wuthering Heights. It turns out the most passionate, and affecting, period romance of the year is Wicker, a filmic folktale starring Olivia Colman and Alexander Skarsgård",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-11-wicker-a-rare-adult-filmic-folktale-that-weaves-romance-and-raunch/",
+   "published": "2026-12-11T05:30:00+00:00"
+  },
+  {
+   "outlet": "Daily Maverick",
+   "headline": "HOSTILE TERRITORY: French fixtures will test South Africa’s Champions Cup ambitions",
+   "summary": "The Bulls and Stormers have an opportunity to upset the odds and make a statement in Europe.",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-11-french-fixtures-will-test-south-africas-champions-cup-ambitions/",
+   "published": "2026-12-11T09:09:37+00:00"
+  },
+  {
+   "outlet": "Daily Maverick",
+   "headline": "Russian strikes kill six in Ukraine, hit a Kyiv bridge",
+   "summary": "Russian drone and missile strikes killed six people near Ukraine’s Kyiv, in the city of Dnipro in the southeast and in the northeast Sumy region, officials said, and Russia hit a b",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-11-russian-strikes-kill-six-in-ukraine-hit-a-kyiv-bridge/",
+   "published": "2026-12-11T09:25:04+00:00"
+  },
+  {
+   "outlet": "Daily Maverick",
+   "headline": "Finland’s ICEYE accelerates push for European alternative to Musk’s SpaceX",
+   "summary": "Finnish satellite imagery company ICEYE is accelerating efforts to develop a European alternative to Elon Musk’s SpaceX, with plans to begin testing a new communications system nex",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-11-finlands-iceye-accelerates-push-for-european-alternative-to-musks-spacex/",
+   "published": "2026-12-11T09:33:04+00:00"
+  },
+  {
+   "outlet": "Daily Maverick",
+   "headline": "India deploys drones, elephants and special forces in the hunt for an escaped tiger",
+   "summary": "India has deployed drones, elephants and special forces to hunt down a tiger that escaped from a rescue centre near one of its largest cities, also cordoning off parts of the urban",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-11-india-deploys-drones-elephants-and-special-forces-in-the-hunt-for-an-escaped-tiger/",
+   "published": "2026-12-11T09:42:10+00:00"
+  },
+  {
+   "outlet": "Daily Maverick",
+   "headline": "CULTURE CAPITAL: A taste of festive cheer inspires in Lublin",
+   "summary": "The Polish city of Lublin has been named European Capital of Culture for 2029. The culinary options are among many good reasons to visit.",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-11-a-taste-of-festive-cheer-inspires-in-lublin/",
+   "published": "2026-12-11T09:45:00+00:00"
+  },
+  {
+   "outlet": "Daily Maverick",
+   "headline": "A COUNTRY CHRISTMAS: A festive menu with a taste of the Karoo and beyond",
+   "summary": "Here’s the first of three weekly menus for you to consider when planning your Christmas lunch or dinner this year. It’s a South African country take on the old traditions – brandie",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-11-biltong-blue-cheese-pate-salt-beef-and-a-christmassy-tipsy-tart/",
+   "published": "2026-12-11T09:50:00+00:00"
+  },
+  {
+   "outlet": "Daily Maverick",
+   "headline": "CD Projekt RED unveils Witcher 4 trailer with Lady Gaga",
+   "summary": "CD Projekt RED CDR revealed Lady Gaga had joined the cast of “The Witcher 4” as it unveiled a new cinematic trailer for the highly anticipated title at The Game Awards in Los Angel",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-11-cd-projekt-red-unveils-witcher-4-trailer-with-lady-gaga/",
+   "published": "2026-12-11T10:10:03+00:00"
+  },
+  {
+   "outlet": "Daily Maverick",
+   "headline": "NEXT-WAVE SPLASH: Record week for SA’s interprovincial schools water polo tournament",
+   "summary": "In ‘the biggest IPT yet’, more than 1,900 boys and girls from under-13 to under-19, played in the Schools Water Polo South Africa Inter-Provincial Tournament in Cape Town in Decemb",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-11-record-week-for-sas-interprovincial-schools-water-polo-tournament/",
+   "published": "2026-12-11T10:27:18+00:00"
+  },
+  {
+   "outlet": "Daily Maverick",
+   "headline": "Food Justice: Students sip nectar of success with Sluk, fighting waste and empowering women",
+   "summary": "Six UCT students have won the university’s Genesis Award for their small business, Sluk. The start-up addresses the challenges of unemployment and food waste, employing women in ea",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-11-students-sip-nectar-of-success-with-sluk-fighting-waste-and-empowering-women/",
+   "published": "2026-12-11T10:55:46+00:00"
+  },
+  {
+   "outlet": "Daily Maverick",
+   "headline": "THE INTERVIEW: Oscar hopefuls Jason Jacobs and Devon Delmar on crafting local, human-made films",
+   "summary": "A cultural festival being hosted in Kharkams is yet another expression of the award-winning filmmakers’ desire to share ideas and stories that help with the process of sloughing of",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-11-oscar-hopefuls-jason-jacobs-and-devon-delmar-on-crafting-local-human-made-films/",
+   "published": "2026-12-11T11:30:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "Women's football: Study finds 1 in 5 players unpaid for country",
+   "summary": "As FIFA gears up for the draw for next year's Women's World Cup, a survey shows that the vast majority of players remain unhappy about their pay and conditions, particularly at int",
+   "link": "https://www.dw.com/en/women-s-football-study-finds-1-in-5-players-unpaid-for-country/a-80188745?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-10T12:23:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "Guggenheim Abu Dhabi set to open after two decades in the making",
+   "summary": "Announced 20 years ago, the long-delayed museum designed by Frank Gehry finally opens. It is part of the Emirates' push to change its conservative image.",
+   "link": "https://www.dw.com/en/guggenheim-abu-dhabi-set-to-open-after-two-decades-in-the-making/a-80178826?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-10T13:41:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "Can India's rare earth industry challenge China's dominance?",
+   "summary": "India has the mineral resources but lacks China's processing capacity. New Delhi is looking abroad to form partnerships while developing rare earths at home.",
+   "link": "https://www.dw.com/en/can-india-s-rare-earth-industry-challenge-china-s-dominance/a-80191198?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-10T14:10:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "Far-right AfD moves to cancel regional broadcaster contract",
+   "summary": "The motion to withdraw from MDR comes days after the AfD's Ulrich Siegmund was elected premier of Saxony-Anhalt. The far-right party has accused German public broadcasting of being",
+   "link": "https://www.dw.com/en/far-right-afd-moves-to-cancel-regional-broadcaster-contract/a-80192804?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-10T14:33:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "Jewish voices sound alarm as far-right AfD takes power in German state",
+   "summary": "Jews in Germany have reacted to the Alternative for Germany's rise to power in Saxony-Anhalt with mounting concern, dwindling confidence and cynicism.",
+   "link": "https://www.dw.com/en/jewish-voices-sound-alarm-as-far-right-afd-takes-power-in-german-state/a-80191629?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-10T15:11:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "El Niño has hit hard, and it's not over yet",
+   "summary": "As El Niño persists, its impacts multiply. Some of the latest include flooding in California and shrinking rivers in the Amazon.",
+   "link": "https://www.dw.com/en/el-niño-has-hit-hard-and-it-s-not-over-yet/a-80191976?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-10T15:42:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "UK bans visas for Eritrean nationals over refused migrant returns",
+   "summary": "It marks the first time Britain has imposed a visitor visa ban on nationals of an entire country over a lack of cooperation on deportations.",
+   "link": "https://www.dw.com/en/uk-bans-visas-for-eritrean-nationals-over-refused-migrant-returns/a-80190653?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-10T15:46:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "Why India and Bangladesh walked away from Ganges water sharing pact",
+   "summary": "India and Bangladesh's landmark water-sharing treaty is set to expire on December 12 with little chance of an extension and no renewal in sight. DW analyzes what went wrong and wha",
+   "link": "https://www.dw.com/en/why-india-and-bangladesh-walked-away-from-ganges-water-sharing-pact/a-80191115?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-10T19:13:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "Gadi Eisenkot: A former IDF general and Israel's new prime minister",
+   "summary": "Gadi Eisenkot has been sworn in as Israel's new prime minister. A former military chief who lost a son in the Gaza conflict, he may not be a radical departure from Benjamin Netanya",
+   "link": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-new-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-10T21:01:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "Gadi Eisenkot becomes Israel's new prime minister, ousting Netanyahu",
+   "summary": "Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister of Israel after lawmakers voted in favor of his minority coalition government.",
+   "link": "https://www.dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-10T23:28:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "'American Pie' singer-songwriter Don McLean dies at 81",
+   "summary": "A plane crash that killed three rock 'n' roll stars inspired a song that generations would sing together. Don McLean, who turned that loss into the nearly nine-minute hit \"American",
+   "link": "https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-11T00:44:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "Ursula von der Leyen rules out third term as EU chief",
+   "summary": "Von der Leyen did not say what she plans to do when her current term ends in 2029, but stressed that she wanted to spend more time with family.",
+   "link": "https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-11T04:01:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "US lawmakers blast Nvidia as it outlines new chip controls",
+   "summary": "US tech giant Nvidia says it plans to keep ownership of some AI systems it supplies abroad so it can track who uses them. US lawmakers still want to know how its advanced chips rea",
+   "link": "https://www.dw.com/en/us-lawmakers-blast-nvidia-as-it-outlines-new-chip-controls/a-80196000?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-11T04:43:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "India news: New H-1B visa salary requirements could hit Indian workers",
+   "summary": "The Trump administration is raising minimum wage thresholds for H-1B and other employment-based visas. Indians accounted for nearly 70% of approved H-1B petitions last year. DW has",
+   "link": "https://www.dw.com/en/india-news-new-h-1b-visa-salary-requirements-could-hit-indian-workers/live-80196014?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-11T05:24:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "Can humans have babies on Mars? Why science isn't ready yet",
+   "summary": "Elon Musk wants a million people on Mars, and a permanent civilization there would need children born on the planet. Biologist Scott Solomon explains why no one knows yet what Mars",
+   "link": "https://www.dw.com/en/can-humans-have-babies-on-mars-why-science-isn-t-ready-yet/a-80169534?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-11T06:57:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "India searches for escaped tiger with drones, elephants and commandos",
+   "summary": "A tiger that escaped from an Indian rescue center has continued to evade some 300 people searching for it. Special forces are using sniffer dogs, two elephants, live bait and the u",
+   "link": "https://www.dw.com/en/india-searches-for-escaped-tiger-with-drones-elephants-and-commandos/a-80196544?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-11T07:54:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "Germany news: CDU votes to expel Mohring over AfD government role",
+   "summary": "Mike Mohring, a former state leader from Friedrich Merz's CDU party, has taken a job in Saxony-Anhalt's new AfD government. Now the party board has voted to kick him out. DW has mo",
+   "link": "https://www.dw.com/en/germany-news-cdu-votes-to-expel-mohring-over-afd-government-role/live-80196796?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-11T09:18:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "Punch the monkey, dies at Japan's Ichikawa zoo",
+   "summary": "Zoo authorities reported a deterioration in Punch's condition this week and confirmed his death on Friday. The abandoned macaque became an internet sensation after posts showing hi",
+   "link": "https://www.dw.com/en/punch-the-monkey-dies-at-japan-s-ichikawa-zoo/a-80197679?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-11T09:23:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "Significant surge in migration thorough Canary Islands: Frontex",
+   "summary": "Irregular border crossing attempts along the Atlantic migration route to Spain's Canary Islands have increased by 73% compared with last year, despite an overall decline across the",
+   "link": "https://www.dw.com/en/significant-surge-in-migration-thorough-canary-islands-frontex/a-80197102?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-11T09:41:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "What is a US government shutdown?",
+   "summary": "The US government is close to another shutdown as lawmakers in Congress struggle to agree on a stopgap federal funding deal. Who is impacted when the government can't pay its bills",
+   "link": "https://www.dw.com/en/what-is-a-us-government-shutdown/a-71119963?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-11T10:09:00+00:00"
+  },
+  {
+   "outlet": "DW News",
+   "headline": "Immigration systems breach exposes high-profile travel documents",
+   "summary": "A security researcher claims to have breached immigration systems in Nigeria and five other countries, gaining access to the travel records of millions of people, including world l",
+   "link": "https://www.dw.com/en/immigration-systems-breach-exposes-high-profile-travel-documents/a-80198354?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-12-11T10:33:00+00:00"
+  },
+  {
+   "outlet": "FactCheck.org",
+   "headline": "Medicaid Work Requirements Are Coming Soon. Here’s What to Know",
+   "summary": "Starting in 2027, millions of Medicaid enrollees will need to meet new work requirements. Here’s a quick guide to the new requirements, whom they affect and when they take effect. ",
+   "link": "https://www.factcheck.org/2026/12/medicaid-work-requirements-are-coming-soon-heres-what-to-know/",
+   "published": "2026-12-10T16:49:00+00:00"
   }
  ]
 }
