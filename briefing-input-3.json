@@ -1,5 +1,5 @@
 {
- "built": "2026-12-11T12:00:41.714906+00:00",
+ "built": "2026-12-12T11:02:15.567782+00:00",
  "window_hours": 24,
  "part": "briefing-input-3.json",
  "all_parts": [
@@ -8,19 +8,15 @@
   "briefing-input-3.json"
  ],
  "outlets_here": [
-  "The Conversation",
-  "The Diplomat",
-  "The Dispatch",
   "The Guardian",
   "The Intercept",
   "The Jerusalem Post",
   "The Moscow Times"
  ],
- "story_count": 88,
+ "story_count": 53,
  "feeds_with_problems": [
   "https://san.com/feed/: no items (page began: <!doctype html> <html lang=\"en\"> <head> \t<meta charset=\"utf-8\"> \t<meta name=\"vie)",
   "https://www.positive.news/feed/: HTTP 403",
-  "https://www.factcheck.org/feed/: HTTP 403",
   "https://www.thestar.com.my/rss/News/World: HTTP 404",
   "https://kyivindependent.com/feed/: HTTP 404",
   "https://www.timesofisrael.com/feed/: HTTP 403",
@@ -28,620 +24,375 @@
  ],
  "stories": [
   {
-   "outlet": "The Conversation",
-   "headline": "Why ‘I voted’ stickers cover a Minneapolis memorial",
-   "summary": "Living through Operation Metro Surge changed how some Minnesotans understood government, their own power and the 2026 midterms.",
-   "link": "https://theconversation.com/why-i-voted-stickers-cover-a-minneapolis-memorial-298840",
-   "published": "2026-12-10T13:14:29+00:00"
-  },
-  {
-   "outlet": "The Conversation",
-   "headline": "Save energy – and money – this winter with these simple, inexpensive tips",
-   "summary": "Even without an energy audit, there’s plenty you can do at little to no cost that will provide significant savings and improvements in comfort.",
-   "link": "https://theconversation.com/save-energy-and-money-this-winter-with-these-simple-inexpensive-tips-297455",
-   "published": "2026-12-10T13:14:45+00:00"
-  },
-  {
-   "outlet": "The Conversation",
-   "headline": "El Niño’s heavy, wet snow can trigger dangerous avalanches – a snow scientist explains why, with safety tips for skiers",
-   "summary": "A slab and a weak layer inside the snowpack can create the conditions for an avalanche. The risk rises on backcountry slopes.",
-   "link": "https://theconversation.com/el-ninos-heavy-wet-snow-can-trigger-dangerous-avalanches-a-snow-scientist-explains-why-with-safety-tips-for-skiers-272854",
-   "published": "2026-12-10T13:15:10+00:00"
-  },
-  {
-   "outlet": "The Conversation",
-   "headline": "Ukraine’s 5 defense options to counter Russia’s brutal air campaign as winter looms",
-   "summary": "Ukraine can’t defend against every missile attack from a militarily stronger Russian opponent, but it can significantly mitigate Moscow’s onslaught.",
-   "link": "https://theconversation.com/ukraines-5-defense-options-to-counter-russias-brutal-air-campaign-as-winter-looms-298215",
-   "published": "2026-12-10T13:15:38+00:00"
-  },
-  {
-   "outlet": "The Conversation",
-   "headline": "Childhood obesity threatens the long-term health of younger generations – and it’s on the rise around the world",
-   "summary": "Childhood obesity is on the rise around the world.",
-   "link": "https://theconversation.com/childhood-obesity-threatens-the-long-term-health-of-younger-generations-and-its-on-the-rise-around-the-world-295231",
-   "published": "2026-12-10T13:15:52+00:00"
-  },
-  {
-   "outlet": "The Conversation",
-   "headline": "How 2 medieval mothers-turned-mystics transformed Christmas with their visions of the Nativity",
-   "summary": "Medieval women’s intense visions of Jesus’ birth in Bethlehem have shaped how Christians picture the Nativity hundreds of years later.",
-   "link": "https://theconversation.com/how-2-medieval-mothers-turned-mystics-transformed-christmas-with-their-visions-of-the-nativity-297101",
-   "published": "2026-12-10T13:16:10+00:00"
-  },
-  {
-   "outlet": "The Conversation",
-   "headline": "Supreme Court considers the AR-15 ban and the purposes of the 2nd Amendment – what do the oral arguments tell us?",
-   "summary": "For the first time the high court is addressing the question of more powerful military-style weapons and the right of an armed population to resist government oppression.",
-   "link": "https://theconversation.com/supreme-court-considers-the-ar-15-ban-and-the-purposes-of-the-2nd-amendment-what-do-the-oral-arguments-tell-us-298186",
-   "published": "2026-12-10T13:16:59+00:00"
-  },
-  {
-   "outlet": "The Conversation",
-   "headline": "Pikas could disappear from Rocky Mountain National Park this century",
-   "summary": "American pikas are predicted to disappear from some regions due to climate change effects. But the species may weather these effects in other regions.",
-   "link": "https://theconversation.com/pikas-could-disappear-from-rocky-mountain-national-park-this-century-271190",
-   "published": "2026-12-10T13:33:18+00:00"
-  },
-  {
-   "outlet": "The Conversation",
-   "headline": "The African humanist tradition undergirding Nobel Peace laureate Navi Pillay’s career in justice",
-   "summary": "The Nobel committee gave the longtime jurist her award at its ceremony on Dec.10, 2026.",
-   "link": "https://theconversation.com/the-african-humanist-tradition-undergirding-nobel-peace-laureate-navi-pillays-career-in-justice-295818",
-   "published": "2026-12-11T11:42:52+00:00"
-  },
-  {
-   "outlet": "The Diplomat",
-   "headline": "North Korea Fires Ballistic Missiles a Week After Kim’s China Trip",
-   "summary": "North Korea launched short-range ballistic missiles on December 9 and 10, days after Kim Jong Un held a summit meeting with Xi Jinping.",
-   "link": "https://thediplomat.com/2026/12/north-korea-fires-ballistic-missiles-a-week-after-kims-china-trip/",
-   "published": "2026-12-10T13:16:00+00:00"
-  },
-  {
-   "outlet": "The Diplomat",
-   "headline": "Can the US Reassure Japan and South Korea About Its Nuclear Umbrella?",
-   "summary": "In Tokyo, a senior U.S. official pointed to new military capabilities and arms control as ways to reassure allies, as a planned nuclear cruise missile raises questions about Japan’",
-   "link": "https://thediplomat.com/2026/12/can-the-us-reassure-japan-and-south-korea-about-its-nuclear-umbrella/",
-   "published": "2026-12-10T13:46:00+00:00"
-  },
-  {
-   "outlet": "The Diplomat",
-   "headline": "China’s ‘Ethnic Unity’ Law Is Uniting the Very Groups It Wants to Suppress",
-   "summary": "The new law has accentuated the efforts of Tibetans, Uyghurs, Mongolians, Hong Kongers, Chinese democracy activists, and Taiwanese to find common ground.",
-   "link": "https://thediplomat.com/2026/12/chinas-ethnic-unity-law-is-uniting-the-very-groups-it-wants-to-suppress/",
-   "published": "2026-12-10T14:02:00+00:00"
-  },
-  {
-   "outlet": "The Diplomat",
-   "headline": "The Maldives’ Environmental Credibility Gap",
-   "summary": "For all its lofty rhetoric and ambitious commitments, what the Maldives practices at home stands starkly at odds with what it preaches abroad.",
-   "link": "https://thediplomat.com/2026/12/the-maldives-environmental-credibility-gap/",
-   "published": "2026-12-10T14:08:00+00:00"
-  },
-  {
-   "outlet": "The Diplomat",
-   "headline": "Hong Kongers Risk Falling Victim to the US Deportation Drive",
-   "summary": "We can’t always help Hong Kongers in Hong Kong. Now is the time to help them here.",
-   "link": "https://thediplomat.com/2026/12/hong-kongers-risk-falling-victim-to-the-us-deportation-drive/",
-   "published": "2026-12-10T14:34:00+00:00"
-  },
-  {
-   "outlet": "The Diplomat",
-   "headline": "Is Bangladesh’s India Policy Shifting?",
-   "summary": "Nine months into its tenure, the BNP government appears to be taking a harder line toward both the AL and India.",
-   "link": "https://thediplomat.com/2026/12/is-bangladeshs-india-policy-shifting/",
-   "published": "2026-12-10T15:29:00+00:00"
-  },
-  {
-   "outlet": "The Diplomat",
-   "headline": "Why December is a Critical Month for India-Bangladesh Ties",
-   "summary": "The 1996 Ganges Water Treaty expires on December 12. Besides, Hasina has pledged to return home this month.",
-   "link": "https://thediplomat.com/2026/12/why-december-is-a-critical-month-for-india-bangladesh-ties/",
-   "published": "2026-12-10T16:04:00+00:00"
-  },
-  {
-   "outlet": "The Diplomat",
-   "headline": "What Can Kazakhstan and Uzbekistan Expect From the G20?",
-   "summary": "The U.S. priorities within the context of the G20 fit cleanly into those of the Central Asian leaders.",
-   "link": "https://thediplomat.com/2026/12/what-can-kazakhstan-and-uzbekistan-expect-from-the-g20/",
-   "published": "2026-12-10T16:26:00+00:00"
-  },
-  {
-   "outlet": "The Diplomat",
-   "headline": "What Makes a Genocide? A Survivor and Legal Experts Discuss the ICJ Rohingya Verdict",
-   "summary": "Matthew Smith, Penny Green, and Rohingya journalist Rohim Ullah join the podcast to discuss the decades of persecution and field evidence behind the landmark case.",
-   "link": "https://thediplomat.com/2026/12/what-makes-a-genocide-a-survivor-and-legal-experts-discuss-the-icj-rohingya-verdict/",
-   "published": "2026-12-10T18:37:00+00:00"
-  },
-  {
-   "outlet": "The Diplomat",
-   "headline": "Downstream and Depleted: How China is Siphoning the Kazakh Steppe",
-   "summary": "Beijing's overextraction of its cross-border rivers is creating water stress and diplomatic strain.",
-   "link": "https://thediplomat.com/2026/12/downstream-and-depleted-how-china-is-siphoning-the-kazakh-steppe/",
-   "published": "2026-12-10T19:17:00+00:00"
-  },
-  {
-   "outlet": "The Diplomat",
-   "headline": "Why Was the Philippines Left Out of Washington’s Latest Tariff Offensive?",
-   "summary": "The Philippines’ exclusion highlights the friction between Trump’s protectionism and Washington’s efforts to maintain strategic partnerships in the region.",
-   "link": "https://thediplomat.com/2026/12/why-was-the-philippines-left-out-of-washingtons-latest-tariff-offensive/",
-   "published": "2026-12-11T00:04:00+00:00"
-  },
-  {
-   "outlet": "The Diplomat",
-   "headline": "Opium Poppy Cultivation in Myanmar Surges to 21-Year High, UN Says",
-   "summary": "The UNODC again highlighted the impact of the 2021 coup, which has inflamed Myanmar’s conflicts and pushed increasing numbers of farmers into the opiate economy.",
-   "link": "https://thediplomat.com/2026/12/opium-poppy-cultivation-in-myanmar-surges-to-21-year-high-un-says/",
-   "published": "2026-12-11T01:57:00+00:00"
-  },
-  {
-   "outlet": "The Diplomat",
-   "headline": "Papuan Protesters Call For Indonesian Troop Withdrawal After Deadly Riots",
-   "summary": "At least 62 people were killed and more than 11,000 displaced when violence erupted last week across the eastern region.",
-   "link": "https://thediplomat.com/2026/12/papuan-protesters-call-for-indonesian-troop-withdrawal-after-deadly-riots/",
-   "published": "2026-12-11T04:03:00+00:00"
-  },
-  {
-   "outlet": "The Dispatch",
-   "headline": "Why I’m Moving My Newsletter to The Dispatch",
-   "summary": "And on being sane in crazy times.",
-   "link": "https://thedispatch.com/article/why-im-moving-my-newsletter-to-the-dispatch/",
-   "published": "2026-12-10T16:51:55+00:00"
-  },
-  {
-   "outlet": "The Dispatch",
-   "headline": "Congress Will Tackle Tariffs Next Year. The Only Question Is How.",
-   "summary": "How the incoming Democratic majority might scale back Donald Trump’s trade war.",
-   "link": "https://thedispatch.com/newsletter/dispatch-markets/congress-tariff-reform-options/",
-   "published": "2026-12-10T21:01:11+00:00"
-  },
-  {
-   "outlet": "The Dispatch",
-   "headline": "Repeal the Pardon Power",
-   "summary": "If not now, when?",
-   "link": "https://thedispatch.com/newsletter/boilingfrogs/repeal-presidential-pardon-power-corruption/",
-   "published": "2026-12-10T23:01:14+00:00"
-  },
-  {
-   "outlet": "The Dispatch",
-   "headline": "A Slave to Marx",
-   "summary": "Trump is not trying to midwife the demise of late-stage capitalism, but it’s hard to escape the notion he’s in thrall to the father of communism.",
-   "link": "https://thedispatch.com/article/trump-marxism-mercantilism-socialism-policy/",
-   "published": "2026-12-11T06:01:00+00:00"
-  },
-  {
-   "outlet": "The Dispatch",
-   "headline": "Nvidia Lawyer Reveals the China Chip Deal",
-   "summary": "Plus: Distinctions between ‘public’ and ‘private.’",
-   "link": "https://thedispatch.com/podcast/dispatch-podcast/nvidia-lawyer-reveals-the-china-chip-deal/",
-   "published": "2026-12-11T08:00:00+00:00"
-  },
-  {
-   "outlet": "The Dispatch",
-   "headline": "Is Havana Syndrome Real?",
-   "summary": "Plus: the Senate votes today on a stopgap to avert a shutdown, Netanyahu’s tenure ends as Gadi Eisenkot is sworn in, and a tiny Christmas tree.",
-   "link": "https://thedispatch.com/newsletter/morning/is-havana-syndrome-real/",
-   "published": "2026-12-11T11:44:42+00:00"
-  },
-  {
    "outlet": "The Guardian",
-   "headline": "Comedy wildlife photography awards 2026 – in pictures",
-   "summary": "A caiman wearing a wig, two brown bears laughing and a leopard doing a handstand feature in the selection of finalists and category winners from this year’s Nikon Comedy Wildlife a",
-   "link": "https://www.theguardian.com/artanddesign/gallery/2026/oct/03/comedy-wildlife-photography-awards-2026-in-pictures",
-   "published": "2026-12-10T12:51:19+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "The future of weed killing features AI, lasers and maybe a huge reduction in pesticides",
-   "summary": "Plants are simply not expecting to be laser-blasted, researchers say, one of many reasons the latest tools can sharply cut toxic chemicals and costs for farmers Rutgers University ",
-   "link": "https://www.theguardian.com/environment/2026/dec/10/ai-lasers-robots-weed-killing-pesticides",
-   "published": "2026-12-10T13:00:28+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Trump administration suspends funding to California coastal commission amid SpaceX dispute",
-   "summary": "The federal government has clashed with the agency, accusing them of obstructing offshore oil drilling and SpaceX development along the state’s coast The Trump administration suspe",
-   "link": "https://www.theguardian.com/us-news/2026/dec/10/trump-california-coastal-commission-funding",
-   "published": "2026-12-10T13:30:28+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Protests, bushfires and the Dolly Parton festival: Guardian Australia’s best photos of 2026",
-   "summary": "Twelve months of incredible photography, including portraits, landscapes and breaking news, hand-picked by the picture editors of Guardian Australia Continue reading...",
-   "link": "https://www.theguardian.com/australia-news/gallery/2026/dec/11/protests-bushfires-and-the-dolly-parton-festival-guardian-australias-best-photos-of-2026",
-   "published": "2026-12-10T14:00:30+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "This nut could survive anything. Why are its crops coming up empty in California?",
-   "summary": "For decades, pistachios seemed particularly well suited to the US state. Now growers are confronting an agricultural puzzle with no easy answers “Blank, blank, blank, blank, blank.",
-   "link": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/09/pistachio-trees-struggling-california",
-   "published": "2026-12-10T15:00:31+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "AfD’s Ulrich Siegmund joins Germany’s 16 state leaders at meeting led by Merz",
-   "summary": "Other premiers at odds over how to interact with the new far-right leader of Saxony-Anhalt at gathering in Berlin The newly elected state leader of Saxony-Anhalt, the first far-rig",
-   "link": "https://www.theguardian.com/world/2026/dec/10/afd-ulrich-siegmund-germany-state-leaders-meeting-merz",
-   "published": "2026-12-10T17:22:57+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Home Office bans all Eritreans from visiting UK in unprecedented move",
-   "summary": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers Tell us: are you affected by UK’s ban on entries from Eritrea? All Eritreans h",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
-   "published": "2026-12-10T17:42:51+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "France to spend €100bn on nuclear power as EDF gives projects green light",
-   "summary": "State-owned utility committed to investing in first phase of six nuclear power plants to operate from 2038 Europe’s biggest nuclear power renaissance of this century is to move ahe",
-   "link": "https://www.theguardian.com/world/2026/dec/10/france-spend-100bn-nuclear-power-edf-gives-projects-green-light",
-   "published": "2026-12-10T18:59:41+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Mosquitoes more attracted to ‘less responsible’ people at festivals, study says",
-   "summary": "The insects seem to have ‘soft spot’ for those who drink more beer or share a bed at such events, scientists claim It might not make for the most hedonistic experience, but festiva",
-   "link": "https://www.theguardian.com/environment/2026/dec/10/mosquitoes-more-attracted-less-responsible-festivals-beer-bed",
-   "published": "2026-12-10T19:24:11+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Canada launches first foreign spy agency ‘to determine own destiny’",
-   "summary": "Carney says agency, equivalent to UK’s MI6, will mean ‘greater strategic autonomy’ after decades relying on US Canada will launch its first foreign spy agency amid a rupture of geo",
-   "link": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
-   "published": "2026-12-10T20:12:34+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
-   "summary": "‘I know what I’m buying,’ says owner of Museo de la Moda, a fashion museum in Santiago, Chile, that acquired garment The buyer of the $5.8m (£4.4m) “ revenge dress ” worn by Diana,",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
-   "published": "2026-12-10T20:13:00+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
-   "summary": "The former Israeli PM faces a corruption trial and is wanted by the ICC, but he will be poised to return if the new government fails Benjamin Netanyahu has been ousted as Israel’s ",
-   "link": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
-   "published": "2026-12-10T20:24:24+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
-   "summary": "New leader tells Knesset he will heal ‘national rupture and division’ after years of far-right government Gadi Eisenkot has been sworn in as Israel’s prime minister, promising to h",
-   "link": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
-   "published": "2026-12-10T22:55:10+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "World leaders welcome Eisenkot’s election – as it happened",
-   "summary": "This blog is now closed. See our full reports: Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu Explained: is this the end of Netanyahu’s political career? About an",
-   "link": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
-   "published": "2026-12-11T02:40:37+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Plain cakes and fewer parties: Santa tightens his belt in Japan amid surging prices",
-   "summary": "Stores in the world’s fourth-largest economy offering cheaper versions of items that once symbolised a brief period of indulgence Japan is preparing for Christmas with more “Bah hu",
-   "link": "https://www.theguardian.com/world/2026/dec/11/japan-inflation-surging-prices-food-costs-christmas",
-   "published": "2026-12-11T04:54:06+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Burnham expected to be drawn into battle over new UN secretary general",
-   "summary": "UAE to try to break deadlock over Lana Nusseibeh’s candidacy at G20 summit in Miami next week Andy Burhham is likely to be drawn into the battle over the next UN secretary general ",
-   "link": "https://www.theguardian.com/world/2026/dec/11/andy-burnham-un-secretary-general-uae",
-   "published": "2026-12-11T05:00:47+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "NDIS cuts, no cost-of-living support and no gas tax: five key takeaways from Jim Chalmers’ Myefo 2026",
-   "summary": "The treasurer says the midyear economic and fiscal outlook strikes a ‘careful balance’ but critics say cuts should be aimed at big business Get our daily political email , free app",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/11/myefo-2026-key-takeaways-ndis-cuts-cost-of-living-gas-tax-midyear-budget-update-explained",
-   "published": "2026-12-11T05:39:56+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Older people who heat homes with solid fuel see lung function decline faster, says study",
-   "summary": "Researchers raise concern over ‘newer threats’ to lung health amid increase in home wood-burning in England Older people who heat their homes with solid fuel experience faster decl",
-   "link": "https://www.theguardian.com/environment/2026/dec/11/wood-burning-stoveolder-people-heat-solid-fuel-lung-function",
-   "published": "2026-12-11T06:00:49+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "‘Money, desperation, opportunism’ behind Alan Jones allegations, defence says in closing submissions",
-   "summary": "Broadcaster’s barrister says ‘rivalry, treachery, double dealing’ are at heart of indecent assault case Listen to the podcast Alan Jones on Trial Sign up for Guardian Australia’s f",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/11/alan-jones-trial-defence-closing-arguments-money-desperation-opportunism-ntwnfb",
-   "published": "2026-12-11T06:05:18+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest new",
-   "summary": "This blog is now closed Exclusive: Woolworths cyber-attack was far greater than reported Australian attorney general’s department hit by cyber-attack as Woolworths remains offline ",
-   "link": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
-   "published": "2026-12-11T06:16:00+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
-   "summary": "Deadly strike comes a day after De la Espriella survived what he said was an attempted drone attack on his helicopter Colombian president Abelardo de la Espriella said a “devastati",
-   "link": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
-   "published": "2026-12-11T06:23:16+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot",
-   "summary": "In today’s newsletter: ​The fall of Benjamin Netanyahu marks a shift in the country’s governance, but it remains to be seen what new PM Gadi Eisenkot can achieve Good morning. The ",
-   "link": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change",
-   "published": "2026-12-11T06:44:48+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "The NSW Liberals are cash-strapped and depleted but can ‘Kell-yeah’ stick?",
-   "summary": "Kellie Sloane says momentum is building for the party with 100 days to the state election – but it faces an exodus of MPs and a serious lack of cash Get our daily political email ,",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/11/nsw-liberals-kellie-sloane-coalition-state-election-polls",
-   "published": "2026-12-11T06:45:24+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Week in wildlife: a swooping squirrel, a bison rescue and the world’s oldest gopher tortoise",
-   "summary": "This week’s best wildlife photographs from around the world Continue reading...",
-   "link": "https://www.theguardian.com/environment/gallery/2026/dec/11/week-in-wildlife-swooping-squirrel-bison-rescue-oldest-gopher-tortoise",
-   "published": "2026-12-11T08:00:08+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Escaped tiger in India evades capture despite being hit by tranquilliser dart",
-   "summary": "Authorities in Tamil Nadu say male tiger that broke out of zoo enclosure fled into thick forest after dodging pursuers A tiger that escaped from an Indian zoo has dodged pursuers e",
-   "link": "https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart",
-   "published": "2026-12-11T08:36:51+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "BAE Systems wins £3.9bn deal with RAF weeks after revealing job cut plans",
-   "summary": "Wes Streeting says firm’s 10-year MoD contract helps to make ‘war less likely’ as Europe faces increased threats BAE Systems has been awarded a £3.9bn contract to assist the Royal ",
-   "link": "https://www.theguardian.com/business/2026/dec/11/bae-systems-wins-deal-with-raf-weeks-after-revealing-job-cut-plans",
-   "published": "2026-12-11T08:53:06+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Tropical cyclone in Indian Ocean makes meteorological history",
-   "summary": "Bertrand sets record after intensifying in close proximity to equator despite Coriolis effect. Plus, abnormal heat in Asia Tropical Cyclone Bertrand has emerged as something of a m",
-   "link": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
-   "published": "2026-12-11T09:37:53+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
-   "summary": "Zoo says one-year-old macaque died next to his beloved orangutan plushie after falling ill this week A young macaque whose friendship with a cuddly toy stole the hearts of animal l",
-   "link": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
-   "published": "2026-12-11T10:32:12+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
-   "summary": "Department store says customer data stolen as intelligence agency boss says ‘literally hundreds of criminal cyber actors involved’ LIVE: Australia cyber-attacks – latest news and u",
-   "link": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
-   "published": "2026-12-11T10:47:02+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Explosion in central Kyiv provisionally classified as terrorist act – Europe live",
-   "summary": "At least four people were killed in a blast in central Kyiv on Friday Pivoting to Ukraine, the office of the country’s prosecutor general said that this morning’s explosion in cent",
-   "link": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
-   "published": "2026-12-11T11:38:06+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Passport details of Blair, Johnson, Macron and royals including Harry and Meghan reportedly exposed in hack – UK politics live",
-   "summary": "A security researcher claims he discovered security flaws in immigration systems of six nations It’s been a quiet morning in Westminster, so we are going to close the blog for the ",
-   "link": "https://www.theguardian.com/politics/live/2026/dec/11/world-leaders-passport-details-exposed-uk-politics-man-city-andy-burnham-latest-news-updates",
-   "published": "2026-12-11T11:46:47+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Eritrea condemns UK’s visa ban over migrant returns",
-   "summary": "Home Office has banned all visitors from Eritrea it refused to accept migrant returns Eritrea has condemned the UK’s move to suspend visas for all nationals of the east African cou",
+   "headline": "Eritrea condemns UK’s visa ban after clash over migrant returns",
+   "summary": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekers Eritrea has condemned the UK’s move to suspend visas for all nationals of the",
    "link": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
    "published": "2026-12-11T11:48:18+00:00"
   },
   {
-   "outlet": "The Intercept",
-   "headline": "Palestinians Doubt New Israeli Leader Will Stop Settler Attacks",
-   "summary": "Palestinians said they welcome Benjamin Netanyahu’s political demise but remain skeptical that Gadi Eisenkot’s new government will impose meaningful changes. The post Palestinians ",
-   "link": "https://theintercept.com/2026/12/10/gadi-eisenkot-israel-palestine-west-bank-gaza/",
-   "published": "2026-12-10T20:36:46+00:00"
+   "outlet": "The Guardian",
+   "headline": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+   "summary": "Money, reportedly shipped in airplanes, is from Venezuelan oil sales after US took over financial management The US government shipped more than half a billion dollars in cash to V",
+   "link": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
+   "published": "2026-12-11T12:00:06+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
+   "summary": "Department store says customer data stolen as intelligence agency boss claims ‘literally hundreds of criminal cyber actors involved’ in attacks across Australia LIVE: Australia cyb",
+   "link": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
+   "published": "2026-12-11T13:08:44+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "French journalist accused of making up visit to North Korea for new book",
+   "summary": "Anne-Isabelle Tollet faces scrutiny over account of running in Pyongyang marathon after experts cast doubt on trip A French journalist is facing scrutiny after claims that her new ",
+   "link": "https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon",
+   "published": "2026-12-11T13:29:19+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Germany’s Christian Democrats vote to expel member for taking role under AfD state leader",
+   "summary": "Friedrich Merz’s party seek to exclude Mike Mohring after Ulrich Siegmund appointed him state secretary Germany’s Christian Democrats have moved to expel a once-respected MP and re",
+   "link": "https://www.theguardian.com/world/2026/dec/11/germany-christian-democrats-expel-mike-mohring-afd-state-leader",
+   "published": "2026-12-11T17:26:22+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "William the Conqueror’s thigh bone to be unearthed for his 1,000th birthday",
+   "summary": "Remains of first Norman king of England to be exhumed next year could reveal his hair, skin and eye colour All that is left of him is a thigh bone, but France will next year mark t",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday",
+   "published": "2026-12-11T17:51:37+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+   "summary": "Former national basketball team player and married couple among those killed in series of strikes across strip Israeli strikes have killed 10 Palestinians in Gaza, including a form",
+   "link": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
+   "published": "2026-12-11T21:41:24+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Spreading thrift-mas cheer: four ideas for sustainable and meaningful Christmas gifts",
+   "summary": "In a time of overconsumption it’s still possible to give something special without contributing to throwaway culture Change by degrees offers life hacks and sustainable living tips",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/12/four-ideas-for-sustainable-and-meaningful-christmas-gifts",
+   "published": "2026-12-11T23:00:18+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "US Senate passes short-term measure to avoid government shutdown",
+   "summary": "Bill continuing government operations until March passed Senate by a bipartisan 82-14 vote after House approved it earlier this week The US government narrowly dodged a shutdown on",
+   "link": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown",
+   "published": "2026-12-12T02:00:15+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "One person dead and another injured in ‘targeted attack’ on Milwaukee mosque",
+   "summary": "Police say 19-year-old man wearing ballistic armor with a swastika on it carried out the attack and was later shot by an armed individual One person was killed and another wounded ",
+   "link": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
+   "published": "2026-12-12T02:48:22+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Senate passes short-term spending bill to avert government shutdown – as it happened",
+   "summary": "This live blog is now closed. US Senate passes short-term measure to avoid government shutdown Sign up for the Breaking News US email A federal appeals court has blocked Donald Tru",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+   "published": "2026-12-12T02:59:35+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+   "summary": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wav",
+   "link": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+   "published": "2026-12-12T03:13:27+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Who is David Lisnard, the hardliner emerging as a challenger to Marine Le Pen?",
+   "summary": "The rightwing mayor of Cannes, who is rising in presidential polls, wants to cut public spending and has been likened to Argentina’s Javier Milei He styles himself as a marathon-ru",
+   "link": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
+   "published": "2026-12-12T05:00:25+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Heatwave warnings issued across every part of Australia as hot weather intensifies",
+   "summary": "Maximum temperatures expected to reach into the 40s across NSW, Victoria, WA and the NT, with cooler weather unlikely until mid next week Get our breaking news email , free app or ",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/12/heatwave-warnings-australia-hot-weather-nsw-victoria-wa-nt",
+   "published": "2026-12-12T05:41:26+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Salmon lice ads, steak offsetting, saving abattoirs: can the new tactics of vegan pragmatists win over meat-eaters?",
+   "summary": "The plant-based movement has stalled and now some proponents are asking if there’s a better way to change minds – one that might involve working with the very industry they want to",
+   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/12/salmon-lice-steak-offsetting-saving-abattoirs-new-vegan-tactics",
+   "published": "2026-12-12T06:00:29+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Netanyahu’s fall may bring short-term relief to the Palestinians but the occupation has no end in sight",
+   "summary": "Eisenkot promises meaningful change as prime minister but is unlikely to roll back the wave of illegal settlements The ousting of Benjamin Netanyahu’s far-right government is likel",
+   "link": "https://www.theguardian.com/world/2026/dec/12/netanyahu-fall-eisenkot-bring-relief-palestine-but-occupation-no-end-in-sight",
+   "published": "2026-12-12T06:00:30+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
+   "summary": "The first of 14 new venues has been completed this week – and it is a telling irony that it is called the Aramco Stadium Have you noticed the way language becomes more clinical and",
+   "link": "https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis",
+   "published": "2026-12-12T06:00:33+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Teacher who depicted Sunak and Braverman as coconuts cleared of misconduct",
+   "summary": "Exclusive: Marieha Hussain, who held up placard at pro-Palestine rally, describes proceedings against her as cruel A teacher who depicted Rishi Sunak and Suella Braverman as coconu",
+   "link": "https://www.theguardian.com/education/2026/dec/12/teacher-depicted-rishi-sunak-suella-braverman-coconuts-cleared-misconduct",
+   "published": "2026-12-12T07:00:28+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "‘It’s a climate war’: the Amazonian fire brigade fighting for the life of the forest and planet",
+   "summary": "A volunteer firefighter movement is growing throughout the Amazon as Indigenous and riverine communities defend the rainforest • Donate to the 2026 Guardian charity appeal here “Th",
+   "link": "https://www.theguardian.com/society/2026/dec/12/amazonian-fire-brigade-fighting-rainforest",
+   "published": "2026-12-12T07:00:29+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Use of bee-killing pesticides in UK being approved ‘in secret’, campaigners say",
+   "summary": "Wildlife Trusts call for transparency and raise alarm over gaps in Labour’s plans for ‘complete ban’ on neonicotinoids The use of bee-killing pesticides in the UK is being approved",
+   "link": "https://www.theguardian.com/environment/2026/dec/12/bee-killing-pesticides-uk-being-approved-wildlife-trusts",
+   "published": "2026-12-12T07:00:30+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Axolotls to pythons: UK tenants ask landlords to house increasingly exotic pets",
+   "summary": "Introduction of Renters’ Rights Act in May has given tenants a stronger hand when asking to keep animals New rights for tenants have led to a rise in demand for pet-friendly proper",
+   "link": "https://www.theguardian.com/money/2026/dec/12/axolotls-pythons-uk-tenants-landlords-exotic-pets-animals",
+   "published": "2026-12-12T08:38:36+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "The Guardian charity telethon 2026: speak to our journalists and donate",
+   "summary": "Call 020 3353 4368 between 10am-6pm to make a donation and talk to some of our best-known journalists Donate to the charity appeal here The Guardian’s annual charity telethon takes",
+   "link": "https://www.theguardian.com/society/2026/dec/12/the-guardian-charity-telethon-2026-speak-to-our-journalists-and-donate",
+   "published": "2026-12-12T08:45:39+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Cardiff the big winner of Joshua-Fury fight despite anticlimactic showdown",
+   "summary": "Fight might not have lived up to the hype but economic impact on Welsh capital will have been huge As Anthony Joshua was declared the winner of a long-awaited grudge match against ",
+   "link": "https://www.theguardian.com/sport/2026/dec/12/cardiff-the-big-winner-of-joshua-fury-fight-despite-anticlimactic-showdown",
+   "published": "2026-12-12T09:18:27+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Is the world still on the menu for Trump at the G20 after his loss of grip at home?",
+   "summary": "At Mar-a-Lago, leaders will face a president who can still do plenty of deals – as well as mischief – on his way out of office Donald Trump may be losing his grip on the US, but he",
+   "link": "https://www.theguardian.com/us-news/2026/dec/12/donald-trump-foreign-policy-era-coming-to-an-end",
+   "published": "2026-12-12T10:00:31+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Huge blast at Serbian explosives factory injures at least 700 people",
+   "summary": "Unknown number of people dead after explosion rips through homes in industrial area near Belgrade A powerful blast at a Serbian explosives factory has injured at least 700 people a",
+   "link": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+   "published": "2026-12-12T10:29:27+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Hundreds injured as huge blast at Serbian explosives factory tears through homes and buildings – live",
+   "summary": "‘There is almost no house [in the area] that has not been damaged,’ local official says Serbia’s defence minister, Bratislav Gašić , said authorities will investigate all possibili",
+   "link": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+   "published": "2026-12-12T10:49:41+00:00"
   },
   {
    "outlet": "The Intercept",
-   "headline": "How Should the Left Respond to Youth Crime?",
-   "summary": "The killing of Liang “Jacky” Jie Cai in New York City has supercharged an ugly debate. The post How Should the Left Respond to Youth Crime? appeared first on The Intercept .",
-   "link": "https://theintercept.com/2026/12/11/new-york-jacky-liang-juvenile-youth-crime/",
-   "published": "2026-12-11T11:00:00+00:00"
+   "headline": "The Democrats Just Doubled Down on Gerontocracy",
+   "summary": "With all the momentum at their backs, House Democrats chose seven members over 70 to lead the country into its next era. The post The Democrats Just Doubled Down on Gerontocracy ap",
+   "link": "https://theintercept.com/2026/12/11/democrats-gerontocracy-aging-leadership/",
+   "published": "2026-12-11T21:17:03+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Who are the 10 women set to make history in Eisenkot's record-breaking cabinet? - explainer",
-   "summary": "More than half a century after Golda Meir became prime minister, Israel could have its first woman finance minister. Three women are also in line for a vote on military decisions.",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917784",
-   "published": "2026-12-10T13:48:52+00:00"
+   "headline": "Who is Israel’s 15th prime minister, Gadi Eisenkot? - explainer",
+   "summary": "A former IDF chief, Eisenkot began his official political career in August 2022, joining Benny Gantz's former National Unity party as its number three on the electoral list.",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917870",
+   "published": "2026-12-11T14:51:16+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "WATCH: Gadi Eisenkot becomes prime minister as Knesset approves Israel's 38th government",
-   "summary": "Eisenkot: Loyalty will be to the kingdom, not the king • Netanyahu: Bringing down Iranian regime is top priority, will support mission from opposition",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917786",
-   "published": "2026-12-10T15:10:39+00:00"
+   "headline": "At son Gal's memorial, PM Eisenkot vows haredi deal won't come at expense of meaningful IDF service",
+   "summary": "In his first Shabbat message as prime minister, Eisenkot recalled how his son Gal, two weeks before the war, told him he wanted to do something that would have an impact on humanit",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917882",
+   "published": "2026-12-11T17:03:16+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Editor's Notes: United Torah Judaism may be the least ideological party in Israel - comment",
-   "summary": "UTJ’s political history and coalition agreement with Eisenkot reveal a willingness to compromise on some issues, balancing institutional interests with the needs of its constituent",
-   "link": "https://www.jpost.com/opinion/article-917821",
-   "published": "2026-12-10T19:05:09+00:00"
+   "headline": "What has Eisenkot promised in his coalition deals to form his government? - explainer",
+   "summary": "The agreements signed between the different parties that make up the coalition as conditions for their inclusion in the new government offer a glimpse into Eisenkot’s agenda.",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917889",
+   "published": "2026-12-11T18:52:20+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Goldknopf, Forer among MKs resigning from Knesset under Norwegian Law",
-   "summary": "Several coalition lawmakers submitted their resignations from the Knesset on Thursday following the swearing-in of Gadi Eisenkot as Israel’s 15th prime minister.",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917831",
-   "published": "2026-12-10T21:30:24+00:00"
+   "headline": "Palestinian basketball player killed by strike in Gaza was commander for PIJ, IDF confirms",
+   "summary": "Hamas-controlled Gaza Health Ministry officials said Israeli airstrikes killed at least 10 people across Gaza on Friday, including basketball player Musa Khaled Musa.",
+   "link": "https://www.jpost.com/middle-east/article-917894",
+   "published": "2026-12-11T20:38:22+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Netanyahu: PM Eisenkot wants to establish a dictatorship, Arab MKs have 'guns pointed at his head'",
-   "summary": "Netanyahu also called on his supporters to protest on Kaplan Street in Jerusalem at 8:30 pm on Saturday evening.",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917832",
-   "published": "2026-12-10T21:58:09+00:00"
+   "headline": "Ben-Gvir's final move: Millions for police, message to Golan, 'Don't destroy what we built'",
+   "summary": "One of the plan's primary objectives is to improve police retention through financial incentives. Some officers receiving the grants will be required to commit to another year of s",
+   "link": "https://www.jpost.com/israel-news/article-917897",
+   "published": "2026-12-11T22:24:04+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "World leaders congratulate Eisenkot, call for renewed ties and regional peace",
-   "summary": "Leaders from the US, France, the UK, Germany, Ukraine, Norway, and India welcomed Israel’s new government on Thursday.",
-   "link": "https://www.jpost.com/international/article-917833",
-   "published": "2026-12-10T22:19:32+00:00"
+   "headline": "Trump requests Saudi Arabia joins Abraham Accords before implementation of nuclear deal - report",
+   "summary": "According to the report, the demand, which Trump first presented in July, could delay implementation of the civilian nuclear agreement between Washington and Riyadh, which was expe",
+   "link": "https://www.jpost.com/international/article-917898",
+   "published": "2026-12-11T22:46:35+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Israeli ambassador to US Yechiel Leiter expected to resign soon, source tells ‘Post’",
-   "summary": "An Israeli source said Yechiel Leiter is expected to submit his resignation soon, and UN Ambassador Danny Danon is expected to serve through the end of his term as planned.",
-   "link": "https://www.jpost.com/israel-news/article-917834",
-   "published": "2026-12-10T22:20:22+00:00"
+   "headline": "Trump says ’it was time’ for Netanyahu’s departure, welcomes Eisenkot",
+   "summary": "The president had recently begun expressing increased concern about Israel’s plunging international reputation under Netanyahu.",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917902",
+   "published": "2026-12-12T00:47:34+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "PM Eisenkot promises to serve all Israelis at new government's first cabinet meeting",
-   "summary": "\"We will do everything for all citizens of the State of Israel, those who voted for us and those who did not,\" Eisenkot said at the meeting.",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917837",
-   "published": "2026-12-11T00:04:55+00:00"
+   "headline": "Hamas exploits UN humanitarian resources, threatens and extorts Gazans to reassert control - report",
+   "summary": "Over the past six months, UNRWA recorded 44 instances of Hamas terrorists intruding on UNRWA sites and intimidating staff, the director of UNRWA’s Gaza operations told the New York",
+   "link": "https://www.jpost.com/middle-east/article-917908",
+   "published": "2026-12-12T03:51:13+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Trump invites Eisenkot to White House, says 'he's a really nice guy'",
-   "summary": "\"It was a great conversation,\" Trump said. \"I congratulated him. I think he's a really nice guy. We'll be meeting very soon,\" the president added.",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917838",
-   "published": "2026-12-11T01:07:11+00:00"
+   "headline": "Netanyahu eyes early Likud primaries to fend off potential leadership challengers",
+   "summary": "Netanyahu is determined to lead Likud from the opposition and may move up leadership primaries to make it harder for potential rivals to mount a challenge.",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917912",
+   "published": "2026-12-12T05:59:10+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Security, conscription, and accountability: What Israelis need from Eisenkot - editorial",
-   "summary": "From restoring security and easing the burden on reservists to investigating October 7, Eisenkot must demonstrate that his government can deliver tangible results for Israelis.",
-   "link": "https://www.jpost.com/opinion/article-917829",
-   "published": "2026-12-11T04:00:09+00:00"
+   "headline": "Medicine's most recognizable symbol could have biblical roots, Israeli study suggests",
+   "summary": "The caduceus may have a surprising biblical connection, according to an Israeli surgeon investigating the emblem’s ancient origins.",
+   "link": "https://www.jpost.com/history/article-917795",
+   "published": "2026-12-12T06:09:58+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Authorities searching Israeli man in Madrid, who hasn't contacted family since November 24th",
-   "summary": "Elmalem was last known to be seen on November 29. He was seen at a McDonald’s restaurant in the same area, where his credit card was declined when he attempted to make a purchase.",
-   "link": "https://www.jpost.com/israel-news/article-917847",
-   "published": "2026-12-11T06:49:39+00:00"
+   "headline": "'A new Arye Deri': Yakov Asher emerges as political winner amid UTJ divisions, Yishai Cohen says",
+   "summary": "Haredi (ultra-Orthodox) commentator Yishai Cohen discusses divisions within UTJ, Yakov Asher's coalition achievements, and the electoral concerns behind Shas's refusal to negotiate",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917917",
+   "published": "2026-12-12T08:08:53+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Defense Minister Liberman holds first meeting with IDF chief Zamir following swearing-in",
-   "summary": "Newly sworn-in Defense Minister Avigdor Liberman holds first working meeting with IDF Chief of Staff Lt.-Gen. Eyal Zamir Friday morning.",
-   "link": "https://www.jpost.com/israel-news/defense-news/article-917850",
-   "published": "2026-12-11T07:12:39+00:00"
+   "headline": "Vance: US must address American concerns about wealth inequality or face a socialist 'revolution'",
+   "summary": "\"What I’m actually counseling is that we apply a set of conservative principles to solve those problems so that the American people don’t elect the communists to do it,\" Vance told",
+   "link": "https://www.jpost.com/american-politics/article-917916",
+   "published": "2026-12-12T08:23:43+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Haredi deal, Oct. 7 commission: Eisenkot’s government faces key landmines in first weeks - analysis",
-   "summary": "From a 10-day Haredi deal and a 14-day October 7 inquiry deadline to a high-stakes budget battle, Gadi Eisenkot’s new minority government is already walking a tightrope.",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917848",
-   "published": "2026-12-11T07:46:39+00:00"
+   "headline": "Voices from the Arab press: Neo-Zionism, US-Iran blockades, and Hezbollah's clash with the state",
+   "summary": "A weekly selection of opinions and analyses from the Arab media around the world.",
+   "link": "https://www.jpost.com/middle-east/article-917718",
+   "published": "2026-12-12T09:01:02+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Macron, Modi, Prince Harry among millions affected by border security flaws - report",
-   "summary": "Travel records reportedly belonging to Macron, Modi, Prince Harry, and other prominent figures were exposed by immigration security flaws in six nations.",
-   "link": "https://www.jpost.com/international/article-917855",
-   "published": "2026-12-11T09:09:23+00:00"
+   "headline": "The West's blindness: Confusing Palestinian identity with historical legitimacy - opinion",
+   "summary": "Archaeological discoveries throughout Israel unequivocally confirm that Jews lived in the land 1,500 years before the rise of Islam and that a flourishing Jewish community existed ",
+   "link": "https://www.jpost.com/opinion/article-917603",
+   "published": "2026-12-12T09:04:08+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Israelis divided over Eisenkot's incoming government, with opposition outweighing support - poll",
-   "summary": "A Maariv poll finds that 47% of Israelis oppose Gadi Eisenkot's incoming government, while only 19% believe the coalition will survive a full term.",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917854",
-   "published": "2026-12-11T09:13:32+00:00"
+   "headline": "Catalan separatist Puigdemont returns to Spain from nine-year exile after amnesty ruling",
+   "summary": "His party, Junts, helped secure a second term for Prime Minister Pedro Sanchez's left-wing coalition government in 2023 in exchange for the amnesty.",
+   "link": "https://www.jpost.com/international/article-917921",
+   "published": "2026-12-12T09:52:00+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Shabbat candle lighting times for Israel and US",
-   "summary": "See Shabbat candle lighting times for your area.",
-   "link": "https://www.jpost.com/judaism/article-917858",
-   "published": "2026-12-11T09:58:37+00:00"
+   "headline": "Syrian refugee who sought to kill Jews at Berlin Holocaust memorial to serve 13 years in prison",
+   "summary": "A German court upheld the 13-year prison sentence of an ISIS-inspired Syrian refugee who sought to kill Jews or Israelis and critically wounded a Spanish tourist.",
+   "link": "https://www.jpost.com/diaspora/antisemitism/article-917920",
+   "published": "2026-12-12T10:05:00+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Parashat Miketz on Hanukkah: Polygraph of the heart",
-   "summary": "Pharaoh's magicians offered explanations, but only Joseph's touched the truth. On Hanukkah, Parashat Miketz teaches us to cultivate an inner sensitivity to truth.",
-   "link": "https://www.jpost.com/judaism/torah-portion/article-917756",
-   "published": "2026-12-11T09:59:36+00:00"
+   "headline": "In the kitchen with Henny: Cozy winter cooking made simple",
+   "summary": "I love making crock-pot dinners. There’s something so comforting about knowing that dinner is cooking while I’m working or out running errands.",
+   "link": "https://www.jpost.com/food-recipes/article-917709",
+   "published": "2026-12-12T10:21:06+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Eisenkot's secret weapon: How Israel's new prime minister outplayed Netanyahu - opinion",
-   "summary": "Gadi Eisenkot overcame political setbacks, outmaneuvered Benjamin Netanyahu, and secured the premiership by beating his rival at his own game.",
-   "link": "https://www.jpost.com/opinion/article-917861",
-   "published": "2026-12-11T10:03:39+00:00"
+   "headline": "A taste of British tradition: Afternoon tea at the Waldorf Astoria Jerusalem",
+   "summary": "Finger sandwiches, scones with jam, and a three-tiered stand of sweets: the Waldorf Astoria Jerusalem brings the quintessentially British afternoon tea to the capital.",
+   "link": "https://www.jpost.com/food-recipes/article-917760",
+   "published": "2026-12-12T10:22:03+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "As Eisenkot takes power, Israel's cycle of political protests and chaos begins anew",
-   "summary": "POLITICAL AFFAIRS: After a chaotic path to power, Prime Minister Gadi Eisenkot faces a fight for votes in the Knesset and the prospect of mass protests in the streets.",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917818",
-   "published": "2026-12-11T11:00:06+00:00"
-  },
-  {
-   "outlet": "The Jerusalem Post",
-   "headline": "Viral Japanese monkey Punch, who went viral for his stuffed orangutan, dies in Tokyo zoo",
-   "summary": "The Japanese macaque had become an international sensation this year, spawning memes and even winning over the White House, drawn in by its charm and sad backstory.",
-   "link": "https://www.jpost.com/international/article-917863",
-   "published": "2026-12-11T11:02:10+00:00"
+   "headline": "Smoked short ribs and sweet potatoes: Dinner at Brisket, a kosher meat bar near Hadera",
+   "summary": "At this family-friendly eatery near Hadera, the smoker is at the heart of the menu, turning out soft brisket, short ribs, and chorizo at reasonable prices.",
+   "link": "https://www.jpost.com/food-recipes/article-917749",
+   "published": "2026-12-12T10:22:24+00:00"
   },
   {
    "outlet": "The Moscow Times",
-   "headline": "Russia Hints at Release of Jailed Japanese Journalist for Japan Tobacco’s Ukraine Exit – Reports",
-   "summary": "“Settling the JT issue is the top priority,” an unidentified Russian official reportedly told a visiting senior Japanese official.",
-   "link": "https://www.themoscowtimes.com/2026/12/10/russia-hints-at-release-of-jailed-japanese-journalist-for-japan-tobaccos-ukraine-a812498",
-   "published": "2026-12-10T13:12:33+00:00"
+   "headline": "State Duma Speaker Meets With European Lawmakers in Moscow to Discuss Macron-Burnham Call",
+   "summary": "Fernand Kartheiser, a Luxembourgish member of the European Parliament, is reportedly leading the European delegation.",
+   "link": "https://www.themoscowtimes.com/2026/12/11/state-duma-speaker-meets-with-european-lawmakers-in-moscow-to-discuss-macron-a812505",
+   "published": "2026-12-11T12:35:39+00:00"
   },
   {
    "outlet": "The Moscow Times",
-   "headline": "Ukrainian Missile Strike Kills 2 in Oryol Region",
-   "summary": "Independent media reported that the target of the attack was a semiconductor plant said to produce electronic components for Russian defense companies.",
-   "link": "https://www.themoscowtimes.com/2026/12/10/ukrainian-missile-strike-kills-2-in-oryol-region-a812499",
-   "published": "2026-12-10T15:08:00+00:00"
+   "headline": "Lukoil Sells Stake in Giant Iraqi Oil Field to Chevron",
+   "summary": "West Qurna-2, one of the world’s largest oil fields, was Lukoil’s most valuable overseas asset.",
+   "link": "https://www.themoscowtimes.com/2026/12/11/lukoil-sells-stake-in-giant-iraqi-oil-field-to-chevron-a812506",
+   "published": "2026-12-11T13:54:28+00:00"
   },
   {
    "outlet": "The Moscow Times",
-   "headline": "Putin Doubles Down on Ukraine War Demands in Annual Press Conference",
-   "summary": "Few of the Russian president’s answers to questions this year offered fresh insight into his thinking on the conflict and larger issues facing the country.",
-   "link": "https://www.themoscowtimes.com/2026/12/10/putin-doubles-down-on-ukraine-war-demands-in-annual-press-conference-a812500",
-   "published": "2026-12-10T16:40:08+00:00"
+   "headline": "Siberian Official Threatens to Expel Local Families With Fewer Than 5 Children",
+   "summary": "“Our standard is five children by 2035. Anyone who doesn’t meet this standard will have to leave,” said Stanislav Cherdantsev, who heads a municipal district in the coal-mining reg",
+   "link": "https://www.themoscowtimes.com/2026/12/11/siberian-official-threatens-to-expel-local-families-with-fewer-than-5-children-a812507",
+   "published": "2026-12-11T14:26:02+00:00"
   },
   {
    "outlet": "The Moscow Times",
-   "headline": "Russian Attacks Kill At Least 6 Across Ukraine",
-   "summary": "In Kyiv, Russia struck the Pivdennyi Bridge, which spans the Dnipro River in the southern part of the city.",
-   "link": "https://www.themoscowtimes.com/2026/12/11/russian-attacks-kill-at-least-6-across-ukraine-a812502",
-   "published": "2026-12-11T09:13:39+00:00"
+   "headline": "Russia Launches Military Satellites From Northern Spaceport",
+   "summary": "The launch follows reports that Western intelligence agencies believe Moscow is preparing to place a nuclear-armed satellite into orbit before the end of the year.",
+   "link": "https://www.themoscowtimes.com/2026/12/11/russia-launches-military-satellites-from-northern-spaceport-a812508",
+   "published": "2026-12-11T15:11:37+00:00"
   },
   {
    "outlet": "The Moscow Times",
-   "headline": "Moscow Police Detain Soviet Dissident Podrabinek After Political Prisoner Gathering",
-   "summary": "On Thursday, Podrabinek joined more than a dozen others at the Pushkin Monument in central Moscow to mark International Human Rights Day and commemorate political prisoners.",
-   "link": "https://www.themoscowtimes.com/2026/12/11/moscow-police-detain-soviet-dissident-podrabinek-after-political-prisoner-a812503",
-   "published": "2026-12-11T09:52:36+00:00"
+   "headline": "Russian Central Bank Fines Raiffeisen for Violating Foreign Payment Rules",
+   "summary": "The Austrian lender was fined $60,600 for violating rules on payments to creditors from what Moscow calls “unfriendly countries.”",
+   "link": "https://www.themoscowtimes.com/2026/12/11/russian-central-bank-fines-raiffeisen-for-violating-foreign-payment-rules-a812509",
+   "published": "2026-12-11T16:29:50+00:00"
   },
   {
    "outlet": "The Moscow Times",
-   "headline": "Putin Congratulates New Israeli PM Eisenkot After Netanyahu’s Ouster",
-   "summary": "Moscow said it expects “everything positive and pragmatic” in its relations with Israel will “be preserved” after Gadi Eisenkot was sworn in.",
-   "link": "https://www.themoscowtimes.com/2026/12/11/putin-congratulates-new-israeli-pm-eisenkot-after-netanyahus-ouster-a812504",
-   "published": "2026-12-11T10:50:06+00:00"
+   "headline": "Russians Face Residency Hurdles in Armenia After Launch of New Migration Portal",
+   "summary": "Armenia, along with Georgia and Kazakhstan, has been a major destination for Russians who left the country after Moscow launched its full-scale invasion of Ukraine in 2022.",
+   "link": "https://www.themoscowtimes.com/2026/12/11/russians-face-residency-hurdles-in-armenia-after-launch-of-new-migration-portal-a812510",
+   "published": "2026-12-11T16:51:59+00:00"
+  },
+  {
+   "outlet": "The Moscow Times",
+   "headline": "Putin Agrees to Holiday Ceasefire in Ukraine",
+   "summary": "Donald Trump said he and the Kremlin leader also finalized a major prisoner exchange that was agreed to during previous peace talks.",
+   "link": "https://www.themoscowtimes.com/2026/12/11/putin-agrees-to-holiday-ceasefire-in-ukraine-a812512",
+   "published": "2026-12-11T17:53:04+00:00"
   }
  ]
 }
