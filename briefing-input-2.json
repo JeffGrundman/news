@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14T09:29:53.527633+00:00",
+ "built": "2026-12-14T10:44:02.868675+00:00",
  "window_hours": 24,
  "part": "briefing-input-2.json",
  "all_parts": [
@@ -7,19 +7,22 @@
   "briefing-input-2.json"
  ],
  "outlets_here": [
+  "NPR",
   "PBS NewsHour",
   "Politico",
   "Politico Europe",
+  "ProPublica",
   "Reason",
   "Semafor",
   "STAT",
   "The Diplomat",
   "The Dispatch",
   "The Guardian",
+  "The Intercept",
   "The Jerusalem Post",
   "The Moscow Times"
  ],
- "story_count": 97,
+ "story_count": 122,
  "feeds_with_problems": [
   "https://san.com/feed/: no items (page began: <!doctype html> <html lang=\"en\"> <head> \t<meta charset=\"utf-8\"> \t<meta name=\"vie)",
   "https://www.positive.news/feed/: HTTP 403",
@@ -29,6 +32,69 @@
   "https://www.haaretz.com/cmlink/1.4605090: HTTP 403"
  ],
  "stories": [
+  {
+   "outlet": "NPR",
+   "headline": "Protest against Israel's new government leads to arrests",
+   "summary": "Police in Israel arrested people blocking Tel Aviv's main highway during protest against Gadi Eisenkot's new government, while pro-government rally expressed relief at Benjamin Net",
+   "link": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
+   "published": "2026-12-13T11:52:27+00:00"
+  },
+  {
+   "outlet": "NPR",
+   "headline": "UNRWA's interim chief fights to keep the agency alive",
+   "summary": "UNRWA's new chief tells NPR the agency for Palestinian refugees must adapt to survive, as he faces criticism from within and challenges from outside.",
+   "link": "https://www.npr.org/2026/12/13/nx-s1-6070490/unrwas-interim-chief-fights-to-keep-the-agency-alive",
+   "published": "2026-12-13T12:15:46+00:00"
+  },
+  {
+   "outlet": "NPR",
+   "headline": "Former Commerce Secretary says U.S. is risking its AI lead over Nvidia",
+   "summary": "NPR's Ayesha Rascoe talks to former Commerce Secretary Gina Raimondo, who served in the Biden administration, about the Nvidia scandal and AI chip smuggling.",
+   "link": "https://www.npr.org/2026/12/13/nx-s1-6071941/former-commerce-secretary-says-u-s-is-risking-its-ai-lead-over-nvidia",
+   "published": "2026-12-13T12:15:47+00:00"
+  },
+  {
+   "outlet": "NPR",
+   "headline": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
+   "summary": "Naomi Whitehead becomes the first American to be named the world's oldest person in over a decade.",
+   "link": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
+   "published": "2026-12-13T12:45:12+00:00"
+  },
+  {
+   "outlet": "NPR",
+   "headline": "Explosions and bombs in Rome stoke fear of criminal turf war in Italy's capital",
+   "summary": "A wave of homemade bombings is shaking Rome's working-class neighborhoods, raising fears of a turf war among rival crime groups and exposing deeper social problems fueling the viol",
+   "link": "https://www.npr.org/2026/12/13/nx-s1-6070533/explosions-and-bombs-in-rome-stoke-fear-of-criminal-turf-war-in-italys-capital",
+   "published": "2026-12-13T22:01:47+00:00"
+  },
+  {
+   "outlet": "NPR",
+   "headline": "The era of globalism is over, says the Trump administration ahead of G20 summit",
+   "summary": "The Trump administration has set an assertive America First tone for the G20 summit this week, being held at the president's own golf course.",
+   "link": "https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit",
+   "published": "2026-12-13T22:01:49+00:00"
+  },
+  {
+   "outlet": "NPR",
+   "headline": "A return to Haiti's Hotel Oloffson",
+   "summary": "After gang violence and fire destroyed Haiti's iconic Hotel Oloffson, the man who ran it for nearly four decades returns to the ruins – and finds a reason for hope.",
+   "link": "https://www.npr.org/2026/12/13/nx-s1-6069754-e1/a-return-to-haitis-hotel-oloffson",
+   "published": "2026-12-13T22:01:53+00:00"
+  },
+  {
+   "outlet": "NPR",
+   "headline": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
+   "summary": "The tiger killed two people before being brought to the wildlife rescue center, according to Indian officials.",
+   "link": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
+   "published": "2026-12-13T22:28:54+00:00"
+  },
+  {
+   "outlet": "NPR",
+   "headline": "Earthquake in China kills at least 62 as rescuers search in freezing temperatures",
+   "summary": "A strong earthquake struck northwestern China early Monday, killing at least 62 people, according to state media. Rescuers searched for people trapped in the rubble in freezing tem",
+   "link": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+   "published": "2026-12-14T06:46:24+00:00"
+  },
   {
    "outlet": "PBS NewsHour",
    "headline": "Republicans win 2 Louisiana runoffs, the last U.S. House contests of the midterms",
@@ -150,13 +216,6 @@
   },
   {
    "outlet": "Politico Europe",
-   "headline": "Meloni torpedoes EU carbon market deal as anti-green push gains momentum",
-   "summary": "Right-wing governments want a much weaker Emissions Trading System. They're closer than ever to achieving that goal.",
-   "link": "https://www.politico.eu/article/italy-giorgia-meloni-torpedoes-deal-on-eu-carbon-market-as-rights-anti-green-push-gains-momentum/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "published": "2026-12-13T17:36:09+00:00"
-  },
-  {
-   "outlet": "Politico Europe",
    "headline": "Von der Leyen: Europe ‘ready to reset’ with Israel’s new government",
    "summary": "The Commission president said the plans announced by Israel's new government \"will contribute both to lasting peace and stability for the entire region.\"",
    "link": "https://www.politico.eu/article/von-der-leyen-europe-ready-to-reset-with-israels-new-government/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
@@ -217,6 +276,20 @@
    "summary": "Presented by Marsh.",
    "link": "https://www.politico.eu/podcast/politics-at-sam-and-annes/trump-putin-and-burnham-todays-g20-flashpoints/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
    "published": "2026-12-14T08:48:06+00:00"
+  },
+  {
+   "outlet": "Politico Europe",
+   "headline": "Zelenskyy should be at G20 summit in Miami, says Kallas",
+   "summary": "As the meeting of global leaders kicks off without the Ukrainian president, the EU's top diplomat said the war in Ukraine affects the whole world.",
+   "link": "https://www.politico.eu/article/ukraine-volodymyr-zelenskyy-should-be-at-g20-summit-in-miami-kallas-says/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "published": "2026-12-14T10:05:36+00:00"
+  },
+  {
+   "outlet": "ProPublica",
+   "headline": "Florida Highway Patrol Turned Its Focus to Immigration Enforcement. The Consequences Have Been Stark.",
+   "summary": "The post Florida Highway Patrol Turned Its Focus to Immigration Enforcement. The Consequences Have Been Stark. appeared first on ProPublica .",
+   "link": "https://www.propublica.org/article/florida-highway-patrol-immigration-palm-beach-county",
+   "published": "2026-12-14T10:00:00+00:00"
   },
   {
    "outlet": "Reason",
@@ -310,6 +383,41 @@
    "published": "2026-12-14T02:08:48+00:00"
   },
   {
+   "outlet": "Semafor",
+   "headline": "Bipartisan proposal could block AI models",
+   "summary": "The bill would give the Commerce Department significant power to oversee the release of AI models.",
+   "link": "https://www.semafor.com/article/12/14/2026/bipartisan-proposal-could-block-ai-models",
+   "published": "2026-12-14T09:57:49+00:00"
+  },
+  {
+   "outlet": "Semafor",
+   "headline": "Some Democrats float impeaching Lutnick",
+   "summary": "The commerce secretary is emerging as a top House investigative target next year in the wake of the Nvidia scandal.",
+   "link": "https://www.semafor.com/article/12/14/2026/some-democrats-float-impeaching-lutnick",
+   "published": "2026-12-14T09:59:10+00:00"
+  },
+  {
+   "outlet": "Semafor",
+   "headline": "Republicans face hectic final days in power",
+   "summary": "The government is now funded until March, but lawmakers are still staring down a hectic final work week.",
+   "link": "https://www.semafor.com/article/12/14/2026/republicans-face-hectic-final-days-in-power",
+   "published": "2026-12-14T09:59:36+00:00"
+  },
+  {
+   "outlet": "Semafor",
+   "headline": "Nigeria is stepping up as a reliable partner for the US",
+   "summary": "As Nigeria readies for the G20 summit, President Bola Tinubu writes that his country does not seek aid but partnerships with the US.",
+   "link": "https://www.semafor.com/article/12/14/2026/the-us-needs-reliable-partners-in-africa-nigeria-is-ready",
+   "published": "2026-12-14T10:35:32+00:00"
+  },
+  {
+   "outlet": "Semafor",
+   "headline": "White House proceeds with Fed hearing",
+   "summary": "Federal Reserve Governor Lisa Cook’s lawyer insists the proceedings are an “ambush.”",
+   "link": "https://www.semafor.com/article/12/14/2026/white-house-proceeds-with-fed-hearing",
+   "published": "2026-12-14T10:40:08+00:00"
+  },
+  {
    "outlet": "STAT",
    "headline": "STAT+: Fecal microbiota capsules may cut risk of complications in blood cancer treatment",
    "summary": "Data reported at ASH show fewer cases of severe graft vs. host disease in blood cell transplant patients who swallowed fecal microbiota capsules for a week.",
@@ -324,11 +432,67 @@
    "published": "2026-12-13T22:03:48+00:00"
   },
   {
+   "outlet": "STAT",
+   "headline": "Opinion: Invivyd CEO: The measles discussion-to-innovation ratio is all wrong",
+   "summary": "“Let’s start arguing less about vaccines, and start innovating more for the benefit of human health,” writes Invivyd’s Marc Elia.",
+   "link": "https://www.statnews.com/2026/12/14/measles-vaccine-alternatives-monoclonal-antibodies-invivyd-oped/?utm_campaign=rss",
+   "published": "2026-12-14T09:30:00+00:00"
+  },
+  {
+   "outlet": "STAT",
+   "headline": "A teen’s heart stopped after years of drinking Monster. The company fought the family’s lawsuit with studies it sponsored",
+   "summary": "In an injury trial, the maker of Monster energy drinks used studies, funded through a shell company, that found its drinks do not endanger the heart.",
+   "link": "https://www.statnews.com/2026/12/14/monster-energy-drink-injury-lawsuit-funded-studies/?utm_campaign=rss",
+   "published": "2026-12-14T09:30:00+00:00"
+  },
+  {
+   "outlet": "STAT",
+   "headline": "AI could make the biggest impact at safety-net hospitals. Can they implement it safely?",
+   "summary": "AI could be a boon to safety-net hospitals. But with fewer resources, can they implement it safely?",
+   "link": "https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/?utm_campaign=rss",
+   "published": "2026-12-14T09:30:00+00:00"
+  },
+  {
    "outlet": "The Diplomat",
    "headline": "APEC 2026: China’s Nostalgic Overtones to Japan",
    "summary": "Attention has been focused on the snubs the Japanese PM endured; there may be more to the story.",
    "link": "https://thediplomat.com/2026/12/apec-2026-chinas-nostalgic-overtones-to-japan/",
    "published": "2026-12-13T23:29:00+00:00"
+  },
+  {
+   "outlet": "The Diplomat",
+   "headline": "Japan: Surging Cyberattacks and Personal Data Leaks",
+   "summary": "This is a national security issue.",
+   "link": "https://thediplomat.com/2026/12/japan-surging-cyberattacks-and-personal-data-leaks/",
+   "published": "2026-12-14T00:21:00+00:00"
+  },
+  {
+   "outlet": "The Diplomat",
+   "headline": "Myanmar’s Rohingya Genocide Sadly Cloaked in Jargon and Polite Words",
+   "summary": "Min Aung Hlaing’s regime has rejected the U.N. Human Rights Council’s “request” to comply with last month's genocide ruling.",
+   "link": "https://thediplomat.com/2026/12/myanmars-rohingya-genocide-sadly-cloaked-in-jargon-and-polite-words/",
+   "published": "2026-12-14T02:05:00+00:00"
+  },
+  {
+   "outlet": "The Diplomat",
+   "headline": "In State Election, Sarawak’s Ruling Coalition Strengthens Hold on Power",
+   "summary": "The dominant performance of the Gabungan Parti Sarawak (GPS) is likely to strengthen its hand in ongoing power-sharing negotiations with Putrajaya.",
+   "link": "https://thediplomat.com/2026/12/in-state-election-sarawaks-ruling-coalition-strengthens-hold-on-power/",
+   "published": "2026-12-14T02:22:00+00:00"
+  },
+  {
+   "outlet": "The Diplomat",
+   "headline": "Thai Prime Minister Anutin Survives No-Confidence Vote After Heated Debates",
+   "summary": "While he sailed through Friday's vote, Thailand's leader has seen his popularity decline due to perceptions of corruption and economic mismanagement.",
+   "link": "https://thediplomat.com/2026/12/thai-prime-minister-anutin-survives-no-confidence-vote-after-heated-debates/",
+   "published": "2026-12-14T03:44:00+00:00"
+  },
+  {
+   "outlet": "The Diplomat",
+   "headline": "Building Resilient Small Island Economies in a Changing Global Environment",
+   "summary": "The Maldives tackles a familiar challenge",
+   "link": "https://thediplomat.com/2026/12/building-resilient-small-island-economies-in-a-changing-global-environment/",
+   "published": "2026-12-14T07:34:00+00:00"
   },
   {
    "outlet": "The Dispatch",
@@ -395,13 +559,6 @@
   },
   {
    "outlet": "The Guardian",
-   "headline": "Democrats choose Philadelphia to host the party's 2028 national convention",
-   "summary": "Democratic presidential pick will accept official nomination in city known as birthplace of American independence Philadelphia will host the 2028 Democratic national convention, th",
-   "link": "https://www.theguardian.com/us-news/2026/dec/13/philadelphia-democratic-national-convention-2028",
-   "published": "2026-12-13T23:55:24+00:00"
-  },
-  {
-   "outlet": "The Guardian",
    "headline": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor",
    "summary": "Raman, a progressive, says her priorities will be California city’s homelessness crisis, housing costs and public safety Nithya Raman , the progressive city councilor who beat out ",
    "link": "https://www.theguardian.com/us-news/2026/dec/13/nithya-raman-los-angeles-mayor-swearing-in",
@@ -458,13 +615,6 @@
   },
   {
    "outlet": "The Guardian",
-   "headline": "UK house prices could fall by 1% in 2027, Rightmove says",
-   "summary": "New seller asking prices fell by 2.9% this month to £353,791 compared with November – largest monthly drop since 2012 ‘The key is pricing realistically’: how to sell your home in a",
-   "link": "https://www.theguardian.com/business/2026/dec/14/uk-house-prices-could-fall-2027-rightmove-says",
-   "published": "2026-12-14T05:00:27+00:00"
-  },
-  {
-   "outlet": "The Guardian",
    "headline": "Rome’s ‘cinema kids’ battle to save historic venue from developers",
    "summary": "Architect Renzo Piano backs €4.3m restoration project ‘to build a more open and supportive city’ When Valerio Carocci and his fellow former squatters re-entered an abandoned, 1950s",
    "link": "https://www.theguardian.com/world/2026/dec/14/rome-film-cinema-kids-battle-save-historic-venue",
@@ -507,13 +657,6 @@
   },
   {
    "outlet": "The Guardian",
-   "headline": "Meta users ‘having trouble’ accessing Instagram, Facebook and WhatsApp across the world",
-   "summary": "Thousands report issues accessing social media platforms, according to outage tracker site Downdetector Business live – latest updates Tens of thousands of users across the globe h",
-   "link": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
-   "published": "2026-12-14T07:54:06+00:00"
-  },
-  {
-   "outlet": "The Guardian",
    "headline": "UK accuses Russia of launching major cyber-attack on energy sector",
    "summary": "PM promises ‘robust response’ to first known attack of its kind against Britain by hacking group linked to FSB How ‘FSB Centre 16’ has escalated Russian cyber-attacks against UK Ru",
    "link": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
@@ -542,24 +685,73 @@
   },
   {
    "outlet": "The Guardian",
-   "headline": "Britain won’t be ready for war by 2030, parliamentarians warn – UK politics live",
-   "summary": "Report outlines UK’s lack of preparedness as government accuses Russia of cyber-attack on energy sector in June Good morning. Andy Burnham is in Miami for the G20 summit where Dona",
-   "link": "https://www.theguardian.com/politics/live/2026/dec/14/defense-report-nato-russia-cyber-attack-g20-burnham-labour-conservatives-latest-news-updates",
-   "published": "2026-12-14T09:10:31+00:00"
+   "headline": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
+   "summary": "Oil company says it expects to close transaction with UK-based Serica Energy by end of next year Business live – latest updates The oil group BP has announced the sale of its remai",
+   "link": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
+   "published": "2026-12-14T09:03:06+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Meta users around world report problems accessing Instagram, Facebook and WhatsApp",
+   "summary": "Tens of thousands have reported issues accessing social media platforms, according to outage tracker Downdetector Business live – latest updates Tens of thousands of users across t",
+   "link": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+   "published": "2026-12-14T09:35:13+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+   "summary": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service Somali Airlines aircraft have taken to the skies for the first time ",
+   "link": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+   "published": "2026-12-14T09:57:54+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Virgin Media O2 owners’ £2bn bid for broadband firm Netomnia blocked by CMA",
+   "summary": "Takeover by Nexfibre would have created rival to BT-owned Openreach but watchdog says it could have led to higher prices Business live – latest updates The UK competition watchdog ",
+   "link": "https://www.theguardian.com/business/2026/dec/14/virgin-media-o2-nexfibre-bid-broadband-firm-netomnia-blocked-cma",
+   "published": "2026-12-14T10:03:54+00:00"
   },
   {
    "outlet": "The Guardian",
    "headline": "EU meets to discuss Russian sanctions as Kallas says Zelenskyy should be at G20 – Europe live",
-   "summary": "Ukrainian president has not been invited to summit in Miami despite presence of delegation from Russia Sweden’s new foreign minister Ebba Busch said that EU leaders should essentia",
+   "summary": "Ukrainian president has not been invited to summit in Miami despite presence of delegation from Russia I am now catching up with doorstep comments from some other ministers. Finlan",
    "link": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
-   "published": "2026-12-14T09:17:09+00:00"
+   "published": "2026-12-14T10:30:22+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Britain won’t be ready for war by 2030, parliamentarians warn – UK politics live",
+   "summary": "Report outlines UK’s lack of preparedness as government accuses Russia of cyber-attack on energy sector in June Andy Burnham may publish his plans to overhaul the BBC licence fee o",
+   "link": "https://www.theguardian.com/politics/live/2026/dec/14/defense-report-nato-russia-cyber-attack-g20-burnham-labour-conservatives-latest-news-updates",
+   "published": "2026-12-14T10:32:01+00:00"
+  },
+  {
+   "outlet": "The Intercept",
+   "headline": "ICE Officials Say DHS Chief Markwayne Mullin Gave False Testimony Under Oath About ICE Training",
+   "summary": "Mullin told Congress all surge hires had been retrained or removed — then changed his story. ICE officials say none of it is true. The post ICE Officials Say DHS Chief Markwayne Mu",
+   "link": "https://theintercept.com/2026/12/14/ice-markwayne-mullin-surge-hires/",
+   "published": "2026-12-14T10:00:00+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Iranian-born deputy FM outlines Eisenkot's Iran priorities, calls for downfall of Islamic Republic",
-   "summary": "Devorah Sharifian Bachar, born Nazanin Sharifian in Tehran in 1982 to Iranian Jewish parents, moved to Israel with her family at the age of seven after they were smuggled out.",
-   "link": "https://www.jpost.com/israel-news/article-918000",
-   "published": "2026-12-13T10:38:06+00:00"
+   "headline": "FM Lapid ends diplomatic boycotts, says Israel can 'fight wars without losing world's support'",
+   "summary": "Yair Lapid stresses Palestinian state 'not feasible in the coming years' • FM pledges to expand Abraham Accords, rebuild bipartisan support in Washington, end diplomatic boycotts o",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918008",
+   "published": "2026-12-13T11:29:48+00:00"
+  },
+  {
+   "outlet": "The Jerusalem Post",
+   "headline": "Who will investigate October 7? How Israel's state commission of inquiry works - explainer",
+   "summary": "Should the cabinet approve the October 7 state commission of inquiry, it will determine the scope of the investigation, while Supreme Court President Isaac Amit will appoint its me",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918013",
+   "published": "2026-12-13T12:30:31+00:00"
+  },
+  {
+   "outlet": "The Jerusalem Post",
+   "headline": "Far-left Israeli lawmaker warns of ‘Judeo-Nazi danger’ after Netanyahu loses power",
+   "summary": "Ofer Cassif cited chants of “Death to Arabs” in Tel Aviv. Hours later, he invoked the Berlin prison that held Adolf Hitler’s deputy, Rudolf Hess.",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918054",
+   "published": "2026-12-13T17:31:49+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
@@ -605,24 +797,10 @@
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Iran's IRGC claims to have targeted US drone communication center in Kuwait - report",
-   "summary": "Earlier on Monday, Kuwait's army said its air defenses were responding to \"hostile\" drone threats, without providing further details.",
-   "link": "https://www.jpost.com/middle-east/iran-news/article-918087",
-   "published": "2026-12-14T03:52:57+00:00"
-  },
-  {
-   "outlet": "The Jerusalem Post",
    "headline": "F-35 Adir's 10th anniversary: A decade of historic combat firsts, from Gaza to Tehran's skies",
    "summary": "During Operations Rising Lion and Roaring Lion, the F-35 conducted many deep strikes inside Iran, making use of its stealth capabilities during long-range operations.",
    "link": "https://www.jpost.com/israel-news/defense-news/article-918074",
    "published": "2026-12-14T03:56:05+00:00"
-  },
-  {
-   "outlet": "The Jerusalem Post",
-   "headline": "Lapid must cash in on diplomatic momentum, while emphasizing Israel's security - editorial",
-   "summary": "Lapid, an apt choice for the delicate diplomatic dance Israel will need to navigate in the coming years, is right to capitalize on the momentum created by the new government’s rise",
-   "link": "https://www.jpost.com/opinion/article-918066",
-   "published": "2026-12-14T03:58:13+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
@@ -633,13 +811,6 @@
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Suspects in Paris Torah scroll theft ordered to remain in custody by French court",
-   "summary": "French prosecutors have yet to announce that they have identified an antisemitic motive for the theft. The whereabouts of the Torah scrolls remain unclear.",
-   "link": "https://www.jpost.com/diaspora/antisemitism/article-918089",
-   "published": "2026-12-14T04:42:00+00:00"
-  },
-  {
-   "outlet": "The Jerusalem Post",
    "headline": "Meta's Instagram, Facebook, WhatsApp down for thousands of users, Downdetector shows",
    "summary": "More than 32,900 users had reported problems with Instagram as of 11:36 p.m. ET (0436 GMT), according to Downdetector, which tracks outages by collecting status reports from severa",
    "link": "https://www.jpost.com/business-and-innovation/article-918091",
@@ -647,38 +818,10 @@
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "One dead, 50 feared trapped after coal mine explosion in India, gas buildup hampers rescue efforts",
-   "summary": "Rescue teams could not progress beyond level 13 of the mine because of the presence of carbon monoxide, coal mine operator Eastern Coalfields Limited (ECL) said in a statement.",
-   "link": "https://www.jpost.com/international/article-918092",
-   "published": "2026-12-14T05:38:59+00:00"
-  },
-  {
-   "outlet": "The Jerusalem Post",
-   "headline": "Three tankers ablaze after hitting naval mines in Strait of Hormuz, Iran's navy says",
-   "summary": "Three tankers caught fire and halted after striking naval mines in a restricted area in the eastern Strait of Hormuz on Monday, Iran's navy said, according to the semi-official Tas",
-   "link": "https://www.jpost.com/middle-east/iran-news/article-918096",
-   "published": "2026-12-14T06:33:50+00:00"
-  },
-  {
-   "outlet": "The Jerusalem Post",
-   "headline": "Gov’t unanimously approves state commission of inquiry into October 7, 1,164 days since massacre",
-   "summary": "Prime Minister Gadi Eisenkot is seeking an October 7 inquiry whose mandate would encompass his own four years as IDF chief of staff and Israel’s conduct in Gaza.",
+   "headline": "Gov’t unanimously approves October 7 state commission of inquiry, 1,164 days since massacre",
+   "summary": "The commission will investigate from August 2014 until January 2026, which includes PM Eisenkot's entire tenure as IDF chief (2015-2019).",
    "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918093",
    "published": "2026-12-14T06:39:07+00:00"
-  },
-  {
-   "outlet": "The Jerusalem Post",
-   "headline": "Trump looks beyond traditional Western allies as Central Asia takes center stage at G20 - analysis",
-   "summary": "US Secretary of State Marco Rubio attended events on Sunday with the leaders of Kazakhstan and Uzbekistan as the Trump administration expands its influence in new regions.",
-   "link": "https://www.jpost.com/international/article-918097",
-   "published": "2026-12-14T06:59:35+00:00"
-  },
-  {
-   "outlet": "The Jerusalem Post",
-   "headline": "Syrian, Iraqi security forces carry out counterterrorism operations against ISIS cells",
-   "summary": "Security forces across Syria and Iraq carried out a wave of raids targeting Islamic State hideouts and senior operatives over the weekend, leaving a Syrian special forces member de",
-   "link": "https://www.jpost.com/middle-east/isis-threat/article-918098",
-   "published": "2026-12-14T07:18:39+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
@@ -689,10 +832,38 @@
   },
   {
    "outlet": "The Jerusalem Post",
+   "headline": "New Syria agreement may see US, Saudi companies enter country's oil, gas sector",
+   "summary": "Four Saudi companies signed contracts today with Hunt International Middle East in Damascus to provide technical and operational services for oil and gas field development and prod",
+   "link": "https://www.jpost.com/business-and-innovation/energy-and-infrastructure/article-918101",
+   "published": "2026-12-14T07:49:25+00:00"
+  },
+  {
+   "outlet": "The Jerusalem Post",
    "headline": "IDF on heightened alert for terror attacks on Hamas anniversary despite popularity plummeting",
    "summary": "In recent weeks, Israeli forces have carried out preventive arrests of Hamas terror operatives, including individuals involved in incitement, a security official said.",
    "link": "https://www.jpost.com/israel-news/defense-news/article-918103",
    "published": "2026-12-14T07:58:58+00:00"
+  },
+  {
+   "outlet": "The Jerusalem Post",
+   "headline": "Huckabee’s praise for Lapid puts Netanyahu’s diplomatic legacy to the test - analysis",
+   "summary": "Washington has heard its fill of explanations in recent years about the constraints facing Israel’s PM. It is doubtful that the Americans will have much patience for hearing the sa",
+   "link": "https://www.jpost.com/israel-news/article-918105",
+   "published": "2026-12-14T08:14:35+00:00"
+  },
+  {
+   "outlet": "The Jerusalem Post",
+   "headline": "Iranian lawmaker calls Azerbaijan 'half a country' as Iran bans MPs over alleged Israel ties",
+   "summary": "According to the ministry, some of those on the list “operate under the guise of media activity,” while others are members of Azerbaijan’s State Committee on Work with Diaspora.",
+   "link": "https://www.jpost.com/middle-east/iran-news/article-918108",
+   "published": "2026-12-14T08:25:27+00:00"
+  },
+  {
+   "outlet": "The Jerusalem Post",
+   "headline": "Nir Barkat told Netanyahu to quit, now Likud is wondering if he wants the job - analysis",
+   "summary": "An unfulfilled promise, a reported bid to oust Benjamin Netanyahu, and a bitter primary set the stage for Barkat’s public break with the Likud leader. Now he must choose his next b",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918116",
+   "published": "2026-12-14T09:49:34+00:00"
   },
   {
    "outlet": "The Moscow Times",
@@ -707,6 +878,13 @@
    "summary": "Sergei Lavrov will lead a delegation of Russian officials, while President Vladimir Putin is expected to join the event by video link.",
    "link": "https://www.themoscowtimes.com/2026/12/14/fm-lavrov-arrives-in-miami-for-g20-summit-a812516",
    "published": "2026-12-14T08:56:55+00:00"
+  },
+  {
+   "outlet": "The Moscow Times",
+   "headline": "Britain Blames Russia’s FSB for June Cyberattack on Energy Sector",
+   "summary": "The British government claimed that the FSB unit responsible for the June attack had also targeted Poland’s power grid last December.",
+   "link": "https://www.themoscowtimes.com/2026/12/14/britain-blames-russias-fsb-for-june-cyberattack-on-energy-sector-a812517",
+   "published": "2026-12-14T09:45:27+00:00"
   }
  ]
 }
