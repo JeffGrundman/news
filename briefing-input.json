@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15T15:24:12.383939+00:00",
+ "built": "2026-12-15T16:47:50.659944+00:00",
  "window_hours": 24,
  "part": "briefing-input.json",
  "all_parts": [
@@ -17,25 +17,20 @@
   "CNBC",
   "Daily Maverick",
   "DW News",
-  "FactCheck.org"
+  "Foreign Policy",
+  "Good Good Good"
  ],
- "story_count": 137,
+ "story_count": 140,
  "feeds_with_problems": [
   "https://san.com/feed/: no items (page began: <!doctype html> <html lang=\"en\"> <head> \t<meta charset=\"utf-8\"> \t<meta name=\"vie)",
   "https://www.positive.news/feed/: HTTP 403",
+  "https://www.factcheck.org/feed/: HTTP 403",
   "https://www.thestar.com.my/rss/News/World: HTTP 404",
   "https://kyivindependent.com/feed/: HTTP 404",
   "https://www.timesofisrael.com/feed/: HTTP 403",
   "https://www.haaretz.com/cmlink/1.4605090: HTTP 403"
  ],
  "stories": [
-  {
-   "outlet": "Ars Technica",
-   "headline": "\"Zombie Planets\" appear to harbor life, but that may be an illusion",
-   "summary": "New study casts doubt on how we read atmospheric gases to find extraterrestrial life.",
-   "link": "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
-   "published": "2026-12-14T15:38:29+00:00"
-  },
   {
    "outlet": "Ars Technica",
    "headline": "The free Gemini Agent begins rolling out in Gemini app today",
@@ -135,11 +130,11 @@
    "published": "2026-12-15T14:55:42+00:00"
   },
   {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "Colombia seeks to extradite suspects to US over alleged plot to kill president",
-   "summary": "Colombia's government plans to extradite at least four suspects to the U.S. over an alleged assassination attempt on President Abelardo de la Espriella",
-   "link": "https://abcnews.com/International/wireStory/colombia-seeks-extradite-suspects-us-alleged-plot-kill-138907055",
-   "published": "2026-12-14T16:02:29+00:00"
+   "outlet": "Ars Technica",
+   "headline": "Arctic saw record greening, worsening ocean acidification in 2026",
+   "summary": "Arctic’s Pacific Basin is now the first ocean basin with extensive corrosive conditions.",
+   "link": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
+   "published": "2026-12-15T15:33:28+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
@@ -220,6 +215,13 @@
   },
   {
    "outlet": "Associated Press, via ABC News",
+   "headline": "India coal mine explosion kills 2 people and leaves at least 53 workers trapped",
+   "summary": "A powerful explosion at an underground coal mine in India’s eastern state of West Bengal has killed two people and left at least 53 workers trapped",
+   "link": "https://abcnews.com/International/wireStory/india-coal-mine-explosion-kills-2-people-leaves-138896871",
+   "published": "2026-12-15T07:09:52+00:00"
+  },
+  {
+   "outlet": "Associated Press, via ABC News",
    "headline": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
    "summary": "Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics",
    "link": "https://abcnews.com/International/wireStory/cyberattack-leaves-shelves-empty-halts-online-shopping-australias-138931969",
@@ -276,24 +278,17 @@
   },
   {
    "outlet": "Associated Press, via ABC News",
-   "headline": "Sudanese military drone strikes on a paramilitary camp in Darfur kill at least 160, officials say",
-   "summary": "Sudanese officials say that military drone strikes hit a paramilitary camp in Sudan’s western region of Darfur and killed at least 160 fighters",
-   "link": "https://abcnews.com/International/wireStory/sudanese-military-drone-strikes-paramilitary-camp-darfur-kill-138936541",
-   "published": "2026-12-15T13:38:54+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
-   "headline": "Russia says prisoner swap with Ukraine is underway, though Kyiv has not confirmed it",
-   "summary": "The Russian Defense Ministry says Moscow and Kyiv are exchanging at least 500 prisoners of war each",
-   "link": "https://abcnews.com/International/wireStory/biggest-prisoner-swap-russia-ukraine-war-expected-place-138933195",
-   "published": "2026-12-15T14:36:14+00:00"
-  },
-  {
-   "outlet": "Associated Press, via ABC News",
    "headline": "Producer prices dropped 0.1% last month, but inflation remains high",
    "summary": "U.S. wholesale prices fell last month as energy prices dropped sharply",
    "link": "https://abcnews.com/Business/wireStory/producer-prices-dropped-01-month-plunging-energy-prices-138937782",
    "published": "2026-12-15T14:40:23+00:00"
+  },
+  {
+   "outlet": "Associated Press, via ABC News",
+   "headline": "Russia and Ukraine say major prisoner swap is underway, exchanging 500 from each side",
+   "summary": "Russia and Ukraine say they have exchanged at least 500 prisoners of war from each side, in the first stage of a large-scale swap that was negotiated at U.S.-mediated talks last mo",
+   "link": "https://abcnews.com/International/wireStory/biggest-prisoner-swap-russia-ukraine-war-expected-place-138933195",
+   "published": "2026-12-15T16:18:17+00:00"
   },
   {
    "outlet": "BBC News",
@@ -354,7 +349,7 @@
   {
    "outlet": "BBC News",
    "headline": "'Some of them I do not like': Trump on G20 leaders",
-   "summary": "Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
+   "summary": "Donald Trump hosted a banquet at Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
    "link": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-15T07:42:28+00:00"
   },
@@ -444,13 +439,6 @@
   },
   {
    "outlet": "BBC News",
-   "headline": "Russia and Ukraine to swap 3,000 prisoners in largest exchange of war",
-   "summary": "The exchange will take place in Belarus on Tuesday and Wednesday, after the swap was agreed during talks in Abu Dhabi last month.",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-15T13:18:32+00:00"
-  },
-  {
-   "outlet": "BBC News",
    "headline": "Water firms to cut bills by £209m over poor performance, Ofwat says",
    "summary": "Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat.",
    "link": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss",
@@ -476,6 +464,20 @@
    "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
    "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-15T15:06:25+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
+   "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-15T15:28:02+00:00"
+  },
+  {
+   "outlet": "BBC News",
+   "headline": "Ursid meteor shower to light up the night sky this week",
+   "summary": "How, when and where can I best view the Ursid meteor shower?",
+   "link": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-15T16:26:57+00:00"
   },
   {
    "outlet": "BNO News",
@@ -657,7 +659,14 @@
    "headline": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
    "summary": "The company specifically cited a $5 billion year-over-year revenue hit next year from the loss of exclusivity of certain older products.",
    "link": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
-   "published": "2026-12-15T15:23:46+00:00"
+   "published": "2026-12-15T15:45:20+00:00"
+  },
+  {
+   "outlet": "CNBC",
+   "headline": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
+   "summary": "Airbus is expanding its factory footprint in North Carolina and will increase production of fuselages for its A350 wide-body airplanes.",
+   "link": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html",
+   "published": "2026-12-15T16:13:49+00:00"
   },
   {
    "outlet": "Daily Maverick",
@@ -843,9 +852,9 @@
   },
   {
    "outlet": "DW News",
-   "headline": "G20 Summit: Germany's Merz calls out Russia over Ukraine war",
-   "summary": "European leaders, including Germany's Friedrich Merz, called out Russia's Vladimir Putin for his war on Ukraine. Russia's Vladimir Putin, appearing by video, denied invading Ukrain",
-   "link": "https://www.dw.com/en/g20-summit-germany-s-merz-calls-out-russia-over-ukraine-war/live-80214236?maca=en-rss-en-all-1573-rdf",
+   "headline": "G20: Germany's Merz says EU is raising pressure on Moscow",
+   "summary": "Ukraine, Europe and the US are available to send their delegates to the UAE or Switzerland for peace talks with Russia \"at any time,\" said German Chancellor Friedrich Merz from the",
+   "link": "https://www.dw.com/en/g20-germany-s-merz-says-eu-is-raising-pressure-on-moscow/live-80214236?maca=en-rss-en-all-1573-rdf",
    "published": "2026-12-14T20:58:00+00:00"
   },
   {
@@ -982,11 +991,25 @@
    "published": "2026-12-15T14:35:00+00:00"
   },
   {
-   "outlet": "FactCheck.org",
-   "headline": "Trump’s False, Unsupported Claims About Interest Rates",
-   "summary": "Prior to the Federal Reserve announcing an increase in its benchmark interest rate on Dec. 9, President Donald Trump said that rates should be cut while making unsubstantiated clai",
-   "link": "https://www.factcheck.org/2026/12/trumps-false-unsupported-claims-about-interest-rates/",
-   "published": "2026-12-14T23:19:16+00:00"
+   "outlet": "Foreign Policy",
+   "headline": "Empty Chairs Foster Divisions at G-20",
+   "summary": "Trump defends inviting Putin to the summit while snubbing Zelensky and Ramaphosa.",
+   "link": "https://foreignpolicy.com/2026/12/14/g20-summit-miami-trump-invites-putin-zelensky-russia-ukraine-ramaphosa/",
+   "published": "2026-12-14T22:08:29+00:00"
+  },
+  {
+   "outlet": "Foreign Policy",
+   "headline": "Trump Wants a Stronger Government in Baghdad to Counter Iran—But It Could Backfire",
+   "summary": "Stability in Iraq has rested on a federalist system that diffuses power.",
+   "link": "https://foreignpolicy.com/2026/12/15/trump-baghdad-iraq-iran-war-kurds-zaidi/",
+   "published": "2026-12-15T12:00:43+00:00"
+  },
+  {
+   "outlet": "Good Good Good",
+   "headline": "Strippers are the No. 1 donor of toys for this children’s hospital in Portland, with over $250,000 raised",
+   "summary": "The annual Holiday event mixes dancing, singing, comedy, and live auctions all in the name of a good cause.",
+   "link": "https://www.goodgoodgood.co/articles/tatas-for-toys-interview-2026",
+   "published": "2026-12-14T20:12:00+00:00"
   }
  ]
 }

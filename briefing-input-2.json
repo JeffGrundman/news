@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15T15:24:12.383939+00:00",
+ "built": "2026-12-15T16:47:50.659944+00:00",
  "window_hours": 24,
  "part": "briefing-input-2.json",
  "all_parts": [
@@ -8,9 +8,6 @@
   "briefing-input-3.json"
  ],
  "outlets_here": [
-  "Foreign Policy",
-  "Fortune",
-  "Good Good Good",
   "Inside Climate News",
   "KFF Health News",
   "National Review",
@@ -22,116 +19,20 @@
   "Reason",
   "Science News",
   "Semafor",
-  "STAT"
+  "STAT",
+  "The Conversation"
  ],
- "story_count": 144,
+ "story_count": 143,
  "feeds_with_problems": [
   "https://san.com/feed/: no items (page began: <!doctype html> <html lang=\"en\"> <head> \t<meta charset=\"utf-8\"> \t<meta name=\"vie)",
   "https://www.positive.news/feed/: HTTP 403",
+  "https://www.factcheck.org/feed/: HTTP 403",
   "https://www.thestar.com.my/rss/News/World: HTTP 404",
   "https://kyivindependent.com/feed/: HTTP 404",
   "https://www.timesofisrael.com/feed/: HTTP 403",
   "https://www.haaretz.com/cmlink/1.4605090: HTTP 403"
  ],
  "stories": [
-  {
-   "outlet": "Foreign Policy",
-   "headline": "Europe’s ‘China Shock’ Is Really a German Malaise",
-   "summary": "An economy betting the house on cars isn’t ready to compete in future markets.",
-   "link": "https://foreignpolicy.com/2026/12/14/europe-germany-china-shock-eu-economy-electric-cars-quotas-trade/",
-   "published": "2026-12-14T15:26:24+00:00"
-  },
-  {
-   "outlet": "Foreign Policy",
-   "headline": "Empty Chairs Foster Divisions at G-20",
-   "summary": "Trump defends inviting Putin to the summit while snubbing Zelensky and Ramaphosa.",
-   "link": "https://foreignpolicy.com/2026/12/14/g20-summit-miami-trump-invites-putin-zelensky-russia-ukraine-ramaphosa/",
-   "published": "2026-12-14T22:08:29+00:00"
-  },
-  {
-   "outlet": "Foreign Policy",
-   "headline": "Trump Wants a Stronger Government in Baghdad to Counter Iran—But It Could Backfire",
-   "summary": "Stability in Iraq has rested on a federalist system that diffuses power.",
-   "link": "https://foreignpolicy.com/2026/12/15/trump-baghdad-iraq-iran-war-kurds-zaidi/",
-   "published": "2026-12-15T12:00:43+00:00"
-  },
-  {
-   "outlet": "Fortune",
-   "headline": "‘We have never seen a threat environment like this before’: Dozens of publicly traded companies targeted in massive series of AI cyber attacks",
-   "summary": "Everything you need to know before you reach the office this morning.",
-   "link": "https://fortune.com/2026/12/15/companies-targeted-in-ai-cyber-attacks/",
-   "published": "2026-12-15T11:24:23+00:00"
-  },
-  {
-   "outlet": "Fortune",
-   "headline": "Reports that the American Dream has died are greatly exaggerated, according to a new report—in fact, 65% say they’re already achieving it",
-   "summary": "\"Americans are in strong agreement that our country needs to become more meritocratic,\" the report reads.",
-   "link": "https://fortune.com/2026/12/15/american-dream-new-report-school-housing-affordability/",
-   "published": "2026-12-15T11:41:27+00:00"
-  },
-  {
-   "outlet": "Fortune",
-   "headline": "The hardest part of autonomous driving might be managing humans",
-   "summary": "What a 53-minute Waymo ride reveals",
-   "link": "https://fortune.com/2026/12/15/waymo-ride-autonomous-driving-human-oversight-ai-management/",
-   "published": "2026-12-15T12:00:00+00:00"
-  },
-  {
-   "outlet": "Fortune",
-   "headline": "AI-driven universal basic income: a universally bad idea",
-   "summary": "UBI would do far more harm than good",
-   "link": "https://fortune.com/2026/12/15/ai-universal-basic-income-ubi-global-competition/",
-   "published": "2026-12-15T12:00:00+00:00"
-  },
-  {
-   "outlet": "Fortune",
-   "headline": "Current price of oil as of December 15, 2026",
-   "summary": "When oil prices change, it affects your energy costs—and even the price of everyday items. Here’s why.",
-   "link": "https://fortune.com/article/price-of-oil-12-15-2026/",
-   "published": "2026-12-15T12:00:00+00:00"
-  },
-  {
-   "outlet": "Fortune",
-   "headline": "Kids’ feeds are triggering eating disorders. TikTok’s $300 million settlement won’t help them",
-   "summary": "Where settlement money goes decides who it protects",
-   "link": "https://fortune.com/2026/12/15/tiktok-settlement-park-service-kids-privacy-eating-disorders/",
-   "published": "2026-12-15T12:30:00+00:00"
-  },
-  {
-   "outlet": "Fortune",
-   "headline": "Retirement isn’t one transition. Your financial plan should reflect that",
-   "summary": "No retirement will follow a single, predictable path",
-   "link": "https://fortune.com/2026/12/15/retirement-financial-plan-longevity-flexibility-guardian/",
-   "published": "2026-12-15T13:00:00+00:00"
-  },
-  {
-   "outlet": "Fortune",
-   "headline": "Gen Z’s One Piece flag and the new geography of rebellion: how social media is reshaping youth protest",
-   "summary": "A generation both more global and more fractured",
-   "link": "https://fortune.com/2026/12/15/gen-z-youth-protest-one-piece-flag-social-media-microcultures/",
-   "published": "2026-12-15T13:30:00+00:00"
-  },
-  {
-   "outlet": "Fortune",
-   "headline": "Vietnam and India dodge 35% and 25% Trump tariffs by pledging billions for Boeing jets, U.S. chips, and defense gear",
-   "summary": "Neither pact is final, and India calls its deal an “intention to purchase”—yet both show what Asia may need to do to avoid steeper U.S. duties.",
-   "link": "https://fortune.com/2026/12/15/vietnam-india-trump-tariffs-boeing-chip-deals/",
-   "published": "2026-12-15T13:35:37+00:00"
-  },
-  {
-   "outlet": "Fortune",
-   "headline": "Warren Buffett’s will leaves $2 million to former Berkshire CFO Marc Hamburg as he prepares to retire after 40 years",
-   "summary": "The late Berkshire chairman’s will also gives every Omaha headquarters employee at least $100,000, according to reports.",
-   "link": "https://fortune.com/2026/12/15/warren-buffett-will-2-million-former-berkshire-cfo-marc-hamburg-retire-40-years/",
-   "published": "2026-12-15T14:04:22+00:00"
-  },
-  {
-   "outlet": "Good Good Good",
-   "headline": "Strippers are the No. 1 donor of toys for this children’s hospital in Portland, with over $250,000 raised",
-   "summary": "The annual Holiday event mixes dancing, singing, comedy, and live auctions all in the name of a good cause.",
-   "link": "https://www.goodgoodgood.co/articles/tatas-for-toys-interview-2026",
-   "published": "2026-12-14T20:12:00+00:00"
-  },
   {
    "outlet": "Inside Climate News",
    "headline": "Why Climate Models Underestimate the Risk of Extreme Weather",
@@ -190,13 +91,6 @@
   },
   {
    "outlet": "National Review",
-   "headline": "The Perverse Wish Fathering the Democrats’ Hope for a ‘Multipolar World’",
-   "summary": "Democrats insist the post-American world is upon us because that’s what they want.",
-   "link": "https://www.nationalreview.com/article/the-perverse-wish-fathering-the-democrats-hope-for-a-multipolar-world",
-   "published": "2026-12-14T15:37:20+00:00"
-  },
-  {
-   "outlet": "National Review",
    "headline": "Maxine Waters: A Walking Billboard for Term Limits",
    "summary": "House Democrats elevate a loudmouth radical.",
    "link": "https://www.nationalreview.com/article/maxine-waters-a-walking-billboard-for-term-limits",
@@ -229,6 +123,13 @@
    "summary": "I believe that my daughter and so many others would be here today if adequate protections had been in place.",
    "link": "https://www.nationalreview.com/article/no-excuses-for-delay-on-kids-online-safety",
    "published": "2026-12-15T11:00:00+00:00"
+  },
+  {
+   "outlet": "National Review",
+   "headline": "Is the Christmas Story About Immigration?",
+   "summary": "It was probably only a matter of time before the guy who said God is nonbinary portrayed Jesus as undocumented.",
+   "link": "https://www.nationalreview.com/article/is-the-christmas-story-about-immigration",
+   "published": "2026-12-15T16:32:52+00:00"
   },
   {
    "outlet": "NPR",
@@ -288,13 +189,6 @@
   },
   {
    "outlet": "NPR",
-   "headline": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
-   "summary": "A sweeping study of nearly 10 million American founders suggests early-career experience may matter more than financing in determining who starts a successful business.",
-   "link": "https://www.npr.org/sections/planet-money/2026/12/15/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
-   "published": "2026-12-15T11:30:00+00:00"
-  },
-  {
-   "outlet": "NPR",
    "headline": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
    "summary": "Trump barred South Africa's President Cyril Ramaphosa from the summit after a dispute over race politics. And, a 17-year-old is facing second-degree murder charges for the fatal at",
    "link": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
@@ -306,27 +200,6 @@
    "summary": "The explosion Sunday evening ripped through the mine in the state's Kulti area near the city of Asansol.",
    "link": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
    "published": "2026-12-15T13:58:16+00:00"
-  },
-  {
-   "outlet": "PBS NewsHour",
-   "headline": "Russia announces 3 holiday ceasefires in Ukraine, urges Kyiv to reciprocate",
-   "summary": "Russia's military will pause hostilities with Ukraine during three 48-hour ceasefires covering the Christmas and New Year's holidays, Russia's Defense Ministry announced on Monday.",
-   "link": "https://www.pbs.org/newshour/world/russia-announces-3-holiday-ceasefires-in-ukraine-urges-kyiv-to-reciprocate",
-   "published": "2026-12-14T19:24:59+00:00"
-  },
-  {
-   "outlet": "PBS NewsHour",
-   "headline": "Residents venture into homes near Serbia factory blast site",
-   "summary": "Residents faced the devastation of their small town ravaged by a series of blasts on weekend at an explosives factory outside Serbia's capital Belgrade.",
-   "link": "https://www.pbs.org/newshour/world/residents-venture-into-homes-near-serbia-factory-blast-site",
-   "published": "2026-12-14T19:50:17+00:00"
-  },
-  {
-   "outlet": "PBS NewsHour",
-   "headline": "Despite Trump's move, law schools predict American Bar Association will keep accrediting",
-   "summary": "The U.S. Department of Education's announcement that it is dropping federal recognition of the American Bar Association's accrediting arm angered Democratic lawmakers, although law",
-   "link": "https://www.pbs.org/newshour/politics/despite-trumps-move-law-schools-predict-american-bar-association-will-keep-accrediting",
-   "published": "2026-12-14T20:30:40+00:00"
   },
   {
    "outlet": "PBS NewsHour",
@@ -448,6 +321,27 @@
    "published": "2026-12-14T23:55:16+00:00"
   },
   {
+   "outlet": "PBS NewsHour",
+   "headline": "WATCH LIVE: Trump expected to push world leaders for more energy production, AI advancement at G20",
+   "summary": "The agenda is aimed at promoting collaboration and unity on those issues after an opening day that revealed divisions and competing priorities.",
+   "link": "https://www.pbs.org/newshour/world/watch-live-trump-expected-to-push-world-leaders-for-more-energy-production-ai-advancement-at-g20",
+   "published": "2026-12-15T15:21:31+00:00"
+  },
+  {
+   "outlet": "PBS NewsHour",
+   "headline": "WATCH: 'Welcome back.' Ohio's Sherrod Brown sworn in as senator after winning back a seat",
+   "summary": "Brown's swearing-in Tuesday cuts into Republicans' already narrow majority as they labor to pass key legislation in their final weeks in control of the chamber.",
+   "link": "https://www.pbs.org/newshour/politics/watch-welcome-back-ohios-sherrod-brown-sworn-in-as-senator-after-winning-back-a-seat",
+   "published": "2026-12-15T16:01:27+00:00"
+  },
+  {
+   "outlet": "PBS NewsHour",
+   "headline": "WATCH: Trump signs declaration with leaders from Armenia, Azerbaijan and others at G20",
+   "summary": "President Donald Trump got a laugh from the leaders of the South Caucusus countries as he introduced them on Tuesday with less-than-flattering language.",
+   "link": "https://www.pbs.org/newshour/world/watch-trump-signs-declaration-with-leaders-from-armenia-azerbaijan-and-others-at-g20",
+   "published": "2026-12-15T16:39:33+00:00"
+  },
+  {
    "outlet": "Politico",
    "headline": "Poll: Americans want a 2028 nominee they agree with — rather than someone they think can win",
    "summary": "That raises fresh questions about just how much the “electability” debate will shape the presidential race.",
@@ -467,20 +361,6 @@
    "summary": "",
    "link": "https://www.politico.com/video/2026/12/15/diplomacy-by-day-glitz-by-night-2254342",
    "published": "2026-12-15T10:45:00+00:00"
-  },
-  {
-   "outlet": "Politico Europe",
-   "headline": "Die gebrochenen Wahlversprechen des Ulrich Siegmund",
-   "summary": "Ulrich Siegmunds erste Woche an der Macht in Sachsen-Anhalt gleicht einem harten Realitätscheck. Zwar feiert der AfD-Regierungschef sein 100-Tage-Programm, doch erste zentrale Wahl",
-   "link": "https://www.politico.eu/podcast/berlin-playbook-podcast/die-gebrochenen-wahlversprechen-des-ulrich-siegmund/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "published": "2026-12-15T04:30:00+00:00"
-  },
-  {
-   "outlet": "Politico Europe",
-   "headline": "Trump’s G20 unnerves Europe",
-   "summary": "Russia is making its presence felt at the G20 summit in Miami, where Donald Trump’s warm welcome to Moscow is unsettling Europeans. Reporting from the summit, Zoya Sheftalovich tel",
-   "link": "https://www.politico.eu/podcast/brussels-playbook-podcast/trumps-g20-unnerves-europe/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "published": "2026-12-15T05:05:00+00:00"
   },
   {
    "outlet": "Politico Europe",
@@ -537,6 +417,20 @@
    "summary": "One ring to bring them all — and in Belgium bind them.",
    "link": "https://www.politico.eu/article/lord-of-the-rings-right-wing-meloni-le-pen-tolkien-event/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
    "published": "2026-12-15T14:24:07+00:00"
+  },
+  {
+   "outlet": "Politico Europe",
+   "headline": "Merz trashes Putin’s G20 appearance as ‘a complete failure’",
+   "summary": "The G20 summit resulted in a broad call on Moscow to finally agree to peace talks, the German chancellor said.",
+   "link": "https://www.politico.eu/article/germany-friedrich-merz-on-vladimir-putin-g20-appearance-failure/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "published": "2026-12-15T15:44:49+00:00"
+  },
+  {
+   "outlet": "Politico Europe",
+   "headline": "Trump-sanctioned ICC pleads for banking lifeline",
+   "summary": "Time is running out for the International Criminal Court to find a safe haven from U.S. sanctions.",
+   "link": "https://www.politico.eu/article/donald-trump-sanctions-icc-european-banking-lifeline/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "published": "2026-12-15T16:12:03+00:00"
   },
   {
    "outlet": "ProPublica",
@@ -729,13 +623,6 @@
   },
   {
    "outlet": "Science News",
-   "headline": "The number of U.S. kids dying from drug overdoses has fallen sharply",
-   "summary": "A drop in overall drug overdose deaths began in 2022, while fentanyl-related deaths peaked in 2023 before plunging over 50 percent among adolescents.",
-   "link": "https://www.sciencenews.org/article/adolescents-fentanyl-overdose-deaths",
-   "published": "2026-12-14T16:00:00+00:00"
-  },
-  {
-   "outlet": "Science News",
    "headline": "Exercise is a potent medicine",
    "summary": "When it comes to longevity, scientists argue that physical activity gives you more bang for your buck than a healthy diet.",
    "link": "https://www.sciencenews.org/article/exercise-activity-health-life-benefits",
@@ -747,20 +634,6 @@
    "summary": "Physicist Dan Hooper defends his field in the new book The Attack of the Science Populists .",
    "link": "https://www.sciencenews.org/article/physics-populist-ideas-social-media",
    "published": "2026-12-15T14:30:00+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Chip-backed debt deals surpass $200B: FT",
-   "summary": "Nearly all of that money was raised this year, the Financial Times found.",
-   "link": "https://www.semafor.com/article/12/14/2026/chip-backed-debt-deals-surpass-200b-ft",
-   "published": "2026-12-14T22:17:50+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Banks give optimistic outlook for 2027",
-   "summary": "“We expect the script to flip in 2027,” Société Générale’s head of US equities said.",
-   "link": "https://www.semafor.com/article/12/14/2026/banks-give-optimistic-outlook-for-2027",
-   "published": "2026-12-14T22:24:11+00:00"
   },
   {
    "outlet": "Semafor",
@@ -924,11 +797,18 @@
    "published": "2026-12-15T14:17:46+00:00"
   },
   {
-   "outlet": "STAT",
-   "headline": "STAT+: Bristol Myers Squibb is facing a big year. For its new R&D chief, it’s personal",
-   "summary": "Bristol Myers Squibb's incoming head of R&D entered drug development after watching cancer patients die and seeing his father suffer dementia. For him, the work is personal.",
-   "link": "https://www.statnews.com/2026/12/14/bristol-myers-squibb-facing-big-year-cristian-massacesi/?utm_campaign=rss",
-   "published": "2026-12-14T15:55:48+00:00"
+   "outlet": "Semafor",
+   "headline": "Trump's tenuous energy détente with China",
+   "summary": "Despite US President Donald Trump’s professed desire to extend a trade truce with Chinese leader Xi Jinping, energy remains a touchy subject.",
+   "link": "https://www.semafor.com/article/12/15/2026/trumps-tenuous-energy-detente-with-china",
+   "published": "2026-12-15T15:29:15+00:00"
+  },
+  {
+   "outlet": "Semafor",
+   "headline": "A 'readable history' of a global currency",
+   "summary": "Brendan Greeley reaches back to the origins of the American dollar to argue that its position as a global currency is fleeting at best.",
+   "link": "https://www.semafor.com/article/12/15/2026/a-readable-history-of-a-global-currency",
+   "published": "2026-12-15T16:39:55+00:00"
   },
   {
    "outlet": "STAT",
@@ -1041,6 +921,118 @@
    "summary": "The House passed a major health package, and the Senate prepares to vote on a delay to SNAP cuts.",
    "link": "https://www.statnews.com/2026/12/15/major-healthcare-policy-package-passes-house-dc-diagnosis/?utm_campaign=rss",
    "published": "2026-12-15T15:04:02+00:00"
+  },
+  {
+   "outlet": "STAT",
+   "headline": "Congress bans disability discrimination in organ transplants",
+   "summary": "Congress passed the Charlotte Woodward Organ Transplant Discrimination Prevention Act, which bans entities that offer organ transplant services and receive federal dollars from den",
+   "link": "https://www.statnews.com/2026/12/15/health-news-congress-bans-disability-discrimination-in-organ-transplants/?utm_campaign=rss",
+   "published": "2026-12-15T15:24:11+00:00"
+  },
+  {
+   "outlet": "STAT",
+   "headline": "STAT+: Novartis drug cleared for severe autoimmune disease",
+   "summary": "Novartis's drug Khondaya has won FDA approval as a treatment for Sjögren's disease, becoming the first targeted drug for the autoimmune condition.",
+   "link": "https://www.statnews.com/2026/12/15/biotech-news-novartis-drug-cleared-for-severe-autoimmune-disease/?utm_campaign=rss",
+   "published": "2026-12-15T15:28:47+00:00"
+  },
+  {
+   "outlet": "STAT",
+   "headline": "STAT+: Medicare’s obesity drug pilot cost almost $900 million in five months, attracts 1.1 million seniors",
+   "summary": "The government is on track to spend billions to offer weight-loss drugs in a Medicare pilot program.",
+   "link": "https://www.statnews.com/2026/12/15/medicare-50-dollar-weight-loss-drug-program-tops-1-million-enrollees/?utm_campaign=rss",
+   "published": "2026-12-15T16:27:47+00:00"
+  },
+  {
+   "outlet": "STAT",
+   "headline": "STAT+: FDA grants broad approval to Grail’s cancer detection blood test",
+   "summary": "The FDA for the first time has approved a test meant to screen for multiple types of cancer, green-lighting the Galleri test developed by Grail.",
+   "link": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/?utm_campaign=rss",
+   "published": "2026-12-15T16:45:31+00:00"
+  },
+  {
+   "outlet": "The Conversation",
+   "headline": "How a 1988 videocassette law became the Supreme Court’s new weapon against online tracking",
+   "summary": "What you watch can reveal a lot about you. A Supreme Court ruling gives more people a way to protect that information.",
+   "link": "https://theconversation.com/how-a-1988-videocassette-law-became-the-supreme-courts-new-weapon-against-online-tracking-298980",
+   "published": "2026-12-14T20:53:18+00:00"
+  },
+  {
+   "outlet": "The Conversation",
+   "headline": "Trump administration’s crackdown on American Bar Association is about more than law school standards",
+   "summary": "The Trump administration is not the first to question the American Bar Association’s accreditation practices, though it is the first to end its accreditation role.",
+   "link": "https://theconversation.com/trump-administrations-crackdown-on-american-bar-association-is-about-more-than-law-school-standards-299125",
+   "published": "2026-12-14T22:03:28+00:00"
+  },
+  {
+   "outlet": "The Conversation",
+   "headline": "Studying spotted lanternflies’ pee could help researchers devise ways to control these invasive insects",
+   "summary": "Thanks to consuming a more sugary diet than some of their insect cousins do, spotted lanternflies have evolved their own way to get rid of extra liquid.",
+   "link": "https://theconversation.com/studying-spotted-lanternflies-pee-could-help-researchers-devise-ways-to-control-these-invasive-insects-299046",
+   "published": "2026-12-15T13:36:11+00:00"
+  },
+  {
+   "outlet": "The Conversation",
+   "headline": "E-bike and e-scooter injuries in children rising sharply across the US - new research",
+   "summary": "Kids injured on e-bikes or e-scooters were at least twice as likely as kids hurt riding nonmotorized bikes to need intensive care, surgery for fractures or other serious interventi",
+   "link": "https://theconversation.com/e-bike-and-e-scooter-injuries-in-children-rising-sharply-across-the-us-new-research-298193",
+   "published": "2026-12-15T13:39:49+00:00"
+  },
+  {
+   "outlet": "The Conversation",
+   "headline": "Supreme Court’s silence on laws about the Ten Commandments adds to confusion over religion in schools",
+   "summary": "The court has allowed Texas’ and Louisiana’s laws to stand. The bigger question, though – about whether requirements to post the Ten Commandments in schools are constitutional – is",
+   "link": "https://theconversation.com/supreme-courts-silence-on-laws-about-the-ten-commandments-adds-to-confusion-over-religion-in-schools-299165",
+   "published": "2026-12-15T13:40:02+00:00"
+  },
+  {
+   "outlet": "The Conversation",
+   "headline": "NASA is narrowing down potential sites for its lunar return – here’s how space agencies decide where to land",
+   "summary": "From meteor collisions and treacherous terrain to scientific gold mines, space agencies have to consider a variety of factors.",
+   "link": "https://theconversation.com/nasa-is-narrowing-down-potential-sites-for-its-lunar-return-heres-how-space-agencies-decide-where-to-land-292554",
+   "published": "2026-12-15T13:40:15+00:00"
+  },
+  {
+   "outlet": "The Conversation",
+   "headline": "Dentistry, violence, proteins and species interbreeding – here are 2026’s biggest discoveries in human evolution",
+   "summary": "Two human evolution researchers highlight the most exciting finds in their field from the past year.",
+   "link": "https://theconversation.com/dentistry-violence-proteins-and-species-interbreeding-here-are-2026s-biggest-discoveries-in-human-evolution-295613",
+   "published": "2026-12-15T13:40:30+00:00"
+  },
+  {
+   "outlet": "The Conversation",
+   "headline": "The Republican Party is becoming more of a men’s club",
+   "summary": "The increasingly male face of Republican political leaders raises questions about the party’s ability to understand, speak to and address the concerns of women voters.",
+   "link": "https://theconversation.com/the-republican-party-is-becoming-more-of-a-mens-club-297978",
+   "published": "2026-12-15T13:40:50+00:00"
+  },
+  {
+   "outlet": "The Conversation",
+   "headline": "Why urban rivers are Appalachia’s most unlikely biodiversity hot spots",
+   "summary": "The rivers richest in aquatic life aren’t always the most pristine, and often they’re urban. That means they’re frequently missed when states create protected areas.",
+   "link": "https://theconversation.com/why-urban-rivers-are-appalachias-most-unlikely-biodiversity-hot-spots-296938",
+   "published": "2026-12-15T13:41:08+00:00"
+  },
+  {
+   "outlet": "The Conversation",
+   "headline": "Greening vacant Philly lots can reduce neighborhood crime for a decade or more",
+   "summary": "Researchers followed up on the effects of a greening intervention in Philly in 2013 and found the benefits have endured.",
+   "link": "https://theconversation.com/greening-vacant-philly-lots-can-reduce-neighborhood-crime-for-a-decade-or-more-297967",
+   "published": "2026-12-15T13:41:57+00:00"
+  },
+  {
+   "outlet": "The Conversation",
+   "headline": "King tides are returning to California for Christmas – here’s how El Niño, storms and sea-level rise combine to supercharge the damage",
+   "summary": "Today’s king tide is tomorrow’s ordinary high tide.",
+   "link": "https://theconversation.com/king-tides-are-returning-to-california-for-christmas-heres-how-el-nino-storms-and-sea-level-rise-combine-to-supercharge-the-damage-299049",
+   "published": "2026-12-15T13:42:21+00:00"
+  },
+  {
+   "outlet": "The Conversation",
+   "headline": "Ketamine is a confusingly effective ‘miracle drug’ for depression – a neuroscientist explains its curious biochemistry",
+   "summary": "A single low dose of ketamine can have drastic effects. How exactly it changes the brain is an open question.",
+   "link": "https://theconversation.com/ketamine-is-a-confusingly-effective-miracle-drug-for-depression-a-neuroscientist-explains-its-curious-biochemistry-297395",
+   "published": "2026-12-15T13:42:34+00:00"
   }
  ]
 }

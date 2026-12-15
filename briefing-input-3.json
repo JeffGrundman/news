@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15T15:24:12.383939+00:00",
+ "built": "2026-12-15T16:47:50.659944+00:00",
  "window_hours": 24,
  "part": "briefing-input-3.json",
  "all_parts": [
@@ -8,7 +8,6 @@
   "briefing-input-3.json"
  ],
  "outlets_here": [
-  "The Conversation",
   "The Diplomat",
   "The Dispatch",
   "The Guardian",
@@ -16,107 +15,17 @@
   "The Jerusalem Post",
   "The Moscow Times"
  ],
- "story_count": 84,
+ "story_count": 74,
  "feeds_with_problems": [
   "https://san.com/feed/: no items (page began: <!doctype html> <html lang=\"en\"> <head> \t<meta charset=\"utf-8\"> \t<meta name=\"vie)",
   "https://www.positive.news/feed/: HTTP 403",
+  "https://www.factcheck.org/feed/: HTTP 403",
   "https://www.thestar.com.my/rss/News/World: HTTP 404",
   "https://kyivindependent.com/feed/: HTTP 404",
   "https://www.timesofisrael.com/feed/: HTTP 403",
   "https://www.haaretz.com/cmlink/1.4605090: HTTP 403"
  ],
  "stories": [
-  {
-   "outlet": "The Conversation",
-   "headline": "How a 1988 videocassette law became the Supreme Court’s new weapon against online tracking",
-   "summary": "What you watch can reveal a lot about you. A Supreme Court ruling gives more people a way to protect that information.",
-   "link": "https://theconversation.com/how-a-1988-videocassette-law-became-the-supreme-courts-new-weapon-against-online-tracking-298980",
-   "published": "2026-12-14T20:53:18+00:00"
-  },
-  {
-   "outlet": "The Conversation",
-   "headline": "Trump administration’s crackdown on American Bar Association is about more than law school standards",
-   "summary": "The Trump administration is not the first to question the American Bar Association’s accreditation practices, though it is the first to end its accreditation role.",
-   "link": "https://theconversation.com/trump-administrations-crackdown-on-american-bar-association-is-about-more-than-law-school-standards-299125",
-   "published": "2026-12-14T22:03:28+00:00"
-  },
-  {
-   "outlet": "The Conversation",
-   "headline": "Studying spotted lanternflies’ pee could help researchers devise ways to control these invasive insects",
-   "summary": "Thanks to consuming a more sugary diet than some of their insect cousins do, spotted lanternflies have evolved their own way to get rid of extra liquid.",
-   "link": "https://theconversation.com/studying-spotted-lanternflies-pee-could-help-researchers-devise-ways-to-control-these-invasive-insects-299046",
-   "published": "2026-12-15T13:36:11+00:00"
-  },
-  {
-   "outlet": "The Conversation",
-   "headline": "E-bike and e-scooter injuries in children rising sharply across the US - new research",
-   "summary": "Kids injured on e-bikes or e-scooters were at least twice as likely as kids hurt riding nonmotorized bikes to need intensive care, surgery for fractures or other serious interventi",
-   "link": "https://theconversation.com/e-bike-and-e-scooter-injuries-in-children-rising-sharply-across-the-us-new-research-298193",
-   "published": "2026-12-15T13:39:49+00:00"
-  },
-  {
-   "outlet": "The Conversation",
-   "headline": "Supreme Court’s silence on laws about the Ten Commandments adds to confusion over religion in schools",
-   "summary": "The court has allowed Texas’ and Louisiana’s laws to stand. The bigger question, though – about whether requirements to post the Ten Commandments in schools are constitutional – is",
-   "link": "https://theconversation.com/supreme-courts-silence-on-laws-about-the-ten-commandments-adds-to-confusion-over-religion-in-schools-299165",
-   "published": "2026-12-15T13:40:02+00:00"
-  },
-  {
-   "outlet": "The Conversation",
-   "headline": "NASA is narrowing down potential sites for its lunar return – here’s how space agencies decide where to land",
-   "summary": "From meteor collisions and treacherous terrain to scientific gold mines, space agencies have to consider a variety of factors.",
-   "link": "https://theconversation.com/nasa-is-narrowing-down-potential-sites-for-its-lunar-return-heres-how-space-agencies-decide-where-to-land-292554",
-   "published": "2026-12-15T13:40:15+00:00"
-  },
-  {
-   "outlet": "The Conversation",
-   "headline": "Dentistry, violence, proteins and species interbreeding – here are 2026’s biggest discoveries in human evolution",
-   "summary": "Two human evolution researchers highlight the most exciting finds in their field from the past year.",
-   "link": "https://theconversation.com/dentistry-violence-proteins-and-species-interbreeding-here-are-2026s-biggest-discoveries-in-human-evolution-295613",
-   "published": "2026-12-15T13:40:30+00:00"
-  },
-  {
-   "outlet": "The Conversation",
-   "headline": "The Republican Party is becoming more of a men’s club",
-   "summary": "The increasingly male face of Republican political leaders raises questions about the party’s ability to understand, speak to and address the concerns of women voters.",
-   "link": "https://theconversation.com/the-republican-party-is-becoming-more-of-a-mens-club-297978",
-   "published": "2026-12-15T13:40:50+00:00"
-  },
-  {
-   "outlet": "The Conversation",
-   "headline": "Why urban rivers are Appalachia’s most unlikely biodiversity hot spots",
-   "summary": "The rivers richest in aquatic life aren’t always the most pristine, and often they’re urban. That means they’re frequently missed when states create protected areas.",
-   "link": "https://theconversation.com/why-urban-rivers-are-appalachias-most-unlikely-biodiversity-hot-spots-296938",
-   "published": "2026-12-15T13:41:08+00:00"
-  },
-  {
-   "outlet": "The Conversation",
-   "headline": "Greening vacant Philly lots can reduce neighborhood crime for a decade or more",
-   "summary": "Researchers followed up on the effects of a greening intervention in Philly in 2013 and found the benefits have endured.",
-   "link": "https://theconversation.com/greening-vacant-philly-lots-can-reduce-neighborhood-crime-for-a-decade-or-more-297967",
-   "published": "2026-12-15T13:41:57+00:00"
-  },
-  {
-   "outlet": "The Conversation",
-   "headline": "King tides are returning to California for Christmas – here’s how El Niño, storms and sea-level rise combine to supercharge the damage",
-   "summary": "Today’s king tide is tomorrow’s ordinary high tide.",
-   "link": "https://theconversation.com/king-tides-are-returning-to-california-for-christmas-heres-how-el-nino-storms-and-sea-level-rise-combine-to-supercharge-the-damage-299049",
-   "published": "2026-12-15T13:42:21+00:00"
-  },
-  {
-   "outlet": "The Conversation",
-   "headline": "Ketamine is a confusingly effective ‘miracle drug’ for depression – a neuroscientist explains its curious biochemistry",
-   "summary": "A single low dose of ketamine can have drastic effects. How exactly it changes the brain is an open question.",
-   "link": "https://theconversation.com/ketamine-is-a-confusingly-effective-miracle-drug-for-depression-a-neuroscientist-explains-its-curious-biochemistry-297395",
-   "published": "2026-12-15T13:42:34+00:00"
-  },
-  {
-   "outlet": "The Diplomat",
-   "headline": "Kyrgyzstan’s Presidential Race Nears Starting Line",
-   "summary": "Police have visited at least three candidates ahead of the official December 23 registration deadline, which marks the start of campaigning for the January 27 election.",
-   "link": "https://thediplomat.com/2026/12/kyrgyzstans-presidential-race-nears-starting-line/",
-   "published": "2026-12-14T16:08:00+00:00"
-  },
   {
    "outlet": "The Diplomat",
    "headline": "Europe Needs a More Ambitious ASEAN Strategy",
@@ -137,6 +46,13 @@
    "summary": "The reported plan would hold out the possibility of ​economic incentives for armed groups that choose to reenter “the legal fold.”",
    "link": "https://thediplomat.com/2026/12/myanmar-military-preparing-new-peace-negotiation-framework-report-claims/",
    "published": "2026-12-15T00:38:00+00:00"
+  },
+  {
+   "outlet": "The Diplomat",
+   "headline": "US, Vietnam Conclude Trade Agreement on Sidelines of G20 Summit",
+   "summary": "The signing marks an apparent end to 18 months of sometimes thorny negotiations, although Hanoi's final tariff rate has yet to be determined.",
+   "link": "https://thediplomat.com/2026/12/us-vietnam-conclude-trade-agreement-on-sidelines-of-g20-summit/",
+   "published": "2026-12-15T04:15:00+00:00"
   },
   {
    "outlet": "The Dispatch",
@@ -182,20 +98,6 @@
   },
   {
    "outlet": "The Guardian",
-   "headline": "SpaceX plan to buy Texas state park faces key hearing amid wildlife fears",
-   "summary": "Elon Musk-owned company wants land next to rocket launch site that is important to threatened shorebirds The Texas parks and wildlife commission met on Friday morning to discuss th",
-   "link": "https://www.theguardian.com/us-news/2026/dec/14/spacex-texas-state-park-hearing-birds",
-   "published": "2026-12-14T15:47:29+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Campaigners welcome UK charity’s apology over cancelled screening of Gaza film",
-   "summary": "Midlands Arts Centre agrees to new date for documentary, The Phoenix of Gaza, to be shown alongside Q&A with its director, Yousef Alhelou A UK arts charity has apologised for cance",
-   "link": "https://www.theguardian.com/film/2026/dec/14/charity-apology-cancelled-screening-the-phoenix-of-gaza-documentary-midlands-arts-centre",
-   "published": "2026-12-14T16:13:50+00:00"
-  },
-  {
-   "outlet": "The Guardian",
    "headline": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
    "summary": "Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands Brazil’s most revered Indigenous leader, Raoni Metuktire, who gained",
    "link": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
@@ -207,6 +109,13 @@
    "summary": "Zineb Bentahila’s new role marks step toward closer ties days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first am",
    "link": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
    "published": "2026-12-14T22:54:23+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
+   "summary": "Locals welcome Independent Planning Commission decision to reject Bowdens silver project due to potential for ‘irreversible adverse health effects’ Get our breaking news email , fr",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
+   "published": "2026-12-15T00:39:41+00:00"
   },
   {
    "outlet": "The Guardian",
@@ -329,15 +238,8 @@
   },
   {
    "outlet": "The Guardian",
-   "headline": "Radio 4 names Clare Balding as new host of Desert Island Discs",
-   "summary": "Presenter of BBC show Ramblings says ‘it’s time to swap my walking boots for flip-flops’ as she succeeds Lauren Laverne Clare Balding has been announced as the new presenter of Des",
-   "link": "https://www.theguardian.com/tv-and-radio/2026/dec/15/radio-4-names-clare-balding-new-host-desert-island-discs",
-   "published": "2026-12-15T14:31:00+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Burnham will be baffled by ‘strategic defeat’ row about Russia. It has been the Whitehall line for years",
-   "summary": "His comments, criticised by Boris Johnson, echoes those of MI6 head this month and top Nato commander in October Andy Burnham had intended to arrive at the G20 in Miami having land",
+   "headline": "Burnham will be shocked by ‘strategic defeat’ row about Russia. What he said was not new | Patrick Wintour",
+   "summary": "The PM’s line at the G20 was reassurance on western goals, in terms already used by the head of MI6 and Nato Andy Burnham had intended to arrive at the G20 in Miami having landed a",
    "link": "https://www.theguardian.com/politics/2026/dec/15/burnham-strategic-defeat-russia-row-boris-johnson-mi6-nato",
    "published": "2026-12-15T14:31:26+00:00"
   },
@@ -350,27 +252,6 @@
   },
   {
    "outlet": "The Guardian",
-   "headline": "£9.1bn car finance compensation scheme scrapped: what happens with payouts?",
-   "summary": "What UK drivers should do after the FCA abandoned its scheme, and whether they will get paid less as a result FCA ditches £9.1bn car finance compensation scheme A £9.1bn scheme to ",
-   "link": "https://www.theguardian.com/business/2026/dec/15/car-finance-compensation-scheme-payouts-drivers-fca",
-   "published": "2026-12-15T14:53:37+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "‘Total embarrassment’: FCA ditches £9.1bn car finance compensation scheme",
-   "summary": "Financial regulator says it will no longer defend challenges to scheme after admitting errors in its figures Explainer: what happens with payouts? Business live – latest updates Br",
-   "link": "https://www.theguardian.com/business/2026/dec/15/uk-motor-finance-compensation-scheme-ditched-fca",
-   "published": "2026-12-15T14:54:00+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – politics live",
-   "summary": "No 10 says ‘only one aggressor in this situation’ as head of the armed forces says ‘we are seeking the defeat of Russia in Ukraine’ Andy Burnham met Xi Jinping , the Chinese presid",
-   "link": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
-   "published": "2026-12-15T15:00:22+00:00"
-  },
-  {
-   "outlet": "The Guardian",
    "headline": "Guardian telethon helps push charity appeal donations beyond £250,000",
    "summary": "Readers call team of journalists with donations to help poorer communities devastated by floods, drought and fires Donate to the charity appeal here More than £250,000 has been rai",
    "link": "https://www.theguardian.com/society/2026/dec/15/guardian-telethon-charity-appeal-donations",
@@ -378,24 +259,66 @@
   },
   {
    "outlet": "The Guardian",
-   "headline": "Far-right AfD leader to set up ‘remigration’ unit in Saxony-Anhalt – Europe live",
+   "headline": "‘The AfD is a completely irrational party’ – Kate Connolly and Philip Oltermann answered your quesitons",
+   "summary": "Can the AfD’s victory in Saxony-Anhalt be contained? Our Berlin correspondent and European culture editor answered your questions. Ask a question: log in or sign up here Mikeyboy a",
+   "link": "https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions",
+   "published": "2026-12-15T15:31:32+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "BBC faces further cuts under Andy Burnham’s funding plans, chair warns",
+   "summary": "Samir Shah signals more services could close as ministers prepare to announce plans for future of licence fee The BBC will have to make even more cuts as part of Andy Burnham’s “co",
+   "link": "https://www.theguardian.com/media/2026/dec/15/bbc-further-cuts-under-andy-burnham-funding-plans-chair-warns",
+   "published": "2026-12-15T15:39:49+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "The EPA is shuttering its web archive – a critical tool in fighting the climate crisis and pollution",
+   "summary": "Researchers, historians and activists are calling on the agency to reverse its decision, saying it will make it more difficult to fight for environmental justice The US Environment",
+   "link": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/15/epa-shutting-down-web-archive",
+   "published": "2026-12-15T16:00:01+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "‘Total embarrassment’: FCA ditches £9.1bn car finance compensation scheme",
+   "summary": "Financial regulator says it will no longer defend challenges to scheme after admitting errors in its figures Explainer: what happens with payouts? Business live – latest updates Br",
+   "link": "https://www.theguardian.com/business/2026/dec/15/uk-motor-finance-compensation-scheme-ditched-fca",
+   "published": "2026-12-15T16:06:15+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Hackers access Sainsbury’s customers’ personal data after cyber-attack",
+   "summary": "UK’s second biggest supermarket chain says breach linked to specialist site used to pre-order Christmas food Sainsbury’s has become the latest large retailer to be hit by a cyber-a",
+   "link": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
+   "published": "2026-12-15T16:08:57+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Far-right AfD leader to set up ‘remigration’ unit in Saxony-Anhalt – as it happened",
    "summary": "Ulrich Siegmund also says he plans to introduce a ‘mandatory work requirement’ for asylum seekers in German state Saxony-Anhalt’s far-right government moves to exit public broadcas",
    "link": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates",
-   "published": "2026-12-15T15:07:11+00:00"
+   "published": "2026-12-15T16:13:42+00:00"
   },
   {
    "outlet": "The Guardian",
-   "headline": "The rise of the far right in Germany – Kate Connolly and Philip Oltermann are answering your questions",
-   "summary": "Can the AfD’s victory in Saxony-Anhalt be contained? Put your questions to our Berlin correspondent and European culture editor. Ask a question: log in or sign up here Mikeyboy ask",
-   "link": "https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions",
-   "published": "2026-12-15T15:07:38+00:00"
+   "headline": "Treating grooming gang victims as perpetrators led to abuse epidemic, inquiry told",
+   "summary": "Victim-blaming and adultification of girls in care in England and Wales contributed to continued exploitation, lawyers say Treating vulnerable children in care as co-conspirators o",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/15/grooming-gang-inquiry-england-and-wales-victim-blaming-adultification",
+   "published": "2026-12-15T16:27:10+00:00"
   },
   {
    "outlet": "The Guardian",
-   "headline": "Donald Trump speaks at G20 signing ceremony after saying he does not like or respect some of his fellow leaders – US politics live",
+   "headline": "Trump insists both Zelenskyy and Putin must ‘work out’ end to Ukraine war after fellow G20 leaders rebuke Russian president – live",
    "summary": "US president speaks at ceremony for trade and transportation corridor linking countries including Uzbekistan and Armenia to Europe Trump faces criticism for hosting G20 at his own ",
    "link": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-   "published": "2026-12-15T15:13:10+00:00"
+   "published": "2026-12-15T16:31:09+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – politics live",
+   "summary": "No 10 says ‘only one aggressor in this situation’ as head of the armed forces says ‘we are seeking the defeat of Russia in Ukraine’ Andy Burnham met Xi Jinping , the Chinese presid",
+   "link": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
+   "published": "2026-12-15T16:39:03+00:00"
   },
   {
    "outlet": "The Intercept",
@@ -441,13 +364,6 @@
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "West Bank settler violence 'brings shame' upon Israel, Lapid tells EU's Kallas in Jerusalem",
-   "summary": "EU foreign policy chief Kaja Kallas in Jerusalem: Hamas needs to be effectively and permanently disarmed • FM Lapid on apartheid claims: 'Come visit us, and I will prove to you tha",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918256",
-   "published": "2026-12-15T09:26:30+00:00"
-  },
-  {
-   "outlet": "The Jerusalem Post",
    "headline": "Netanyahu targets UTJ as weak link in Eisenkot gov't, seeks to keep Likud united amid Barkat row",
    "summary": "Likud officials fear alienating Nir Barkat could push him toward Yashar, while Netanyahu hopes pressure on United Torah Judaism will trigger a wave of coalition defections.",
    "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918273",
@@ -483,13 +399,6 @@
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Saxony-Anhalt’s far-right AfD premier vows rapid deportations, ‘remigration’ office",
-   "summary": "Under a 10-point program, Siegmund promised to deport people with no legal right to remain in Germany \"from the first minute\" and impose a work requirement for asylum seekers in hi",
-   "link": "https://www.jpost.com/international/article-918294",
-   "published": "2026-12-15T13:49:52+00:00"
-  },
-  {
-   "outlet": "The Jerusalem Post",
    "headline": "Apollo CEO Rowan wins 2027 Genesis Prize, dubbed the ‘Jewish Nobel,’ for fight against antisemitism",
    "summary": "Honored for his philanthropy in Israel and efforts to combat antisemitism, the Apollo Global Management CEO will decline the $1 million award to fund cross-community alliances.",
    "link": "https://www.jpost.com/diaspora/article-918283",
@@ -519,23 +428,9 @@
   {
    "outlet": "The Jerusalem Post",
    "headline": "Noga Erez gets standing ovation on ‘The Tonight Show Starring Jimmy Fallon’",
-   "summary": "Her Duck Season album will be released in late February. She will embark on a world tour to promote it, with 27 concerts in the US and Canada and more than 30 across Europe.",
+   "summary": "Her 'Duck Season' album will be released in late February. She will embark on a world tour to promote it, with 27 concerts in the US and Canada and more than 30 across Europe.",
    "link": "https://www.jpost.com/israel-news/culture/article-918301",
    "published": "2026-12-15T14:36:16+00:00"
-  },
-  {
-   "outlet": "The Jerusalem Post",
-   "headline": "EU to cancel high-tech sanctions on Israel after Lapid-Kallas meeting, source tells 'Post'",
-   "summary": "Kallas’s announcement that she would review the sanctions could pave the way for the lifting of additional EU sanctions against Israel.",
-   "link": "https://www.jpost.com/international/article-918302",
-   "published": "2026-12-15T14:42:45+00:00"
-  },
-  {
-   "outlet": "The Jerusalem Post",
-   "headline": "German Jewish leader rejects dialogue with AfD following historic far Right victory – interview",
-   "summary": "He explained that this is why he committed to \"the firewall\": the principle that democratic parties should not cooperate with the AfD.",
-   "link": "https://www.jpost.com/diaspora/antisemitism/article-918303",
-   "published": "2026-12-15T14:46:41+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
@@ -546,24 +441,45 @@
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Russian, Israeli officials discuss bilateral ties, says Russian foreign ministry",
-   "summary": "The nations' respective ministers met to discuss the development of bilateral relations.",
+   "headline": "Kremlin says it hopes Eisenkot's new gov't will maintain a 'balanced' approach to Ukraine",
+   "summary": "\"I expect, at a minimum, that our Israeli colleagues will maintain a balanced and pragmatic position,\" Anatoly Viktorov, the Kremlin's Ambassador to Israel, said.",
    "link": "https://www.jpost.com/israel-news/article-918306",
    "published": "2026-12-15T15:02:52+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Trump tells Erdogan on F-35s: ‘You’ll get them quickly’",
-   "summary": "Trump did not give a delivery date or say how many jets Turkey would receive. On Monday, he said Washington and Ankara were still negotiating the number of aircraft.",
+   "headline": "‘Defending every civilian’: Three immigrant soldiers affirm IDF values amid media criticism",
+   "summary": "Three women from the US, Mexico, and Russia describe the values instilled in IDF soldiers and how October 7 reinforced their commitment to serving Israel.",
+   "link": "https://www.jpost.com/israel-news/article-918307",
+   "published": "2026-12-15T15:09:35+00:00"
+  },
+  {
+   "outlet": "The Jerusalem Post",
+   "headline": "‘You’ll get them quickly’: Turkey’s F-35s, F-16s all set to go, Trump tells Erdogan at G20 summit",
+   "summary": "Speaking at the G20 summit, Trump said Turkey met the conditions for receiving the jets. He gave no delivery date and announced no signed F-35 deal.",
    "link": "https://www.jpost.com/international/article-918308",
    "published": "2026-12-15T15:21:29+00:00"
   },
   {
-   "outlet": "The Moscow Times",
-   "headline": "Exiled Rapper Noize MC Branded ‘Terrorist and Extremist’",
-   "summary": "State prosecutors accused Noize MC earlier this year of expressing support for a designated terrorist group and making statements they say “justify” terrorist ideology.",
-   "link": "https://www.themoscowtimes.com/2026/12/14/exiled-rapper-noize-mc-branded-terrorist-and-extremist-a812522",
-   "published": "2026-12-14T15:25:18+00:00"
+   "outlet": "The Jerusalem Post",
+   "headline": "Iran’s outreach to Libya, Sahel could be ploy to lure new proxy states, experts say",
+   "summary": "Tehran’s new strategic partnership with three African countries and its renewed engagement with Libya raise questions about its ambitions beyond the Middle East.",
+   "link": "https://www.jpost.com/middle-east/article-918310",
+   "published": "2026-12-15T15:39:29+00:00"
+  },
+  {
+   "outlet": "The Jerusalem Post",
+   "headline": "Trump expects Eisenkot next week, says his Iran policy is ‘not much different’ from Netanyahu’s",
+   "summary": "Asked whether he planned to decide on a path forward on Iran when the two meet at Mar-a-Lago, Trump replied, “I would say yes.”",
+   "link": "https://www.jpost.com/israel-news/article-918312",
+   "published": "2026-12-15T15:49:27+00:00"
+  },
+  {
+   "outlet": "The Jerusalem Post",
+   "headline": "Security forces investigating gunshots near West Bank Seam Line, IDF announces",
+   "summary": "According to the IDF, the shots were heard near Kalkilya. Forces are currently searching the vicinity for suspects.",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-918313",
+   "published": "2026-12-15T15:54:11+00:00"
   },
   {
    "outlet": "The Moscow Times",
@@ -613,6 +529,20 @@
    "summary": "The idea of Russian businesses making donations to the federal budget amid surging military spending was first floated in March.",
    "link": "https://www.themoscowtimes.com/2026/12/15/companies-double-voluntary-budget-contributions-despite-tax-hikes-pro-kremlin-a812531",
    "published": "2026-12-15T14:56:19+00:00"
+  },
+  {
+   "outlet": "The Moscow Times",
+   "headline": "Bangladesh Probes Russian Nuclear Workers’ Deaths as Toll Tops 50 Since 2018",
+   "summary": "Rosatom said the latest deaths occurred at Green City, a township housing plant workers, and were due to “acute cardiovascular conditions.”",
+   "link": "https://www.themoscowtimes.com/2026/12/15/bangladesh-probes-russian-nuclear-workers-deaths-as-toll-tops-50-since-2018-a812532",
+   "published": "2026-12-15T16:10:17+00:00"
+  },
+  {
+   "outlet": "The Moscow Times",
+   "headline": "Russian ‘Indoctrination’ of Ukrainian Children Violates International Law, UN Probe Says",
+   "summary": "Russia had also committed the crime against humanity of persecution against children by denying them the right to an education that respects their language, culture and values, acc",
+   "link": "https://www.themoscowtimes.com/2026/12/15/russian-indoctrination-of-ukrainian-children-violates-international-law-un-probe-a812533",
+   "published": "2026-12-15T16:28:38+00:00"
   }
  ]
 }
