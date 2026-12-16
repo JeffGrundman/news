@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T09:29:52.076880+00:00",
+ "built": "2026-12-16T10:12:33.068072+00:00",
  "window_hours": 24,
  "part": "briefing-input-2.json",
  "all_parts": [
@@ -11,7 +11,6 @@
   "Foreign Policy",
   "Fortune",
   "Good Good Good",
-  "Good News Network",
   "Inside Climate News",
   "KFF Health News",
   "National Review",
@@ -25,7 +24,7 @@
   "Semafor",
   "STAT"
  ],
- "story_count": 145,
+ "story_count": 136,
  "feeds_with_problems": [
   "https://san.com/feed/: no items (page began: <!doctype html> <html lang=\"en\"> <head> \t<meta charset=\"utf-8\"> \t<meta name=\"vie)",
   "https://www.positive.news/feed/: HTTP 403",
@@ -86,13 +85,6 @@
   },
   {
    "outlet": "Fortune",
-   "headline": "‘It’s a dishwasher’: Google economists study 60 million chats and find all the ways people use AI to do their chores",
-   "summary": "Google’s ATLAS 2.0 finds AI touching nearly every job but covering half the work in just 11% of jobs, while household and civic use climbs.",
-   "link": "https://fortune.com/2026/12/15/google-atlas-ai-secretary-dishwasher-jobs-household-chores-gemini-study/",
-   "published": "2026-12-15T15:00:00+00:00"
-  },
-  {
-   "outlet": "Fortune",
    "headline": "AI is rewriting the rules of work. Here’s what HR leaders are preparing for in 2027",
    "summary": "Over the next 12 months, chief people officers will face mounting pressure to prove AI’s financial value and reshape roles around the technology, while also responding to some of t",
    "link": "https://fortune.com/2026/12/16/ai-rewriting-rules-of-work-hr-leaders-preparing-for-2027/",
@@ -148,46 +140,18 @@
    "published": "2026-12-16T08:02:00+00:00"
   },
   {
+   "outlet": "Fortune",
+   "headline": "Billionaire wealth hit a record $19.7 trillion this year. Elon Musk, Jeff Bezos, and Michael Dell gained the most",
+   "summary": "Elon Musk added $164 billion to his fortune through Dec. 1, but Jeff Bezos posted the biggest percentage gain among the world’s richest, up 55.8%.",
+   "link": "https://fortune.com/2026/12/16/billionaire-wealth-record-19-7-trillion-musk-bezos-dell/",
+   "published": "2026-12-16T08:53:00+00:00"
+  },
+  {
    "outlet": "Good Good Good",
    "headline": "This Apple Award-winning app creates ‘real-life subtitles.’ The inventor was inspired by her own hearing loss",
    "summary": "Lily Seay and Scott Krager were six months into dating when a shared passion sparked the idea of a new app.",
    "link": "https://www.goodgoodgood.co/articles/apple-app-store-hearing-buddy-awards",
    "published": "2026-12-15T20:42:00+00:00"
-  },
-  {
-   "outlet": "Good News Network",
-   "headline": "Mother Dingo Flags Down Motorist to Help Rescue Her Pup, Buried Alive",
-   "summary": "In order to save her pup from being buried alive, a mother dingo in an Australian desert had to play man’s best friend. Behind the wheel of his vehicle, Chris Wallace noticed the a",
-   "link": "https://www.goodnewsnetwork.org/mother-dingo-flags-down-motorist-to-help-rescue-her-pup-buried-alive/",
-   "published": "2026-12-15T12:38:42+00:00"
-  },
-  {
-   "outlet": "Good News Network",
-   "headline": "Archeologists Follow Old Looters’ Tunnels to a Pair of Unopened Mayan Tombs and a Big Discovery",
-   "summary": "Archaeologists in Guatemala are getting their first look at a pair of newly discovered and untouched Mayan tombs that could change how they see that ancient civilization’s relation",
-   "link": "https://www.goodnewsnetwork.org/archeologists-follow-old-looters-tunnels-to-a-pair-of-unopened-mayan-tombs-and-a-big-discovery/",
-   "published": "2026-12-15T14:30:33+00:00"
-  },
-  {
-   "outlet": "Good News Network",
-   "headline": "Scientists Help Tobacco Turn Over New Leaf as a Producer of Critical Chemo Drug",
-   "summary": "At the root of more cancer diagnoses than perhaps any other source, a new study is offering the tobacco plant a chance to turn over a new leaf by helping fight cancer rather than c",
-   "link": "https://www.goodnewsnetwork.org/scientists-help-tobacco-turn-over-new-leaf-as-a-producer-of-critical-chemo-drug/",
-   "published": "2026-12-15T19:30:52+00:00"
-  },
-  {
-   "outlet": "Good News Network",
-   "headline": "Teen Cancer Survivor Gives Away Make-A-Wish Wish to Help the Unhoused, Inspiring Others to Pay It Forward",
-   "summary": "After beating cancer, 14-year-old Jude Baker of Summerville, Georgia, could have wished for anything when Make-A-Wish came knocking. Instead, he chose to feed and supply more than ",
-   "link": "https://www.goodnewsnetwork.org/teen-make-a-wish-feeds-homeless-gofundme/",
-   "published": "2026-12-15T20:19:17+00:00"
-  },
-  {
-   "outlet": "Inside Climate News",
-   "headline": "A Major UN Report Says Land Degradation Is a Threat to Food and Political Security",
-   "summary": "A group of independent scientists is sounding an urgent alarm for the planet’s agricultural lands, saying in a major new report that one-quarter of crop and pasturelands is now so ",
-   "link": "https://insideclimatenews.org/news/15122026/land-degradation-threatens-crops/",
-   "published": "2026-12-15T10:00:00+00:00"
   },
   {
    "outlet": "Inside Climate News",
@@ -197,25 +161,39 @@
    "published": "2026-12-15T13:30:00+00:00"
   },
   {
-   "outlet": "KFF Health News",
-   "headline": "FEMA Delays Pushed These Rural Voters Toward Democrats. But a Fix Won’t Be Easy.",
-   "summary": "Six rural counties in western North Carolina that bore the brunt of Hurricane Helene flipped from red to blue, helping send a Democrat from their district to Congress for the first",
-   "link": "https://kffhealthnews.org/elections/fema-hurricane-helene-recovery-midterm-voters-democrats-flip-north-carolina/",
-   "published": "2026-12-15T10:00:00+00:00"
+   "outlet": "Inside Climate News",
+   "headline": "The Loophole Fueling Overfishing and Crew Abuse At Sea",
+   "summary": "Inside a beachfront Pacific Island resort, teams of global bureaucrats haggled this month over tuna quotas and wildlife protections. A world away from the large, rusted open-ocean ",
+   "link": "https://insideclimatenews.org/news/16122026/loophole-fuels-overfishing-and-crew-abuse-issues/",
+   "published": "2026-12-16T09:50:00+00:00"
+  },
+  {
+   "outlet": "Inside Climate News",
+   "headline": "Nearly 1,000 People Could Be at Risk if Lake Purdy Dam Fails. Many Didn’t Know.",
+   "summary": "The Dam Next Door: Third in a partnership with WBHM and Birmingham Watch about structural stability and safety issues at the Lake Purdy Dam in Jefferson County, Alabama. Read part ",
+   "link": "https://insideclimatenews.org/news/16122026/lake-purdy-dam-breach-resident-risk/",
+   "published": "2026-12-16T09:55:00+00:00"
+  },
+  {
+   "outlet": "Inside Climate News",
+   "headline": "Sen. Warren Revives $2 Trillion ‘Buy Green’ and ‘Build Green’ Proposals",
+   "summary": "As Democrats prepare to take control of Congress in the new year, some climate advocates on Capitol Hill are reviving a push for big direct federal investment in clean energy. Sen.",
+   "link": "https://insideclimatenews.org/news/16122026/sen-warren-clean-energy-proposals/",
+   "published": "2026-12-16T10:00:00+00:00"
   },
   {
    "outlet": "KFF Health News",
-   "headline": "Confounded by Privacy Protections, RFK Jr. Is Setting Up New Vaccine Monitoring System",
-   "summary": "Secretary of Health and Human Services Robert F. Kennedy Jr., who has long pushed the unsubstantiated claim that vaccines cause autism, is laying the foundation for a new surveilla",
-   "link": "https://kffhealthnews.org/public-health/rfk-hhs-vaccine-surveillance-monitoring-autism-data-workaround/",
-   "published": "2026-12-15T10:00:00+00:00"
+   "headline": "How Indiana Businesses Got Republicans and Democrats To Tackle Hospital Prices",
+   "summary": "Pushed by business leaders struggling with healthcare costs, Indiana legislators passed a law that threatens the tax-exempt status of major hospital systems that don’t meet price l",
+   "link": "https://kffhealthnews.org/health-care-costs/indiana-hospital-price-cap-tax-exempt-nonprofit-law-republicans-democrats/",
+   "published": "2026-12-16T10:00:00+00:00"
   },
   {
    "outlet": "KFF Health News",
-   "headline": "Dementia Fears Fuel an $11B Global Market for Unproven Brain Supplements",
-   "summary": "More than 1,100 dietary supplements claim to aid memory. Two top health officials in the Trump administration are fans of supplements, yet there is little scientific evidence the p",
-   "link": "https://kffhealthnews.org/aging/dementia-supplements-brain-memory-unproven-older-people-rfk-oz-fda-neuroscience/",
-   "published": "2026-12-15T10:00:00+00:00"
+   "headline": "New Maternity Billing System Rollout Is No Bundle of Joy",
+   "summary": "For patients who are expecting, the scheduled Jan. 1 switch to à la carte maternity care billing may result in more copayments and higher out-of-pocket costs.",
+   "link": "https://kffhealthnews.org/health-industry/maternity-pregnancy-care-billing-coding-change-january-2027/",
+   "published": "2026-12-16T10:00:00+00:00"
   },
   {
    "outlet": "National Review",
@@ -268,10 +246,10 @@
   },
   {
    "outlet": "NPR",
-   "headline": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
-   "summary": "Trump Media, which runs Truth Social, is merging with a nuclear fusion company called TAE Technologies. It's a deal that not many – in Wall Street or in nuclear fusion – seem to un",
-   "link": "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion",
-   "published": "2026-12-15T10:00:00+00:00"
+   "headline": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+   "summary": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting i",
+   "link": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+   "published": "2026-12-15T10:16:20+00:00"
   },
   {
    "outlet": "NPR",
@@ -328,48 +306,6 @@
    "summary": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old",
    "link": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
    "published": "2026-12-16T06:48:18+00:00"
-  },
-  {
-   "outlet": "NPR",
-   "headline": "Trump-hosted G20 summit wraps up",
-   "summary": "President Trump wrapped his time hosting the G20 summit at his Miami golf club with a press conference and dinner with China's president Xi.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6080000/trump-hosted-g20-summit-wraps-up",
-   "published": "2026-12-16T09:03:29+00:00"
-  },
-  {
-   "outlet": "NPR",
-   "headline": "Takeaways from Trump-Xi meeting at G20",
-   "summary": "NPR's Steve Inskeep speaks with Nicholas Burns, former U.S. ambassador to China, about President Trump's meeting with Chinese leader Xi Jinping on the sidelines of the G20 summit i",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6079932/takeaways-from-trump-xi-meeting-at-g20",
-   "published": "2026-12-16T09:03:53+00:00"
-  },
-  {
-   "outlet": "NPR",
-   "headline": "Despite near-record taxpayer subsidies, farmers scrape by",
-   "summary": "Federal farm subsidies hit near-record levels this year, accounting for more than a third of farm income. Farmers say the payments didn't make up for money lost over President Trum",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6058040/despite-near-record-taxpayer-subsidies-farmers-scrape-by",
-   "published": "2026-12-16T09:07:57+00:00"
-  },
-  {
-   "outlet": "NPR",
-   "headline": "Ukraine and Russia swap prisoners ahead of ceasefire",
-   "summary": "Ukraine and Russia agreed to swap more than a thousand prisoners ahead of a Christmas ceasefire. 500 Ukrainians have already been returned.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6080218/ukraine-and-russia-swap-prisoners-ahead-of-ceasefire",
-   "published": "2026-12-16T09:14:12+00:00"
-  },
-  {
-   "outlet": "NPR",
-   "headline": "Ukrainian lawmaker discusses war in Ukraine as it approaches the five-year mark",
-   "summary": "NPR's Steve Inskeep speaks with Ukrainian member of parliament Oleksandr Merezkho about wartime life in Ukraine.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6079935/ukrainian-lawmaker-discusses-war-in-ukraine-as-it-approaches-the-five-year-mark",
-   "published": "2026-12-16T09:14:32+00:00"
-  },
-  {
-   "outlet": "PBS NewsHour",
-   "headline": "The clock is ticking on the looming Social Security crisis. The next Congress inherits this tricky challenge",
-   "summary": "It's one of Washington's most politically treacherous challenges: finding a way to shore up Social Security before the retirement trust fund is projected to run out of reserves in ",
-   "link": "https://www.pbs.org/newshour/politics/the-clock-is-ticking-on-looming-social-security-crisis-the-next-congress-inherits-this-tricky-challenge",
-   "published": "2026-12-15T19:43:49+00:00"
   },
   {
    "outlet": "PBS NewsHour",
@@ -505,18 +441,11 @@
    "published": "2026-12-16T01:08:38+00:00"
   },
   {
-   "outlet": "Politico",
-   "headline": "Josh Hawley is praying about America. And maybe his political future.",
-   "summary": "The Missouri senator will host a fasting and prayer service in Washington as he weighs a White House bid.",
-   "link": "https://www.politico.com/news/2026/12/15/josh-hawley-fast-prayer-2028-future-01210892",
-   "published": "2026-12-15T10:00:00+00:00"
-  },
-  {
-   "outlet": "Politico",
-   "headline": "Poll: Americans want a 2028 nominee they agree with — rather than someone they think can win",
-   "summary": "That raises fresh questions about just how much the “electability” debate will shape the presidential race.",
-   "link": "https://www.politico.com/news/2026/12/15/poll-2028-electability-voters-01210221",
-   "published": "2026-12-15T10:00:00+00:00"
+   "outlet": "PBS NewsHour",
+   "headline": "What a new food insecurity survey found months after USDA halted its annual hunger report",
+   "summary": "On average, around 20% of adults and 29% of children were found to be living in a household experiencing food insecurity in the past 30 days, the Center for Strategic and Internati",
+   "link": "https://www.pbs.org/newshour/nation/what-a-new-food-insecurity-survey-found-months-after-usda-halted-its-annual-hunger-report",
+   "published": "2026-12-16T10:05:31+00:00"
   },
   {
    "outlet": "Politico",
@@ -526,17 +455,17 @@
    "published": "2026-12-15T10:45:00+00:00"
   },
   {
+   "outlet": "Politico",
+   "headline": "Americans say the country is ready for a female president. Few appear to be running in 2028.",
+   "summary": "A new POLITICO Poll shows 51% of adults believe the U.S. is ready to elect a woman to the White House — and 52% believe she will be a Democrat.",
+   "link": "https://www.politico.com/news/2026/12/16/poll-woman-president-2028-democrats-01213480",
+   "published": "2026-12-16T10:00:00+00:00"
+  },
+  {
    "outlet": "Politico Europe",
    "headline": "The UK’s metro mayor prime minister needs a plan for the countryside",
    "summary": "Labour backbenchers want the prime minister, once mayor of Greater Manchester, to focus on rural voters.",
    "link": "https://www.politico.eu/article/andy-burnham-rural-voters-cost-of-living-crisis/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "published": "2026-12-16T03:00:00+00:00"
-  },
-  {
-   "outlet": "Politico Europe",
-   "headline": "Farage plots fightback with ‘big bang’ candidate reveal",
-   "summary": "The Reform UK leader wants to announce 250 of its general election candidates in January.",
-   "link": "https://www.politico.eu/article/nigel-farage-reform-uk-candidate-reveal-election/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
    "published": "2026-12-16T03:00:00+00:00"
   },
   {
@@ -596,11 +525,11 @@
    "published": "2026-12-16T09:21:11+00:00"
   },
   {
-   "outlet": "ProPublica",
-   "headline": "This Telecom Giant Charges Some Alaska Schools $80,000 or More Per Student for Internet",
-   "summary": "The post This Telecom Giant Charges Some Alaska Schools $80,000 or More Per Student for Internet appeared first on ProPublica .",
-   "link": "https://www.propublica.org/article/alaska-schools-internet-gci",
-   "published": "2026-12-15T10:00:00+00:00"
+   "outlet": "Politico Europe",
+   "headline": "Burnham’s BBC gamble: Every household must pay",
+   "summary": "Presented by Marsh.",
+   "link": "https://www.politico.eu/podcast/politics-at-sam-and-annes/burnhams-bbc-gamble-every-household-must-pay/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "published": "2026-12-16T10:09:39+00:00"
   },
   {
    "outlet": "ProPublica",
@@ -961,34 +890,6 @@
   },
   {
    "outlet": "STAT",
-   "headline": "Opinion: Medical school should split into physician and surgery tracks",
-   "summary": "\"At what point does mutual understanding between physicians and surgeons compromise foundational learning of each discipline?\"",
-   "link": "https://www.statnews.com/2026/12/15/medical-school-physician-surgery-tracks-proposal/?utm_campaign=rss",
-   "published": "2026-12-15T09:30:00+00:00"
-  },
-  {
-   "outlet": "STAT",
-   "headline": "Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan",
-   "summary": "The Trump administration needs to fix Medicare’s approach to obesity drugs, a policy expert writes.",
-   "link": "https://www.statnews.com/2026/12/15/medicare-obesity-drugs-coverage-glp-1-bridge-program/?utm_campaign=rss",
-   "published": "2026-12-15T09:30:00+00:00"
-  },
-  {
-   "outlet": "STAT",
-   "headline": "STAT+: The nation’s biggest anti-weed advocate is playing the long game",
-   "summary": "The nation’s most prominent critic of legalized marijuana is playing the long game: \"Not going to have a drug-free America tomorrow.\"",
-   "link": "https://www.statnews.com/2026/12/15/kevin-sabet-profile-founder-smart-approaches-to-marijuana/?utm_campaign=rss",
-   "published": "2026-12-15T09:30:00+00:00"
-  },
-  {
-   "outlet": "STAT",
-   "headline": "STAT+: Dupixent is a blockbuster drug. For a relative few, is it also risky?",
-   "summary": "Dupixent is a blockbuster drug. For a relative few, is it also risky?",
-   "link": "https://www.statnews.com/pharmalot/2026/12/15/dupixent-side-effects-lymphoma-lawsuits-ctcl-sanofi-regeneron/?utm_campaign=rss",
-   "published": "2026-12-15T09:30:00+00:00"
-  },
-  {
-   "outlet": "STAT",
    "headline": "STAT+: Pharmalittle: We’re reading about AstraZeneca buying Rhythm, a Bristol Myers setback, and more",
    "summary": "AstraZeneca agreed to acquire Rhythm Pharmaceuticals, which makes a medicine for rare forms of obesity, for $10.1 billion",
    "link": "https://www.statnews.com/pharmalot/2026/12/15/astrazeneca-buying-rhythm-bristol-myers-blood-thinner-milvexian-setback/?utm_campaign=rss",
@@ -1049,6 +950,41 @@
    "summary": "Highlights from the biggest hematology meeting of the year.",
    "link": "https://www.statnews.com/2026/12/15/ash-highlights-astrazeneca-cart-cancer-novo-sickle-cell-therapy/?utm_campaign=rss",
    "published": "2026-12-15T20:29:15+00:00"
+  },
+  {
+   "outlet": "STAT",
+   "headline": "Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it",
+   "summary": "“Getting the MMR vaccine is far safer than getting measles,” writes Debra Bogen, Pennsylvania’s secretary of health.",
+   "link": "https://www.statnews.com/2026/12/16/pennsylvania-measles-outbreak-vaccination-public-health-trust-debra-bogen/?utm_campaign=rss",
+   "published": "2026-12-16T09:30:00+00:00"
+  },
+  {
+   "outlet": "STAT",
+   "headline": "Opinion: What my OCD taught me about doctoring in the age of AI",
+   "summary": "“Doctors have to use AI as a tool, not a replacement for our hard-earned clinical skills.”",
+   "link": "https://www.statnews.com/2026/12/16/ai-ocd-doctor-openevidence-judgment-reassurance-seeking/?utm_campaign=rss",
+   "published": "2026-12-16T09:30:00+00:00"
+  },
+  {
+   "outlet": "STAT",
+   "headline": "STAT+: Researchers lay bare AI’s limitations in biology at an international machine learning conference",
+   "summary": "Researchers at a machine-learning conference showed how AI models struggle with understanding biology and biological data.",
+   "link": "https://www.statnews.com/2026/12/16/ai-biology-scientists-find-limits-in-biological-research/?utm_campaign=rss",
+   "published": "2026-12-16T09:30:00+00:00"
+  },
+  {
+   "outlet": "STAT",
+   "headline": "STAT+: How Epic is helping draft legislation in its home state to oversee health AI pilots",
+   "summary": "In recent weeks, Epic’s ability to shape public policies that overlap with its business interests was on vivid display in Wisconsin.",
+   "link": "https://www.statnews.com/2026/12/16/epic-systems-lobbying-wisconsin-health-ai-sandbox/?utm_campaign=rss",
+   "published": "2026-12-16T09:30:00+00:00"
+  },
+  {
+   "outlet": "STAT",
+   "headline": "STAT+: Best Biopharma CEO of 2026? It’s no contest",
+   "summary": "A new pancreatic cancer drug was biotech's biggest story this year. It's also why the CEO of the company that developed it was Adam Feuerstein's 2026 Best Biopharma CEO.",
+   "link": "https://www.statnews.com/2026/12/16/best-biopharma-ceo-of-2026-its-no-contest/?utm_campaign=rss",
+   "published": "2026-12-16T09:30:00+00:00"
   }
  ]
 }
