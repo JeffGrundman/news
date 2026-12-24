@@ -1,5 +1,5 @@
 {
- "built": "2026-12-24T01:25:01.405729+00:00",
+ "built": "2026-12-24T03:13:57.588856+00:00",
  "window_hours": 24,
  "part": "briefing-input-2.json",
  "all_parts": [
@@ -8,7 +8,6 @@
   "briefing-input-3.json"
  ],
  "outlets_here": [
-  "Good News Network",
   "Inside Climate News",
   "KFF Health News",
   "National Review",
@@ -21,9 +20,11 @@
   "Science News",
   "Semafor",
   "STAT",
-  "The Dispatch"
+  "The Dispatch",
+  "The Guardian",
+  "The Intercept"
  ],
- "story_count": 115,
+ "story_count": 144,
  "feeds_with_problems": [
   "https://san.com/feed/: no items (page began: <!doctype html> <html lang=\"en\"> <head> \t<meta charset=\"utf-8\"> \t<meta name=\"vie)",
   "https://www.positive.news/feed/: HTTP 403",
@@ -34,48 +35,6 @@
   "https://www.haaretz.com/cmlink/1.4605090: HTTP 403"
  ],
  "stories": [
-  {
-   "outlet": "Good News Network",
-   "headline": "Good News in History, December 23",
-   "summary": "40 years ago today, The Voyager landed after 9 days, becoming the first airplane to fly non-stop around the world without refueling—setting a world record that remains unchallenged",
-   "link": "https://www.goodnewsnetwork.org/events061223/",
-   "published": "2026-12-23T08:00:00+00:00"
-  },
-  {
-   "outlet": "Good News Network",
-   "headline": "Largest Wind Farm in the World Starts Powering 1 Million UK Homes",
-   "summary": "The East Anglia Three wind project off the coast of the UK is beginning to power on its 85 wind turbines totaling 1.2 gigawatts of energy generation. Costing a consortium of energy",
-   "link": "https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/",
-   "published": "2026-12-23T12:30:38+00:00"
-  },
-  {
-   "outlet": "Good News Network",
-   "headline": "102-Year-Old ‘Mimmie’ Has Hand-Stitched About 129 Christmas Ornaments for Her 9 Great-Grandchildren",
-   "summary": "Every December, a package from Naples, Florida, arrives for each of Toni Tuttle’s nine great-grandchildren. Inside is a Christmas ornament she stitched by hand, one of about 129 th",
-   "link": "https://www.goodnewsnetwork.org/102-year-old-mimmie-129-christmas-ornaments-great-grandchildren/",
-   "published": "2026-12-23T14:00:12+00:00"
-  },
-  {
-   "outlet": "Good News Network",
-   "headline": "Santa Still Reaches the Most Remote Places on Earth Thanks to the Longest-Running Humanitarian Mission",
-   "summary": "This story came to us from PassItOn.com, which is part of The Foundation for a Better Life. They offer inspirational messages as a contribution toward promoting universal values, g",
-   "link": "https://www.goodnewsnetwork.org/operation-christmas-drop-record-300-bundles-remote-pacific-islands/",
-   "published": "2026-12-23T16:00:04+00:00"
-  },
-  {
-   "outlet": "Good News Network",
-   "headline": "His Grandfather Represented MLK. Now This Judge Is Going Viral for Freeing a Wrongfully Convicted Man",
-   "summary": "Memphis Judge Javier Bailey II has gone viral for the emotional speech he delivered as he overturned the conviction of Andrew Hayes, who spent nearly 20 years behind bars for a mur",
-   "link": "https://www.goodnewsnetwork.org/his-grandfather-represented-mlk-now-this-judge-is-going-viral-for-freeing-a-wrongfully-convicted-man/",
-   "published": "2026-12-23T16:30:13+00:00"
-  },
-  {
-   "outlet": "Good News Network",
-   "headline": "Man Spent 7 Years Picking up Plastic on Portugal’s Coastline–1.6 Tons and a Million Cigarettes",
-   "summary": "A nomad’s 7-year journey around Portugal’s coastline and islands has come to an end with news that he collected an estimated 1.6 tons of plastic waste and 1.1 million cigarette but",
-   "link": "https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/",
-   "published": "2026-12-23T19:30:49+00:00"
-  },
   {
    "outlet": "Inside Climate News",
    "headline": "Making New York City’s Clean Energy Transition Affordable for All",
@@ -491,7 +450,7 @@
   },
   {
    "outlet": "Reason",
-   "headline": "Concord, Massachusetts Reverses Course on Its Hate Reporting System",
+   "headline": "Concord, Massachusetts, Reverses Course on Its Hate Reporting System",
    "summary": "Man holding a finger to his lips in the 'hush' gesture",
    "link": "https://reason.com/2026/12/23/concord-massachusetts-reverses-course-on-its-hate-reporting-system/",
    "published": "2026-12-23T22:15:04+00:00"
@@ -838,6 +797,251 @@
    "summary": "Where does Ron DeSantis fit in 2028?",
    "link": "https://thedispatch.com/newsletter/boilingfrogs/ron-desantis-2028-presidential-run-vance-rubio/",
    "published": "2026-12-23T22:30:05+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
+   "summary": "Pyongyang issues statement days after Japan announced a national security overhaul and defence budget increase North Korea has denounced Japan’s new security strategy, describing i",
+   "link": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
+   "published": "2026-12-23T05:12:59+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+   "summary": "Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts form Ancient continental plates are the most stable places on the planet",
+   "link": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+   "published": "2026-12-23T06:00:25+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "‘Feisty little things’: chiffchaffs adapt to warmer winters – by moving to Scotland",
+   "summary": "Songbird’s numbers have risen 1,400% in past 30 years, in what RSPB says is nonetheless a concerning trend Chiffchaff populations have increased by more than 1,400% in Scotland ove",
+   "link": "https://www.theguardian.com/environment/2026/dec/23/chiffchaffs-scotland-warmer-winters-climate-crisis",
+   "published": "2026-12-23T08:00:28+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "New Zealand mayor vows to stop drinking at events after threatening journalist",
+   "summary": "Auckland’s Wayne Brown apologises to Anna Fifield and says he will attend anger management counselling The mercurial mayor of New Zealand’s largest city has promised to stop drinki",
+   "link": "https://www.theguardian.com/world/2026/dec/23/new-zealand-mayor-auckland-wayne-brown-stop-drinking-threatening-journalist",
+   "published": "2026-12-23T08:28:44+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Christmas on the island will just be us … and the dog, 300 sheep and hundreds of Atlantic grey seals",
+   "summary": "After moving to Ynys Enlli, off the north Wales coast, we are getting to grips with the isolation of our new life as farmers and custodians of a very special ecosystem To read the ",
+   "link": "https://www.theguardian.com/environment/2026/dec/23/bardsey-ynys-enlli-wales-christmas-georgina-rannard-gwyndaf-hughes-aoe",
+   "published": "2026-12-23T09:00:28+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
+   "summary": "Campaigners say they fear for life of Jimmy Lai, who is serving 20-year sentence under Beijing-imposed national security law Campaigners and Conservative politicians have urged the",
+   "link": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
+   "published": "2026-12-23T10:30:22+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
+   "summary": "Having backed Israel’s former PM in election, Trump talked of him in past tense while hosting ‘other guy’ at Mar-a-Lago Donald Trump’s first meeting as president with an Israeli pr",
+   "link": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
+   "published": "2026-12-23T11:55:29+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Outcry as Mexican vampire author charged with inciting real-life murder",
+   "summary": "President questions arrest of Sergio-Jesús Rodríguez over allegations one of his books inspired a reader to kill Mexican prosecutors have arrested and charged a horror author after",
+   "link": "https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico",
+   "published": "2026-12-23T12:38:02+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "‘What has been achieved is remarkable’: has an English seaside town found the answer to tackling children’s mental health?",
+   "summary": "Thrive Fleetwood, a community-led initiative, has seen the number of A&E attendances for mental health in under-16s in the Lancashire town drop by 59% Tommy Turner would not recomm",
+   "link": "https://www.theguardian.com/environment/2026/dec/23/english-seaside-town-childrens-mental-health-thrive-fleetwood",
+   "published": "2026-12-23T12:39:47+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Mistletoe claims world record for largest genome ever assembled",
+   "summary": "Scientists reconstruct 94bn DNA base pairs of parasitic plant, about 30 times bigger than the human genome A distracting thought for those dragged under the mistletoe this Christma",
+   "link": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled",
+   "published": "2026-12-23T13:20:10+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "US military kills two people in strike on alleged drug boat in Caribbean",
+   "summary": "Latest attack brings number killed in boat strikes to at least 259 since Trump administration began campaign in 2025 The US military said it killed two people in a strike on Tuesda",
+   "link": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
+   "published": "2026-12-23T13:35:13+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "A supermoon will light up the night sky on Christmas Eve – here’s the best time to view it in Australia",
+   "summary": "The first supermoon to fall on Christmas eve since 1787 will be an early treat for budding stargazers, but timing is key Get our breaking news email , free app or daily news podcas",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/24/supermoon-australia-time-vantage-point-sunset-moon-rising-sydney-brisbane-melbourne-adelaide-hobart-darwin-perth",
+   "published": "2026-12-23T14:00:37+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "The number of Australians on jobseeker payments long term is at a 10-year high. Tracey is one of them",
+   "summary": "Exclusive: Almost 73,000 people on jobseeker payments for a decade or more as access to age and disability pensions restricted, Anglicare finds Get our breaking news email , free a",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/24/australians-on-jobseeker-long-term-anglicare",
+   "published": "2026-12-23T14:00:38+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+   "summary": "Brent crude slips about 3% to $91.01 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for",
+   "link": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+   "published": "2026-12-23T14:22:17+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Professor accused of ‘Nobel-style’ medal hoax to stand trial in France",
+   "summary": "Florent Montaclair arranged prize-giving ceremony at French national assembly attended by senior politicians and top scientists A French professor who awarded himself a medal in wh",
+   "link": "https://www.theguardian.com/world/2026/dec/23/florent-montaclair-professor-accused-nobel-style-medal-hoax-trial-france",
+   "published": "2026-12-23T14:53:08+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "A New Orleans backyard staple, almost erased by Hurricane Katrina, stages a comeback",
+   "summary": "After the storm drowned the mirliton vines that once flourished throughout the city, residents are working to keep the vegetable, and tradition, alive Download Feast , with more th",
+   "link": "https://www.theguardian.com/environment/2026/dec/23/mirliton-squash-new-orleans-hurricane-katrina",
+   "published": "2026-12-23T15:00:37+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Step away from the vol-au-vent! Why I say you should rethink smoked salmon this Christmas | Cody Dahler",
+   "summary": "That nice bit of fish inside your puff pastry? It’s actually factory-farmed, dyed pink and bathed in chemicals. Time to take a stand Right, we need to talk about your mum’s festive",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/23/smoked-salmon-fish-christmas-factory-farm-chemicals",
+   "published": "2026-12-23T15:31:30+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
+   "summary": "Claudio Orrego says ‘nobody believes’ what firm says about pollution from copper mine contaminating Mapocho River The governor of Santiago has told the Guardian he wants the operat",
+   "link": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+   "published": "2026-12-23T15:37:13+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
+   "summary": "Andrés says new Israeli government has yet to ease the restrictions, and it’s making a desperate life even harder José Andrés, the chef whose World Central Kitchen is serving hundr",
+   "link": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza",
+   "published": "2026-12-23T16:12:28+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Lawyers for wealthy US activist ask Irish court to rule raid on Dublin home illegal",
+   "summary": "James ‘Fergie’ Chambers, a donor to Palestinian causes who is fighting extradition, petitions high court Lawyers for James “Fergie” Chambers have petitioned the Irish high court to",
+   "link": "https://www.theguardian.com/world/2026/dec/23/james-fergie-chambers-dublin-raid-extradition",
+   "published": "2026-12-23T16:23:09+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Greek court orders detention of PM’s former aide over wiretapping scandal",
+   "summary": "Grigoris Dimitriadis, who lost his job over the scandal in 2022, refused to testify on grounds of national security A Greek court ordered the detention of a former aide to the prim",
+   "link": "https://www.theguardian.com/world/2026/dec/23/greece-pm-wiretapping-scandal-grigoris-dimitriadis-court-order-detention",
+   "published": "2026-12-23T16:32:16+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "China reportedly considering rare earth export ban after US curbs on AI chips",
+   "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export res",
+   "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+   "published": "2026-12-23T17:14:53+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
+   "summary": "Missile and drone strikes launched hours before Moscow and Kyiv scheduled to begin first of three holiday ceasefires Russia pounded Ukraine with missiles and drones overnight and i",
+   "link": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+   "published": "2026-12-23T17:21:09+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Six people arrested in Panama over deaths of two American women",
+   "summary": "Lyn Bishop and Desiree Wells were found shot dead on 14 November in suspected ‘femicide’ on Bishop’s cacao farm Six people were arrested in Panama in connection to the deaths of tw",
+   "link": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama",
+   "published": "2026-12-23T18:40:47+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+   "summary": "At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service SpaceX said it imposed speed ⁠limits on Ukraine’s access to Starlink",
+   "link": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+   "published": "2026-12-23T19:28:27+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+   "summary": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration",
+   "link": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+   "published": "2026-12-23T20:55:41+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
+   "summary": "San Francisco and the Bay Area could see some of the coldest temperatures the region has ever recorded Millions of Californians are bracing for a major high tide event over the hol",
+   "link": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
+   "published": "2026-12-23T21:46:48+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Sydney on track for coolest Christmas in more than a decade as heatwave gives way to severe storms",
+   "summary": "Bureau of Meteorology issues warning for hazardous surf conditions along NSW coast as cool change eases bushfire conditions in south-eastern states Get our breaking news email , fr",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
+   "published": "2026-12-23T22:12:05+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+   "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash fl",
+   "link": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+   "published": "2026-12-23T22:46:32+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Isla Bell’s former accused killer admits hiding Melbourne teen’s remains and lying to police about death",
+   "summary": "Marat Ganiev, 55, pleaded guilty to attempting to pervert course of justice after initially telling police 19-year-old had run off from his car in 2024 Get our breaking news email ",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/24/isla-bell-former-accused-killer-admits-hiding-remains-ntwnfb",
+   "published": "2026-12-24T00:40:01+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Victoria’s Coalition is ditching the ban on gas appliances. But that won’t fix the state’s looming energy problem",
+   "summary": "The Wilson government says it will allow more gas exploration but experts say it won’t address the shortage and household bills will be higher Sign up for climate and environment e",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/24/victoria-coalition-ditch-gas-appliance-ban-politics-analysis",
+   "published": "2026-12-24T01:07:00+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
+   "summary": "Hasina was sentenced to death in absentia for crimes against humanity over a crackdown on protesters in 2024 Fugitive Bangladeshi former prime minister Sheikh Hasina will return ho",
+   "link": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
+   "published": "2026-12-24T02:00:38+00:00"
+  },
+  {
+   "outlet": "The Intercept",
+   "headline": "This Decades-Old Essay Predicted Everything That Would Go Wrong in Trump’s Iran War",
+   "summary": "Tom Engelhardt predicted 20 years ago that in a war on Iran, the “nature of the catastrophe will be evident on day one.” He was right. The post This Decades-Old Essay Predicted Eve",
+   "link": "https://theintercept.com/2026/12/23/tomdispatch-iran-war/",
+   "published": "2026-12-23T12:00:00+00:00"
+  },
+  {
+   "outlet": "The Intercept",
+   "headline": "He Brought a Protest Banner to a Parade. The NYPD Launched a Terrorism Investigation.",
+   "summary": "The arrest came about a week after Mayor Zohran Mamdani disbanded the notorious SRG unit in an effort to decouple protest policing and counterterror work. The post He Brought a Pro",
+   "link": "https://theintercept.com/2026/12/23/protest-banner-nypd-terrorism-investigation-mamdani/",
+   "published": "2026-12-23T15:57:06+00:00"
+  },
+  {
+   "outlet": "The Intercept",
+   "headline": "Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium",
+   "summary": "The New York governor campaigned on pausing data centers but has pushed for amendments to weaken the ban. The post Kathy Hochul Is on the Verge of Gutting Her Data Center Moratoriu",
+   "link": "https://theintercept.com/2026/12/23/kathy-hochul-data-center-moratorium-new-york/",
+   "published": "2026-12-23T19:31:04+00:00"
   }
  ]
 }
