@@ -1,30 +1,27 @@
 {
- "built": "2026-12-24T03:13:57.588856+00:00",
+ "built": "2026-12-25T01:17:27.574080+00:00",
  "window_hours": 24,
  "part": "briefing-input-2.json",
  "all_parts": [
   "briefing-input.json",
-  "briefing-input-2.json",
-  "briefing-input-3.json"
+  "briefing-input-2.json"
  ],
  "outlets_here": [
-  "Inside Climate News",
-  "KFF Health News",
-  "National Review",
-  "NPR",
   "PBS NewsHour",
   "Politico",
   "ProPublica",
   "Reason",
-  "Rest of World",
   "Science News",
   "Semafor",
   "STAT",
+  "The Diplomat",
   "The Dispatch",
   "The Guardian",
-  "The Intercept"
+  "The Intercept",
+  "The Jerusalem Post",
+  "The Moscow Times"
  ],
- "story_count": 144,
+ "story_count": 116,
  "feeds_with_problems": [
   "https://san.com/feed/: no items (page began: <!doctype html> <html lang=\"en\"> <head> \t<meta charset=\"utf-8\"> \t<meta name=\"vie)",
   "https://www.positive.news/feed/: HTTP 403",
@@ -36,984 +33,410 @@
  ],
  "stories": [
   {
-   "outlet": "Inside Climate News",
-   "headline": "Making New York City’s Clean Energy Transition Affordable for All",
-   "summary": "New Yorkers pay some of the highest electricity prices in the country. As climate change intensifies cooling needs and winter brings increased demand for heating, many households s",
-   "link": "https://insideclimatenews.org/news/23122026/making-new-york-citys-clean-energy-transition-affordable-for-all/",
-   "published": "2026-12-23T09:45:00+00:00"
-  },
-  {
-   "outlet": "Inside Climate News",
-   "headline": "Plastic Recycling’s False Promise Swamps Developing Countries With Waste",
-   "summary": "Prisoners of Plastic: Third in a series about the health and environmental harms of open burning of plastic in low-resource countries like Guatemala. This story was supported by th",
-   "link": "https://insideclimatenews.org/news/23122026/guatemala-plastic-recycling-false-promise/",
-   "published": "2026-12-23T09:55:00+00:00"
-  },
-  {
-   "outlet": "Inside Climate News",
-   "headline": "The Year in Climate: The Planet Kept Warming. The UN Stalled. Voters Revolted.",
-   "summary": "There is a saying, often repeated in climate debates: When you’re in a hole, stop digging. In 2026, the hole got frighteningly deep. The planet crossed a threshold for average temp",
-   "link": "https://insideclimatenews.org/news/23122026/2026-year-in-climate/",
-   "published": "2026-12-23T10:00:00+00:00"
-  },
-  {
-   "outlet": "Inside Climate News",
-   "headline": "A Mining Company Wanted a Law Passed. Its Private Foundation Helped Drum Up Support.",
-   "summary": "This story is a partnership between Inside Climate News and the Billings Gazette. A mining firm’s private foundation in Montana pushed tirelessly this year to generate local suppor",
-   "link": "https://insideclimatenews.org/news/23122026/a-mining-company-wanted-a-law-passed-its-private-foundation-helped-drum-up-support/",
-   "published": "2026-12-23T19:00:00+00:00"
-  },
-  {
-   "outlet": "KFF Health News",
-   "headline": "Fit To Fly? ICE Doesn’t Always Check, Leading to Botched Deportations and Sicker Detainees",
-   "summary": "As the Trump administration has ramped up immigrant deportations, a KFF Health News investigation finds that officials are not caring for migrants before travel, putting them at ri",
-   "link": "https://kffhealthnews.org/public-health/ice-trump-deportation-flights-immigrant-detainees-travel-medical-checks-health-risks/",
-   "published": "2026-12-23T10:00:00+00:00"
-  },
-  {
-   "outlet": "KFF Health News",
-   "headline": "The Year’s Best Advice for Patients Facing Big Medical Bills",
-   "summary": "As the “Bill of the Month” series approaches its ninth anniversary, here are 2026’s top takeaways for patients navigating a healthcare minefield.",
-   "link": "https://kffhealthnews.org/health-care-costs/bill-of-the-month-2026-best-advice-medical-charges/",
-   "published": "2026-12-23T10:00:00+00:00"
-  },
-  {
-   "outlet": "KFF Health News",
-   "headline": "That Health Insurance Portal May Not Be So Private",
-   "summary": "Four class action lawsuits allege that health insurance companies spy on their members, then share their data. The companies are fighting the suits and have asked that they be dism",
-   "link": "https://kffhealthnews.org/health-industry/insurers-privacy-personal-sensitive-data-sharing-lawsuits-member-portals/",
-   "published": "2026-12-23T10:00:00+00:00"
-  },
-  {
-   "outlet": "KFF Health News",
-   "headline": "Listen to the Latest ‘KFF Health News Minute’",
-   "summary": "The \"KFF Health News Minute\" brings original healthcare and health policy reporting from our newsroom to the airwaves each week.",
-   "link": "https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/",
-   "published": "2026-12-23T10:01:06+00:00"
-  },
-  {
-   "outlet": "KFF Health News",
-   "headline": "Taking Stock of the Trump Administration’s Impact on America’s Health",
-   "summary": "Rising rates of HIV, delayed cancer treatment, and a further resurgence of vaccine-preventable diseases could be on the horizon, a KFF Health News analysis shows.",
-   "link": "https://kffhealthnews.org/public-health/trump-health-policies-effects-rfk-transgender-hiv-dei-vaccines-abortion-immigrants-food/",
-   "published": "2026-12-23T15:53:30+00:00"
-  },
-  {
-   "outlet": "National Review",
-   "headline": "The Economic Miracle of Christmas Lights",
-   "summary": "A great benefit of abundant energy is that we can afford to use it for purposes that have little to do with the necessities of life.",
-   "link": "https://www.nationalreview.com/article/the-economic-miracle-of-christmas-lights",
-   "published": "2026-12-23T11:00:00+00:00"
-  },
-  {
-   "outlet": "National Review",
-   "headline": "JD Vance’s Math Problem",
-   "summary": "The vice president’s attempt to pit a minority of the GOP against the majority doesn’t add up.",
-   "link": "https://www.nationalreview.com/article/jd-vance-s-math-problem",
-   "published": "2026-12-23T11:00:00+00:00"
-  },
-  {
-   "outlet": "National Review",
-   "headline": "The Supreme Court Must Affirm Supremacy in Federal Drug-Pricing Program",
-   "summary": "State laws have inappropriately expanded the 340B program.",
-   "link": "https://www.nationalreview.com/article/the-supreme-court-must-affirm-supremacy-in-federal-drug-pricing-program",
-   "published": "2026-12-23T11:00:00+00:00"
-  },
-  {
-   "outlet": "National Review",
-   "headline": "After the Blue Wave, Democrats Are Coming Down on the Side of School Choice",
-   "summary": "Seven Democratic leaders have now opted into the Federal Scholarship Tax Credit program despite union opposition.",
-   "link": "https://www.nationalreview.com/article/after-the-blue-wave-democrats-are-coming-down-on-the-side-of-school-choice",
-   "published": "2026-12-23T11:00:00+00:00"
-  },
-  {
-   "outlet": "National Review",
-   "headline": "Is Wes Moore Guilty of Stolen Valor?",
-   "summary": "The Maryland governor should address the evidence against him before beginning any 2028 presidential campaign.",
-   "link": "https://www.nationalreview.com/article/is-wes-moore-guilty-of-stolen-valor",
-   "published": "2026-12-23T11:00:00+00:00"
-  },
-  {
-   "outlet": "National Review",
-   "headline": "The Condescending Smell of The Debut",
-   "summary": "Show-off politics ruin community theater tribute.",
-   "link": "https://www.nationalreview.com/article/the-condescending-smell-of-the-debut",
-   "published": "2026-12-23T11:00:00+00:00"
-  },
-  {
-   "outlet": "NPR",
-   "headline": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-   "summary": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-   "published": "2026-12-23T06:11:14+00:00"
-  },
-  {
-   "outlet": "NPR",
-   "headline": "Did your holiday flight get delayed or canceled? Here's what to do first",
-   "summary": "Don't wait until your flight is canceled to look for alternatives. Consumer travel journalist Scott Laird shares tips for getting ahead of holiday travel disruptions.",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
-   "published": "2026-12-23T09:40:59+00:00"
-  },
-  {
-   "outlet": "NPR",
-   "headline": "Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump",
-   "summary": "NPR's Leila Fadel speaks with Daniel Shapiro, former U.S. ambassador to Israel, about Tuesday's meeting between President Trump and new Israeli Prime Minister Gadi Eisenkot in Mar-",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump",
-   "published": "2026-12-23T09:41:29+00:00"
-  },
-  {
-   "outlet": "NPR",
-   "headline": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
-   "summary": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
-   "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
-   "published": "2026-12-23T12:14:37+00:00"
-  },
-  {
-   "outlet": "NPR",
-   "headline": "What to know about the affiliate link economy behind gift guide revenue and shop slop",
-   "summary": "If gift guides seem to be proliferating and getting more expensive, we'd like to introduce you to the affiliate link economy behind the rise of gift guide revenue and shop slop.",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6085763/what-to-know-about-the-affiliate-link-economy-behind-gift-guide-revenue-and-shop-slop",
-   "published": "2026-12-23T22:08:51+00:00"
+   "outlet": "PBS NewsHour",
+   "headline": "Winter weather and heavy rain threaten Christmas Eve travels across eastern U.S.",
+   "summary": "Flight delays also were expected to persist across the eastern U.S. after thousands of delays Wednesday.",
+   "link": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s",
+   "published": "2026-12-24T15:51:20+00:00"
   },
   {
    "outlet": "PBS NewsHour",
-   "headline": "AP source: Homeland Security has fired an ICE officer who fatally shot a man in Maine",
-   "summary": "David Brouillette shot and killed 25-year-old Johan Sebastián Durán Guerrero in July while Durán Guerrero was in his car near his home in the coastal city of Biddeford.",
-   "link": "https://www.pbs.org/newshour/nation/ap-source-homeland-security-has-fired-an-ice-officer-who-fatally-shot-a-man-in-maine",
-   "published": "2026-12-23T18:31:35+00:00"
+   "headline": "Russia and Ukraine accuse each other of violating 2-day Christmas ceasefire",
+   "summary": "It is the first of three 48-hour pauses planned over the holidays, with others set for New Year's and Orthodox Christmas.",
+   "link": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire",
+   "published": "2026-12-24T16:45:08+00:00"
   },
   {
    "outlet": "PBS NewsHour",
-   "headline": "UAE investors are pulling stake in Trump family-linked crypto firm",
-   "summary": "A company linked to the United Arab Emirates government bought a stake in World Liberty for $500 million shortly before Donald Trump's inauguration to his second presidential term ",
-   "link": "https://www.pbs.org/newshour/politics/uae-investors-are-pulling-stake-in-trump-family-linked-crypto-firm",
-   "published": "2026-12-23T18:42:37+00:00"
+   "headline": "Thousands gather for Christmas in Bethlehem",
+   "summary": "Under a soaring Christmas tree decorated in red and gold, many Palestinians say they feel a renewed sense of hope that the worst fighting in Gaza is over.",
+   "link": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem",
+   "published": "2026-12-24T17:14:05+00:00"
   },
   {
    "outlet": "PBS NewsHour",
-   "headline": "A Beirut Christmas tree was torched as Hezbollah supporters block roads",
-   "summary": "The torching of the tree spurred outrage in the country, where Christians make up around a third of the population. Many Muslim families also join in Christmas celebrations, includ",
-   "link": "https://www.pbs.org/newshour/world/a-beirut-christmas-tree-was-torched-as-hezbollah-supporters-block-roads",
-   "published": "2026-12-23T18:57:13+00:00"
+   "headline": "United Nations approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
+   "summary": "Catherine Pollard, a Guyanese diplomat, will be the first woman to lead the U.N. in its 81-year history, however briefly.",
+   "link": "https://www.pbs.org/newshour/world/united-nations-approves-caretaker-secretary-general-after-failing-to-pick-a-leader-for-the-first-time-since-1961",
+   "published": "2026-12-24T18:23:43+00:00"
   },
   {
    "outlet": "PBS NewsHour",
-   "headline": "WATCH: Trump signs 5-year farm bill to expand ethanol in gasoline and delay SNAP changes",
-   "summary": "President Donald Trump signed a five-year farm bill Wednesday that aims to expand the use of corn-derived ethanol in gasoline and shore up the federal safety net for farmers and lo",
-   "link": "https://www.pbs.org/newshour/politics/watch-live-trump-expected-to-sign-farm-bill-at-mar-a-lago",
-   "published": "2026-12-23T19:18:42+00:00"
+   "headline": "Dutch court orders immediate ban on sale of Meta glasses in the Netherlands over privacy concerns",
+   "summary": "The court also prohibits Meta from using recordings of Dutch residents to train AI models.",
+   "link": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns",
+   "published": "2026-12-24T19:21:07+00:00"
   },
   {
    "outlet": "PBS NewsHour",
-   "headline": "MLB says it has lost money 7 straight seasons in letter to Congress defending salary cap push",
-   "summary": "In a 25-page letter, baseball Commissioner Rob Manfred argued that players' share of league revenues has dropped during the sport's last four labor contracts, from 57.6% in 2003-06",
-   "link": "https://www.pbs.org/newshour/nation/mlb-says-it-has-lost-money-7-straight-seasons-in-letter-to-congress-defending-salary-cap-push",
-   "published": "2026-12-23T19:36:15+00:00"
+   "headline": "Trump says he'll sign chips export bill after announcing extension of trade truce with China",
+   "summary": "Trump told NBC News he planned to sign a bipartisan bill passed by Congress that curbs the export of advanced computer chips to countries such as China.",
+   "link": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china",
+   "published": "2026-12-24T19:51:30+00:00"
   },
   {
    "outlet": "PBS NewsHour",
-   "headline": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
-   "summary": "U.S. District Judge Myong Joun granted an administrative stay of the plan through Jan. 8. The ruling comes a day after several refugee organizations filed a lawsuit to block the pl",
-   "link": "https://www.pbs.org/newshour/politics/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees",
-   "published": "2026-12-23T19:46:43+00:00"
+   "headline": "Eat too much during the holidays? In the NFL, you could pay the price",
+   "summary": "Players must stay disciplined, balancing holiday indulgence with their professional responsibilities.",
+   "link": "https://www.pbs.org/newshour/nation/eat-too-much-during-the-holidays-in-the-nfl-you-could-pay-the-price",
+   "published": "2026-12-24T20:17:48+00:00"
   },
   {
    "outlet": "PBS NewsHour",
-   "headline": "FDA will decide next year whether to approve the first psychedelic medicine for depression",
-   "summary": "U.S. health regulators won't decide until next year whether to approve a closely watched depression drug made with psilocybin, the mind-altering ingredient from magic mushrooms. If",
-   "link": "https://www.pbs.org/newshour/health/fda-will-decide-next-year-whether-to-approve-the-first-psychedelic-medicine-for-depression",
-   "published": "2026-12-23T20:54:59+00:00"
+   "headline": "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated",
+   "summary": "The judge stated that the government violated Mendoza's rights by not providing notice and a hearing before detaining him.",
+   "link": "https://www.pbs.org/newshour/nation/judge-rules-man-arrested-by-ice-at-seattle-tacoma-airport-had-rights-violated",
+   "published": "2026-12-24T21:04:50+00:00"
   },
   {
    "outlet": "PBS NewsHour",
-   "headline": "AI can help manage your finances. Banks have concerns",
-   "summary": "Increasingly, AI companies are moving beyond standard chatbots to create personal finance tools that can take action within bank, brokerage and credit card accounts. In response, f",
-   "link": "https://www.pbs.org/newshour/economy/ai-can-help-manage-your-finances-banks-have-concerns",
-   "published": "2026-12-23T21:23:00+00:00"
+   "headline": "U.S. military will support immigration enforcement with planes and National Guard troops, AP reports",
+   "summary": "The agreement follows a deal made in September in which the Pentagon approved the use of up to 5,000 National Guard troops to provide administrative and processing support at Immig",
+   "link": "https://www.pbs.org/newshour/nation/u-s-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-ap-reports",
+   "published": "2026-12-24T21:14:30+00:00"
   },
   {
    "outlet": "PBS NewsHour",
-   "headline": "Bullying drove these families to homeschooling. Leaving public school came at a cost",
-   "summary": "Fourth grade was the school year Jheryn Brew — once an upbeat child — turned depressed, anxious and angry.",
-   "link": "https://www.pbs.org/newshour/education/bullying-drove-these-families-to-homeschooling-leaving-public-school-came-at-a-cost",
-   "published": "2026-12-23T22:12:11+00:00"
+   "headline": "Judge orders ICE to restore detainee locations after immigrants vanished from online tracker",
+   "summary": "The judge ordered the government to halt the policy change while the lawsuit proceeds.",
+   "link": "https://www.pbs.org/newshour/nation/judge-orders-ice-to-restore-detainee-locations-after-immigrants-vanished-from-online-tracker",
+   "published": "2026-12-24T22:00:47+00:00"
   },
   {
    "outlet": "PBS NewsHour",
-   "headline": "Why experts say Trump's plan to pay stay-at-home parents is a 'zero-sum game'",
-   "summary": "Experts say the policy will primarily help parents already at home with children but note that single parents or families with two working parents will likely lose out.",
-   "link": "https://www.pbs.org/newshour/nation/why-experts-say-trumps-plan-to-pay-stay-at-home-parents-is-a-zero-sum-game",
-   "published": "2026-12-23T22:20:05+00:00"
+   "headline": "Spotted lanternfly honey stirs up strong reactions",
+   "summary": "Many people on the East Coast might have noticed the colorful spotted lanternflies invading trees and buildings. One sweet side effect of this otherwise unpleasant takeover is the ",
+   "link": "https://www.pbs.org/newshour/show/spotted-lanternfly-honey-stirs-up-strong-reactions",
+   "published": "2026-12-24T23:30:03+00:00"
   },
   {
    "outlet": "PBS NewsHour",
-   "headline": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
-   "summary": "The U.S. and China will extend their trade truce by six months until July 10, 2027, the Trump administration announced Wednesday, about a week after President Donald Trump met with",
-   "link": "https://www.pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months",
-   "published": "2026-12-23T22:24:08+00:00"
+   "headline": "New book explores why 'Joy Is a Risk Worth Taking,' even in difficult times",
+   "summary": "During challenging times, how can we find and create moments of joy? Psychologist and Stanford lecturer Kelly McGonigal joined Amna Nawaz to discuss her book, \"Joy Is a Risk Worth ",
+   "link": "https://www.pbs.org/newshour/show/new-book-explores-why-joy-is-a-risk-worth-taking-even-in-difficult-times",
+   "published": "2026-12-24T23:35:20+00:00"
   },
   {
    "outlet": "PBS NewsHour",
-   "headline": "WATCH: Love it or hate it, spotted lanternfly honey is spreading. Here's what to know",
-   "summary": "There's a new type of honey emerging in the United States: spotted lanternfly honey. Made by bees who have come in contact with invasive lanternflies spreading across the Northeast",
-   "link": "https://www.pbs.org/newshour/science/watch-love-it-or-hate-it-spotted-lanternfly-honey-is-spreading-heres-what-to-know",
-   "published": "2026-12-23T22:55:22+00:00"
+   "headline": "Federal hemp THC ban puts popular products and businesses at risk",
+   "summary": "A new federal ban on hemp products took effect this month, making many THC-infused drinks, gummies, vapes and certain CBD oils and lotions illegal. Stephanie Sy reports on the poli",
+   "link": "https://www.pbs.org/newshour/show/hemp-banfederal-hemp-thc-ban-puts-popular-products-and-businesses-at-risk",
+   "published": "2026-12-24T23:40:51+00:00"
   },
   {
    "outlet": "PBS NewsHour",
-   "headline": "Russ Levenson and Sam Waterston join Amna Nawaz on 'Settle In'",
-   "summary": "Retired Episcopal priest Russ Levenson and actor Sam Waterston have spent much of their lives thinking about faith and what it means to live it. On \"Settle In,\" Amna Nawaz spoke wi",
-   "link": "https://www.pbs.org/newshour/show/russ-levenson-and-sam-waterston-join-amna-nawaz-on-settle-in",
-   "published": "2026-12-23T23:15:36+00:00"
+   "headline": "Prominent Gaza doctor detained by Israel for 2 years as health deteriorates",
+   "summary": "Since the war in Gaza began over three years ago, Israel has detained over 400 Gaza health workers. Dozens are still in Israeli custody, including at least 14 doctors held without ",
+   "link": "https://www.pbs.org/newshour/show/prominent-gaza-doctor-detained-by-israel-for-2-years-as-health-deteriorates",
+   "published": "2026-12-24T23:45:20+00:00"
   },
   {
    "outlet": "PBS NewsHour",
-   "headline": "Remembering Clint Eastwood and his legacy in American cinema",
-   "summary": "A day after his death, tributes are pouring in for Clint Eastwood. He was cinema's toughest and most enduring icon, a man of few words, sharp looks and a rugged personality that co",
-   "link": "https://www.pbs.org/newshour/show/remembering-clint-eastwood-and-his-legacy-in-american-cinema",
-   "published": "2026-12-23T23:20:33+00:00"
+   "headline": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
+   "summary": "Officials in Kyiv and Moscow say a two-day Christmas ceasefire is largely holding. But Russian President Putin and Ukrainian President Zelenskyy have also accused each other of vio",
+   "link": "https://www.pbs.org/newshour/show/as-christmas-ceasefire-holds-a-look-at-where-the-ukraine-war-stands",
+   "published": "2026-12-24T23:50:41+00:00"
   },
   {
    "outlet": "PBS NewsHour",
-   "headline": "How elections around the globe in 2026 brought shifts in power",
-   "summary": "This year brought sudden shifts in power and unexpected results from the ballot box in elections around the world. Stephanie Sy looks at what voters decided and takes us through so",
-   "link": "https://www.pbs.org/newshour/show/how-elections-around-the-globe-in-2026-brought-shifts-in-power",
-   "published": "2026-12-23T23:25:45+00:00"
-  },
-  {
-   "outlet": "PBS NewsHour",
-   "headline": "Walmart's digital price tags test consumer trust and spark fears of higher costs",
-   "summary": "As Americans scramble to wrap up their last-minute holiday shopping, some consumers are worried that retailers are collecting data about them to charge higher prices. Economics cor",
-   "link": "https://www.pbs.org/newshour/show/walmarts-digital-price-tags-test-consumer-trust-and-spark-fears-of-higher-costs",
-   "published": "2026-12-23T23:30:32+00:00"
-  },
-  {
-   "outlet": "PBS NewsHour",
-   "headline": "Rep.-elect calls on Trump to unfreeze Minnesota disaster aid",
-   "summary": "Earlier this month, the Trump administration halted all federal disaster aid to Minnesota, freezing $125 million in approved funding. It came after the White House budget director ",
-   "link": "https://www.pbs.org/newshour/show/rep-elect-calls-on-trump-to-unfreeze-minnesota-disaster-aid",
-   "published": "2026-12-23T23:35:19+00:00"
-  },
-  {
-   "outlet": "PBS NewsHour",
-   "headline": "The security challenges of Trump's 23-day stay at Mar-a-Lago",
-   "summary": "President Trump is in the middle of a planned 23-day stay at his Mar-a-Lago resort in Florida, where he opened the doors to world leaders, including the new prime minister of Israe",
-   "link": "https://www.pbs.org/newshour/show/the-security-challenges-of-trumps-23-day-stay-at-mar-a-lago",
-   "published": "2026-12-23T23:40:03+00:00"
-  },
-  {
-   "outlet": "PBS NewsHour",
-   "headline": "News Wrap: Pakistan launches deadly airstrikes on Afghanistan",
-   "summary": "In our news wrap Wednesday, Pakistan launched airstrikes into neighboring Afghanistan, killing at least a dozen people, according to the Taliban government; a powerful storm system",
-   "link": "https://www.pbs.org/newshour/show/news-wrap-pakistan-launches-deadly-airstrikes-on-afghanistan",
-   "published": "2026-12-23T23:45:46+00:00"
-  },
-  {
-   "outlet": "PBS NewsHour",
-   "headline": "Russia bombards Ukraine ahead of Christmas ceasefire",
-   "summary": "Russia and Ukraine appear to have begun a brief Christmas ceasefire. But not before Moscow launched waves of deadly strikes hours earlier, including in the capital. Drones and ball",
-   "link": "https://www.pbs.org/newshour/show/russia-bombards-ukraine-ahead-of-christmas-ceasefire",
-   "published": "2026-12-23T23:50:00+00:00"
+   "headline": "News Wrap: Suicide bomber kills 27 at funeral in Pakistan",
+   "summary": "In our news wrap Thursday, a suicide bombing at a funeral in northwestern Pakistan killed at least 27 people, a massive winter storm brought rainy conditions across the eastern Uni",
+   "link": "https://www.pbs.org/newshour/show/news-wrap-suicide-bomber-kills-27-at-funeral-in-pakistan",
+   "published": "2026-12-24T23:55:22+00:00"
   },
   {
    "outlet": "Politico",
-   "headline": "‘Lawfare’ is coming",
-   "summary": "",
-   "link": "https://www.politico.com/video/2026/12/23/lawfare-is-coming-2261005",
-   "published": "2026-12-23T10:45:00+00:00"
+   "headline": "Poll: Americans are all over the place on who should run in 2028",
+   "summary": "JD Vance and Kamala Harris top their fields, a new POLITICO Poll shows. But splits emerge based on whether voters prioritize winning — or an ideological purity test.",
+   "link": "https://www.politico.com/news/2026/12/24/poll-voter-splits-2028-electability-ideology-01227066",
+   "published": "2026-12-24T11:00:00+00:00"
   },
   {
    "outlet": "ProPublica",
-   "headline": "One Year Later, the Devastation Dealt by ICE’s Operation Metro Surge Remains “Incalculable”",
-   "summary": "The post One Year Later, the Devastation Dealt by ICE’s Operation Metro Surge Remains “Incalculable” appeared first on ProPublica .",
-   "link": "https://www.propublica.org/article/operation-metro-surge-minnesota-one-year-of-devastation",
-   "published": "2026-12-23T10:00:00+00:00"
+   "headline": "The Most Read ProPublica Stories of 2026",
+   "summary": "The post The Most Read ProPublica Stories of 2026 appeared first on ProPublica .",
+   "link": "https://www.propublica.org/article/propublica-most-read-stories-2026",
+   "published": "2026-12-24T10:00:00+00:00"
   },
   {
    "outlet": "ProPublica",
-   "headline": "California Bill Would Require Greater Scrutiny of Theme Park Rides After Serious Injury",
-   "summary": "The post California Bill Would Require Greater Scrutiny of Theme Park Rides After Serious Injury appeared first on ProPublica .",
-   "link": "https://www.propublica.org/article/california-bill-theme-park-injuries-six-flags-x2",
-   "published": "2026-12-23T17:30:00+00:00"
-  },
-  {
-   "outlet": "Reason",
-   "headline": "Trump's Weaponization of Energy Department Grants Fails the 'Rational Basis' Test",
-   "summary": "President Donald Trump next to a photo of electrical lines",
-   "link": "https://reason.com/2026/12/23/trumps-weaponization-of-energy-department-grants-fails-the-rational-basis-test/",
-   "published": "2026-12-23T05:01:16+00:00"
+   "headline": "DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands.",
+   "summary": "The post DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands. appeared first on ProPublica .",
+   "link": "https://www.propublica.org/article/american-citizens-ice-detention-update",
+   "published": "2026-12-24T19:15:00+00:00"
   },
   {
    "outlet": "Reason",
    "headline": "Open Thread",
    "summary": "What’s on your mind?",
-   "link": "https://reason.com/volokh/2026/12/23/open-thread-427/",
-   "published": "2026-12-23T08:00:00+00:00"
+   "link": "https://reason.com/volokh/2026/12/24/open-thread-428/",
+   "published": "2026-12-24T08:00:00+00:00"
   },
   {
    "outlet": "Reason",
-   "headline": "Brickbat: Check, Double Check, Still Mess Up",
-   "summary": "Body camera footage of Gunnison Police Officer Chester Morris approaching a car with his gun drawn.",
-   "link": "https://reason.com/2026/12/23/brickbat-check-double-check-still-mess-up/",
-   "published": "2026-12-23T09:00:14+00:00"
+   "headline": "Brickbat: Professional Perks",
+   "summary": "Mecklenburg County, North Carolina, Sheriff Garry McFadden",
+   "link": "https://reason.com/2026/12/24/brickbat-professional-perks/",
+   "published": "2026-12-24T09:00:02+00:00"
   },
   {
    "outlet": "Reason",
-   "headline": "Today in Supreme Court History: December 23, 1745",
-   "summary": "12/23/1745: Chief Justice John Jay's birthday. The post Today in Supreme Court History: December 23, 1745 appeared first on Reason.com.",
-   "link": "https://reason.com/volokh/2026/12/23/today-in-supreme-court-history-december-23-1745-8/",
-   "published": "2026-12-23T12:00:16+00:00"
+   "headline": "Today in Supreme Court History: December 24, 1798",
+   "summary": "12/24/1798: The Virginia Resolution, authored by James Madison, is published. The post Today in Supreme Court History: December 24, 1798 appeared first on Reason.com.",
+   "link": "https://reason.com/volokh/2026/12/24/today-in-supreme-court-history-december-24-1798-8/",
+   "published": "2026-12-24T12:00:59+00:00"
   },
   {
    "outlet": "Reason",
-   "headline": "An Economists' Festivus Against Tariffs",
-   "summary": "\"Seinfeld\" actors during Festivus.",
-   "link": "https://reason.com/2026/12/23/an-economists-festivus-against-tariffs/",
-   "published": "2026-12-23T12:30:07+00:00"
+   "headline": "88 Senators Just Voted To Worsen America's Debt Crisis",
+   "summary": "Packages with SNAP on them seen next to a roll of money",
+   "link": "https://reason.com/2026/12/24/88-senators-just-voted-to-worsen-americas-debt-crisis/",
+   "published": "2026-12-24T12:30:57+00:00"
   },
   {
    "outlet": "Reason",
-   "headline": "Tehran Must Behave",
-   "summary": "President Donald Trump and Israeli Prime Minister Gadi Eisenkot",
-   "link": "https://reason.com/2026/12/23/tehran-must-behave/",
-   "published": "2026-12-23T14:30:46+00:00"
+   "headline": "More Americans Will Be Able To Use Plug-In Solar Panels in 2027",
+   "summary": "Scott Weiner",
+   "link": "https://reason.com/2026/12/24/more-americans-will-be-able-to-use-plug-in-solar-panels-in-2027/",
+   "published": "2026-12-24T13:00:24+00:00"
   },
   {
    "outlet": "Reason",
-   "headline": "Has the American Constitution Society \"Failed\"?",
-   "summary": "A new paper--arguably the first to analyze this element of the modern liberal legal movement--argues that it has.",
-   "link": "https://reason.com/volokh/2026/12/23/has-the-american-constitution-society-failed/",
-   "published": "2026-12-23T15:33:41+00:00"
+   "headline": "Mass. High Court Discusses Restrictions on Citizen Speech at Town Board Meetings",
+   "summary": "From Barros v. Select Board of Nantucket, decided yesterday by the Massachusetts high court, in an opinion by Justice Serge… The post Mass. High Court Discusses Restrictions on Cit",
+   "link": "https://reason.com/volokh/2026/12/24/mass-high-court-discusses-restrictions-on-citizen-speech-at-town-board-meetings/",
+   "published": "2026-12-24T13:01:18+00:00"
   },
   {
    "outlet": "Reason",
-   "headline": "Is America Taking Free Speech for Granted?",
-   "summary": "Nico Perrino appears on the left. Nick Gillespie appears on the right. Bold text in the center of the screen reads \"WE MUST DEFEND IT\"",
-   "link": "https://reason.com/podcast/2026/12/23/is-america-taking-free-speech-for-granted/",
-   "published": "2026-12-23T16:00:04+00:00"
+   "headline": "AmFest Showed the Conservative Movement Is a Flailing Franchise",
+   "summary": "JD Vance",
+   "link": "https://reason.com/2026/12/24/amfest-showed-the-conservative-movement-is-a-flailing-franchise/",
+   "published": "2026-12-24T16:00:49+00:00"
   },
   {
    "outlet": "Reason",
-   "headline": "Politicians Play Santa All Year. Their Gifts Keep People Poor.",
-   "summary": "A man volunteers at L.A. Mission",
-   "link": "https://reason.com/2026/12/23/politicians-play-santa-all-year-their-gifts-keep-people-poor/",
-   "published": "2026-12-23T16:35:27+00:00"
+   "headline": "The Environmental Benefits of Electrification -- Brazil Edition",
+   "summary": "A new study showing how rural electrification can facilitate greater conservation.",
+   "link": "https://reason.com/volokh/2026/12/24/the-environmental-benefits-of-electrification-brazil-edition/",
+   "published": "2026-12-24T17:01:08+00:00"
   },
   {
    "outlet": "Reason",
-   "headline": "Conviction (+ 25-Year Sentence) for Indecent Liberties with Child Reversed on Appeal, Because Kansas AG Failed to File a Brief",
-   "summary": "The court concluded that the defendant's constitutional rights were violated; the state could have argued that the error was harmless beyond a reasonable doubt, and was ordered to ",
-   "link": "https://reason.com/volokh/2026/12/23/conviction-25-year-sentence-for-indecent-liberties-with-child-reversed-on-appeal-because-kansas-ag-failed-to-file-a-brief/",
-   "published": "2026-12-23T16:35:51+00:00"
+   "headline": "Free Exercise Rights, Privacy Rights, and Gender-Based Rooming Assignments on School-Sponsored Overnight Trips",
+   "summary": "From Wailes v. Jefferson County Public Schools, decided yesterday by Tenth Circuit Judge Nancy Moritz, joined by Judges Harris Hartz… The post Free Exercise Rights, Privacy Rights,",
+   "link": "https://reason.com/volokh/2026/12/24/free-exercise-rights-privacy-rights-and-gender-based-rooming-assignments-on-school-sponsored-overnight-trips/",
+   "published": "2026-12-24T23:26:21+00:00"
   },
   {
    "outlet": "Reason",
-   "headline": "Internet and Telecommunications Casebook Hot off the Virtual Press",
-   "summary": "For better or worse, the regulation of new technologies relies on decades-old laws. And what about AI regulation?",
-   "link": "https://reason.com/volokh/2026/12/23/internet-and-telecommunications-casebook-hot-off-the-virtual-press/",
-   "published": "2026-12-23T18:32:43+00:00"
-  },
-  {
-   "outlet": "Reason",
-   "headline": "Clint Eastwood's Peaceful Vision",
-   "summary": "Clint Eastwood",
-   "link": "https://reason.com/2026/12/23/clint-eastwoods-peaceful-vision/",
-   "published": "2026-12-23T19:08:49+00:00"
-  },
-  {
-   "outlet": "Reason",
-   "headline": "Trump Is Trying To Deport Somali Refugees for a Problem His Administration Created",
-   "summary": "Somali refugees",
-   "link": "https://reason.com/2026/12/23/trump-is-trying-to-deport-somali-refugees-for-a-problem-his-administration-created/",
-   "published": "2026-12-23T21:00:35+00:00"
-  },
-  {
-   "outlet": "Reason",
-   "headline": "California City Cracks Down on Christmas Cocoa and Popcorn Stands",
-   "summary": "Christmas decorations",
-   "link": "https://reason.com/2026/12/23/california-city-cracks-down-on-christmas-cocoa-and-popcorn-stands/",
-   "published": "2026-12-23T21:20:03+00:00"
-  },
-  {
-   "outlet": "Reason",
-   "headline": "City Ordinance Limiting Unrelated Cohabitation Exceeds Scope of Police Power, Ohio Supreme Court Rules",
-   "summary": "An important victory for private property rights in the State of Ohio",
-   "link": "https://reason.com/volokh/2026/12/23/city-ordinance-limiting-unrelated-cohabitation-exceeds-scope-of-police-power-ohio-supreme-court-rules/",
-   "published": "2026-12-23T22:00:03+00:00"
-  },
-  {
-   "outlet": "Reason",
-   "headline": "Booing Vance, RIP Clint Eastwood, Doomsday Review",
-   "summary": "Robby Soave and Christian Britschgi are feeling festive as they discuss J.D. Vance's poorly received appearance at TPUSA AmFest and pay their respects to libertarian icon Clint Eas",
-   "link": "https://reason.com/podcast/2026/12/23/booing-vance-rip-clint-eastwood-doomsday-review/",
-   "published": "2026-12-23T22:00:39+00:00"
-  },
-  {
-   "outlet": "Reason",
-   "headline": "Concord, Massachusetts, Reverses Course on Its Hate Reporting System",
-   "summary": "Man holding a finger to his lips in the 'hush' gesture",
-   "link": "https://reason.com/2026/12/23/concord-massachusetts-reverses-course-on-its-hate-reporting-system/",
-   "published": "2026-12-23T22:15:04+00:00"
-  },
-  {
-   "outlet": "Reason",
-   "headline": "A Detroit Suburb's Top Cops Used Flock Cameras To Track a Critic, a Federal Lawsuit Says",
-   "summary": "an ALPR camera against a backdrop of cars on the road",
-   "link": "https://reason.com/2026/12/23/a-detroit-suburbs-top-cops-used-flock-cameras-to-track-a-critic-a-federal-lawsuit-says/",
-   "published": "2026-12-23T22:30:52+00:00"
-  },
-  {
-   "outlet": "Reason",
-   "headline": "Government Free to Restrict Teachers' Posters on Middle School Walls",
-   "summary": "From Inama v. Idaho State Bd. of Educ., decided yesterday by Judge David Nye (D. Idaho): Plaintiff Sarah Inama is… The post Government Free to Restrict Teachers' Posters on Middle ",
-   "link": "https://reason.com/volokh/2026/12/23/government-free-to-restrict-teachers-posters-on-middle-school-walls/",
-   "published": "2026-12-23T22:46:51+00:00"
-  },
-  {
-   "outlet": "Rest of World",
-   "headline": "How grassroots workers are taking back AI power",
-   "summary": "Mphatso Salazi, an Opportunity International Malawi Field Support Agent takes a photograph for Ulangizi AI asking how to grow health tomatoes at a farm in Lilongwe, Malawi, August ",
-   "link": "https://restofworld.org/2026/workers-cooperatives-ai-alternatives/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-   "published": "2026-12-23T11:00:00+00:00"
+   "headline": "Not Tortious to Post YouTube Video That Includes Conversation with Homeless Man",
+   "summary": "From Doe v. DeLuca, decided today by the Vermont Supreme Court, in an opinion by Justice Michael Drescher (affirming an… The post Not Tortious to Post YouTube Video That Includes C",
+   "link": "https://reason.com/volokh/2026/12/24/not-tortious-to-post-youtube-video-that-includes-conversation-with-homeless-man-2/",
+   "published": "2026-12-24T23:43:16+00:00"
   },
   {
    "outlet": "Science News",
-   "headline": "We loved meeting these 6 species this year",
-   "summary": "2026 introduced the world to a brand-new cast of surprising creatures. They demonstrate how much of life’s diversity is still unknown to science.",
-   "link": "https://www.sciencenews.org/article/new-species-discovered-2026-best-2026",
-   "published": "2026-12-23T16:00:00+00:00"
+   "headline": "Pancreatic cancer research leapt forward in 2026",
+   "summary": "With the approval of the new drug daraxonrasib and progress in vaccine development, pancreatic cancer research saw major advances in 2026.",
+   "link": "https://www.sciencenews.org/article/pancreatic-cancer-research-vaccine-daraxonrasib",
+   "published": "2026-12-24T16:00:00+00:00"
   },
   {
    "outlet": "Semafor",
-   "headline": "Senegal secures new financing from IMF and World Bank",
-   "summary": "The IMF's board signed off on a $2 billion loan program on Monday designed to restore public finances while protecting social spending.",
-   "link": "https://www.semafor.com/article/12/23/2026/senegal-secures-new-financing-from-the-imf-and-the-world-bank",
-   "published": "2026-12-23T13:16:45+00:00"
+   "headline": "US-China tensions intensify over potential chip curbs",
+   "summary": "Leading analysts warned that the new restrictions would invite retaliatory measures from China and increase the likelihood of a widening conflict.",
+   "link": "https://www.semafor.com/article/12/24/2026/us-china-tensions-intensify-over-potential-chip-curbs",
+   "published": "2026-12-24T11:56:49+00:00"
   },
   {
    "outlet": "Semafor",
-   "headline": "Botswana's economy hit by diamond production slump",
-   "summary": "Output of the precious stones fell nearly 20%, official figures showed, attributing the drop to planned maintenance at the Orapa mine.",
-   "link": "https://www.semafor.com/article/12/23/2026/botswanas-economy-hit-by-diamond-production-slump",
-   "published": "2026-12-23T13:17:19+00:00"
+   "headline": "OpenAI boss Sam Altman calls for new AI watchdog",
+   "summary": "Both OpenAI and Anthropic have pressed for oversight, and have said they will restrict the release of their most advanced AI models.",
+   "link": "https://www.semafor.com/article/12/24/2026/openai-boss-sam-altman-calls-for-new-ai-watchdog",
+   "published": "2026-12-24T11:57:45+00:00"
   },
   {
    "outlet": "Semafor",
-   "headline": "US funds hold about a quarter of DR Congo's debut eurobond, filings show",
-   "summary": "The investment gives Wall Street a large stake in the debt of the world's top cobalt producer.",
-   "link": "https://www.semafor.com/article/12/23/2026/us-funds-hold-about-a-quarter-of-dr-congos-debut-eurobond-filings-show",
-   "published": "2026-12-23T13:18:15+00:00"
+   "headline": "Russian strikes on Ukraine kill dozens hours before Christmas ceasefire",
+   "summary": "Hostilities between both nations increased in the run-up to the two-day truce. Meanwhile, Kyiv appears to have gained the battlefield advantage.",
+   "link": "https://www.semafor.com/article/12/24/2026/russian-strikes-on-ukraine-killed-dozens-hours-before-christmas-ceasefire",
+   "published": "2026-12-24T11:58:51+00:00"
   },
   {
    "outlet": "Semafor",
-   "headline": "Mozambique wins $176M tax case against energy giant Galp",
-   "summary": "The ruling could influence how investors approach future transactions in what is set to be one of Africa’s largest gas markets.",
-   "link": "https://www.semafor.com/article/12/23/2026/mozambique-wins-176m-tax-case-against-energy-giant-galp",
-   "published": "2026-12-23T13:18:43+00:00"
+   "headline": "Experts warn AI is increasing online scam risks",
+   "summary": "New estimates suggest internet users are scammed of as much as $500 billion — equivalent roughly to Apple’s annual revenue — each year.",
+   "link": "https://www.semafor.com/article/12/24/2026/online-scams-are-the-worlds-most-profitable-crime",
+   "published": "2026-12-24T12:00:14+00:00"
   },
   {
    "outlet": "Semafor",
-   "headline": "Sub-Saharan Africa leads global meditation rates, research says",
-   "summary": "According to research from Gallup and The Art of Living Foundation, 81% of adults in Malawi said they meditated once a month or more.",
-   "link": "https://www.semafor.com/article/12/23/2026/sub-saharan-africa-in-the-lead-for-meditation-rates-globally-research-says",
-   "published": "2026-12-23T13:20:06+00:00"
+   "headline": "Japan carmakers join forces to counter fast-growing Chinese threat",
+   "summary": "Nissan has restarted merger talks with Honda, the Financial Times said, and is in discussions with Toyota over partnering on engine technology development.",
+   "link": "https://www.semafor.com/article/12/24/2026/japan-automakers-work-together-to-counter-fast-growing-chinese-threat",
+   "published": "2026-12-24T12:01:14+00:00"
   },
   {
    "outlet": "Semafor",
-   "headline": "How 2026 rewired Africa's energy outlook",
-   "summary": "The Hormuz crisis helped shift the investment risk calculus around the continent.",
-   "link": "https://www.semafor.com/article/12/23/2026/how-2026-rewired-africas-energy-outlook",
-   "published": "2026-12-23T13:21:02+00:00"
+   "headline": "UN approves interim head, but fissures over permanent leader linger",
+   "summary": "The UK, who holds a veto, has opposed a bid from an Emirati diplomat whose candidacy has been tainted by her country’s role in Sudan’s civil war",
+   "link": "https://www.semafor.com/article/12/24/2026/un-approves-interim-head-but-fissures-over-permanent-leader-linger",
+   "published": "2026-12-24T12:02:21+00:00"
   },
   {
    "outlet": "Semafor",
-   "headline": "US weighs $250M loan to DR Congo miner Chemaf",
-   "summary": "Most of the loan would refinance an existing facility used to expand the miner's Etoile mine.",
-   "link": "https://www.semafor.com/article/12/23/2026/us-weighs-250m-loan-to-dr-congo-miner-chemaf",
-   "published": "2026-12-23T13:38:07+00:00"
+   "headline": "What I got wrong in 2026",
+   "summary": "Blind spots and blunders from a wild year of business coverage.",
+   "link": "https://www.semafor.com/article/12/24/2026/what-liz-hoffman-got-wrong-in-2026",
+   "published": "2026-12-24T15:19:52+00:00"
   },
   {
    "outlet": "Semafor",
-   "headline": "Former FBI agent on Jensen Huang and countering China",
-   "summary": "Few people understand the national security threat China poses to America’s tech industry better than Jeff Fields, who served as Assistant Special Agent in Charge of the FBI’s Coun",
-   "link": "https://www.semafor.com/article/12/23/2026/former-fbi-agent-on-jensen-huang-and-countering-china",
-   "published": "2026-12-23T14:00:15+00:00"
+   "headline": "The 'beguiling and confounding' Elizabeth Holmes",
+   "summary": "Semafor’s senior tech correspondent on ‘You Can See Everything’ and what lessons it carries for tech founders today.",
+   "link": "https://www.semafor.com/article/12/24/2026/the-beguiling-and-confounding-elizabeth-holmes",
+   "published": "2026-12-24T16:33:56+00:00"
   },
   {
    "outlet": "Semafor",
-   "headline": "Cruz carves out a new identity for 2028: Bipartisan dealmaker",
-   "summary": "The Texas Republican’s presidential ambitions are an open secret. But his legislative evolution is less understood.",
-   "link": "https://www.semafor.com/article/12/23/2026/cruz-carves-out-a-new-identity-as-2028-approaches-bipartisan-dealmaker",
-   "published": "2026-12-23T14:52:21+00:00"
+   "headline": "Trump says he will sign bill curbing Chinese access to US chips",
+   "summary": "The president earlier suggested he would veto the legislation.",
+   "link": "https://www.semafor.com/article/12/24/2026/trump-says-he-will-sign-export-controls-bill-curbing-chinese-access-to-us-chips",
+   "published": "2026-12-24T22:15:42+00:00"
   },
   {
    "outlet": "Semafor",
-   "headline": "Open-source AI backers are organizing for a Washington fight",
-   "summary": "\"We're in coalition-building mode,\" one advocate said.",
-   "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-   "published": "2026-12-23T15:35:00+00:00"
+   "headline": "Europe to bolster energy supplies and grid resilience",
+   "summary": "The US is set to plug an impending LNG shortfall in Europe, as new sanctions on Russian gas kick in next month.",
+   "link": "https://www.semafor.com/article/12/24/2026/europe-to-bolster-energy-supplies-and-grid-resilience",
+   "published": "2026-12-24T22:16:49+00:00"
   },
   {
    "outlet": "Semafor",
-   "headline": "The highs and lows of 2026 in politics",
-   "summary": "David Weigel awards superlatives for the campaigns, tactics, and trends that mattered in 2026.",
-   "link": "https://www.semafor.com/article/12/23/2026/the-americana-awards-shame-and-blame-edition",
-   "published": "2026-12-23T16:18:29+00:00"
+   "headline": "Forecasters see oil glut in 2027",
+   "summary": "A year characterized by severe limits on crude oil moving through the Strait of Hormuz could give way to a market in surplus next year, analysts said.",
+   "link": "https://www.semafor.com/article/12/24/2026/forecasters-see-oil-glut-in-2027",
+   "published": "2026-12-24T22:18:21+00:00"
   },
   {
    "outlet": "Semafor",
-   "headline": "Why open-weight models matter",
-   "summary": "There’s a case to be made that open-weight models may help advance safety.",
-   "link": "https://www.semafor.com/article/12/23/2026/why-open-weight-models-matter",
-   "published": "2026-12-23T16:56:15+00:00"
+   "headline": "Mental health of young people is improving",
+   "summary": "While some English-speaking countries have reported improvement in rates of mental distress, the evidence for cases of self-harm is less clear.",
+   "link": "https://www.semafor.com/article/12/24/2026/mental-health-of-young-people-is-improving",
+   "published": "2026-12-24T22:20:33+00:00"
   },
   {
    "outlet": "Semafor",
-   "headline": "US chip curbs have limitations",
-   "summary": "Dutch company ASML would be among the biggest victims of a bill that, if President Donald Trump signs it, would curb chip sales to China and other adversaries.",
-   "link": "https://www.semafor.com/article/12/23/2026/us-chip-curbs-have-limitations",
-   "published": "2026-12-23T17:00:08+00:00"
+   "headline": "OpenAI says its model helped solve another major math problem",
+   "summary": "OpenAI said its model solved another major mathematics problem, the latest in a stream of advances to upend the field.",
+   "link": "https://www.semafor.com/article/12/24/2026/openai-says-its-model-helps-solve-another-major-math-problem",
+   "published": "2026-12-24T22:26:23+00:00"
   },
   {
    "outlet": "Semafor",
-   "headline": "Microdramas pursue their Disney moment",
-   "summary": "“If Walt Disney was alive, this is the company he would [build] in 2026,” said Ali Albazaz, CEO of Inkitt, which is integrating AI to supplement projects, including on its action-f",
-   "link": "https://www.semafor.com/article/12/23/2026/microdramas-pursue-their-disney-moment",
-   "published": "2026-12-23T17:05:32+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "A work of 'remembrance and acceptance'",
-   "summary": "Semafor’s executive editor at large recommends a memoir of parenthood and loss.",
-   "link": "https://www.semafor.com/article/12/23/2026/a-work-of-remembrance-and-acceptance",
-   "published": "2026-12-23T18:22:31+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "China threats overshadow allies’ concerns about export controls",
-   "summary": "The president warned in an early-morning text message to The Wall Street Journal that it would “likely cause a large-scale trade war and worse.”",
-   "link": "https://www.semafor.com/article/12/23/2026/china-threats-overshadow-allies-concerns-about-export-controls",
-   "published": "2026-12-23T20:58:13+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "How Trump views his Cuba path",
-   "summary": "Top advisers recognize that ousting leaders in Cuba may be a more difficult task than in Venezuela.",
-   "link": "https://www.semafor.com/article/12/23/2026/how-trump-views-his-cuba-path",
-   "published": "2026-12-23T21:00:30+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Hot US inflation reading bolsters case for Fed hike",
-   "summary": "The Federal Reserve’s preferred inflation gauge hit a three-year high last month.",
-   "link": "https://www.semafor.com/article/12/23/2026/hot-us-inflation-reading-bolsters-case-for-fed-hike",
-   "published": "2026-12-23T22:26:41+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Firms look to cut down on token spending",
-   "summary": "McKinsey will limit its employees’ spending on AI, the Financial Times reported, as the consulting giant aims to reduce “mindless” token usage.",
-   "link": "https://www.semafor.com/article/12/23/2026/firms-look-to-cut-down-on-token-spending",
-   "published": "2026-12-23T22:31:40+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "US, China extend trade truce amid dispute over export controls",
-   "summary": "The US and China have extended their trade truce for six months, Washington said Wednesday, even as new US export controls threatened a return to a tit-for-tat cycle of retaliation",
-   "link": "https://www.semafor.com/article/12/23/2026/us-china-extend-trade-truce-amid-dispute-over-export-controls",
-   "published": "2026-12-23T22:31:45+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "South Korea looks to relocate central bank from Seoul",
-   "summary": "South Korean authorities said this week they would move more than 150 official institutions — including the country’s central bank — out of Seoul, a divisive strategy that has had ",
-   "link": "https://www.semafor.com/article/12/23/2026/south-korea-looks-to-relocate-central-bank-from-seoul",
-   "published": "2026-12-23T22:32:19+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Mexico City passes controversial rent control policy",
-   "summary": "Mexico City’s assembly approved sweeping rent controls in response to rising costs but drew criticism from experts who said the measure failed to address the issue at heart.",
-   "link": "https://www.semafor.com/article/12/23/2026/mexico-city-passes-controversial-rent-control-policy",
-   "published": "2026-12-23T22:33:01+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Republican senator pushes trade carveout designed to sway Trump on chip controls",
-   "summary": "Nebraska’s Pete Ricketts wrote to the US trade representative with a proposal to soften the potential blow of export control bills that may face a veto.",
-   "link": "https://www.semafor.com/article/12/23/2026/republican-senator-pushes-trade-carveout-designed-to-sway-trump-on-chip-controls",
-   "published": "2026-12-23T22:33:21+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Cyberattacks threaten Bangladesh's digital finance boom",
-   "summary": "Following a wave of attacks, online financial services will remain suspended until the threat subsides, Bangladesh’s central bank said.",
-   "link": "https://www.semafor.com/article/12/23/2026/cyberattacks-threaten-bangladeshs-digital-finance-boom",
-   "published": "2026-12-23T22:33:59+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Democrats’ 2027 healthcare fight",
-   "summary": "Expect 2027 to begin with a fight that dominated 2026: how to roll back President Donald Trump's healthcare agenda.",
-   "link": "https://www.semafor.com/article/12/23/2026/democrats-2027-healthcare-fight",
-   "published": "2026-12-24T00:14:37+00:00"
+   "headline": "Holiday parties are on the decline in the US",
+   "summary": "Fewer than a fifth of Americans had either hosted or planned to host a holiday party, confirming a long-term trend of increasingly smaller social circles in the US.",
+   "link": "https://www.semafor.com/article/12/24/2026/holiday-hosting-on-the-decline-in-the-us",
+   "published": "2026-12-24T22:34:44+00:00"
   },
   {
    "outlet": "STAT",
-   "headline": "Opinion: STAT+: Japan’s risky experiment in regenerative medicine oversight is no model for the U.S.",
-   "summary": "“Not only is this risky for Japan, but also its system has global reverberations,” writes STAT Lab Dish columnist Paul Knoepfler.",
-   "link": "https://www.statnews.com/2026/12/23/japan-regenerative-medicine-regulatory-system-fda-model-risk/?utm_campaign=rss",
-   "published": "2026-12-23T09:30:00+00:00"
+   "headline": "STAT+: 3 hurdles to major health care reforms that could trip up the new Congress",
+   "summary": "The realities of legislating are likely to complicate Democrats' bold health care ambitions.",
+   "link": "https://www.statnews.com/2026/12/24/3-obstacles-health-care-reform-new-congress/?utm_campaign=rss",
+   "published": "2026-12-24T09:30:00+00:00"
   },
   {
    "outlet": "STAT",
-   "headline": "Opinion: Your AI remembers your health history. Can you take it with you?",
-   "summary": "Your AI remembers your health history. You should be able to take it with you, writes Kenneth D. Mandl.",
-   "link": "https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/?utm_campaign=rss",
-   "published": "2026-12-23T09:30:00+00:00"
+   "headline": "Opinion: Women’s health needs more than recognition. It needs science",
+   "summary": "Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin.",
+   "link": "https://www.statnews.com/2026/12/24/womens-health-research-nih-research-executive-order-definition-science/?utm_campaign=rss",
+   "published": "2026-12-24T09:30:00+00:00"
   },
   {
    "outlet": "STAT",
-   "headline": "Alan Behm had health insurance through his truck driving job. It failed him when he needed it most",
-   "summary": "Despite having health insurance, a Minnesota couple lost their savings, inheritance, and retirement plans to medical debt.",
-   "link": "https://www.statnews.com/2026/12/23/medical-debt-despite-health-insurance-part-9-out-of-pocket-series/?utm_campaign=rss",
-   "published": "2026-12-23T09:30:00+00:00"
+   "headline": "STAT+: Inside Ron Wyden’s evolution on ‘Medicare for All’",
+   "summary": "Wyden is teaming up with Sanders to push for a much larger government role in health care.",
+   "link": "https://www.statnews.com/2026/12/24/ron-wyden-evolution-medicare-for-all/?utm_campaign=rss",
+   "published": "2026-12-24T09:30:00+00:00"
   },
   {
    "outlet": "STAT",
-   "headline": "3 numbers to watch in the struggle against chronic disease",
-   "summary": "Robert F. Kennedy Jr. has two more years to press his promise to end the chronic disease epidemic.",
-   "link": "https://www.statnews.com/2026/12/23/chronic-disease-trends-2027-key-metrics-3-to-watch/?utm_campaign=rss",
-   "published": "2026-12-23T09:30:00+00:00"
+   "headline": "STAT+: AI chatbots can give safe medical advice — until they get pushback",
+   "summary": "Chatbots abandoned safe medical advice when users pushed back, researchers found, exposing a critical flaw in a technology used by millions.",
+   "link": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss",
+   "published": "2026-12-24T19:00:00+00:00"
   },
   {
-   "outlet": "STAT",
-   "headline": "STAT’s most memorable photos of 2026",
-   "summary": "This is certainly the first year that a STAT photographer has documented a small business owner dressed as a chicken in a bikini. Check out our most memorable photos of…",
-   "link": "https://www.statnews.com/2026/12/23/2026-photos-of-the-year-stat-news/?utm_campaign=rss",
-   "published": "2026-12-23T09:30:00+00:00"
+   "outlet": "The Diplomat",
+   "headline": "How Closely Will President Dissanayake Tie Sri Lanka’s Economy to India’s?",
+   "summary": "He has been invited as chief guest at India’s Republic Day Parade. Will the two sides sign a free trade agreement with far-reaching implications for India during that visit?",
+   "link": "https://thediplomat.com/2026/12/how-closely-will-president-dissanayake-tie-sri-lankas-economy-to-indias/",
+   "published": "2026-12-24T05:32:00+00:00"
   },
   {
-   "outlet": "STAT",
-   "headline": "STAT+: Pharmalittle: We’re reading about Roche re-investing in Germany, Pfizer and AbbVie deals in China, and more",
-   "summary": "Roche will invest in Germany again after putting investment decisions in the country ‌on hold over government policies aimed at cutting health care costs",
-   "link": "https://www.statnews.com/pharmalot/2026/12/23/roche-reinvesting-in-germany-pfizer-abbvie-china-deals/?utm_campaign=rss",
-   "published": "2026-12-23T14:27:50+00:00"
+   "outlet": "The Diplomat",
+   "headline": "India in 2026: Despite Sparks of Popular Discontent, Modi’s BJP Expanded Power",
+   "summary": "Even as economic insecurity and poor employment prospects fueled one of the most remarkable youth uprisings of Narendra Modi’s tenure, his BJP conquered new territories.",
+   "link": "https://thediplomat.com/2026/12/india-in-2026-despite-sparks-of-popular-discontent-modis-bjp-expanded-power/",
+   "published": "2026-12-24T05:48:00+00:00"
   },
   {
-   "outlet": "STAT",
-   "headline": "How health insurance decides who deserves care and coverage",
-   "summary": "Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. Then, when he turned to UnitedHealth for rehab care, everything changed.",
-   "link": "https://www.statnews.com/2026/12/23/health-enws-how-health-insurance-systematically-fails-us/?utm_campaign=rss",
-   "published": "2026-12-23T14:38:55+00:00"
+   "outlet": "The Diplomat",
+   "headline": "$2.5 Billion Data Center Proposal in Nepal’s Mountains Invites Scrutiny",
+   "summary": "The data centers – to be built by an American company – would sit right next door to China.",
+   "link": "https://thediplomat.com/2026/12/2-5-billion-data-center-proposal-in-nepals-mountains-invites-scrutiny/",
+   "published": "2026-12-24T06:16:00+00:00"
   },
   {
-   "outlet": "STAT",
-   "headline": "STAT+: AstraZeneca licenses RNA therapy for respiratory diseases",
-   "summary": "AstraZeneca will pay up to $440M to license a preclinical RNA therapy from an Israeli biotech called SpliSense.",
-   "link": "https://www.statnews.com/2026/12/23/biotech-news-astrazeneca-licenses-rna-therapy-for-respiratory-diseases/?utm_campaign=rss",
-   "published": "2026-12-23T14:43:37+00:00"
+   "outlet": "The Diplomat",
+   "headline": "Central Asian Diplomatic Style in 2026: As Many Vectors as Necessary",
+   "summary": "The pace at which Central Asian elites have been trotting around the globe and hosting foreign delegations highlights the region’s growing role in world affairs.",
+   "link": "https://thediplomat.com/2026/12/central-asian-diplomatic-style-in-2026-as-many-vectors-as-necessary/",
+   "published": "2026-12-24T12:22:00+00:00"
   },
   {
-   "outlet": "STAT",
-   "headline": "STAT+: Italian regulator finds Novartis, Genentech, Samsung, and Biogen violated antitrust rules",
-   "summary": "Italian regulators found that four drugmakers reached illegal agreements to divide the U.S. and European markets for eye medications.",
-   "link": "https://www.statnews.com/pharmalot/2026/12/23/italian-regulator-finds-novartis-genentech-samsung-biogen-violated-antitrust-rules/?utm_campaign=rss",
-   "published": "2026-12-23T15:28:21+00:00"
-  },
-  {
-   "outlet": "STAT",
-   "headline": "Scientists show a surgery could help prosthetics feel like a natural extension of the body",
-   "summary": "A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users.",
-   "link": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/?utm_campaign=rss",
-   "published": "2026-12-23T19:00:00+00:00"
-  },
-  {
-   "outlet": "STAT",
-   "headline": "New vaccine tested in mice may prevent stomach cancer",
-   "summary": "H. pylori infection is the leading risk factor for gastric cancer. Scientists tested a vaccine in mice that prevented the bacteria from causing cancer.",
-   "link": "https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/?utm_campaign=rss",
-   "published": "2026-12-23T19:00:00+00:00"
+   "outlet": "The Diplomat",
+   "headline": "Where Will the Seized Billions from the Mekong Scam Compounds Go?",
+   "summary": "Restitution for the victims of organized crime is seen as a legal issue heading into 2027.",
+   "link": "https://thediplomat.com/2026/12/where-will-the-seized-billions-from-the-mekong-scam-compounds-go/",
+   "published": "2026-12-24T12:40:00+00:00"
   },
   {
    "outlet": "The Dispatch",
-   "headline": "Why the New Congress Should Investigate Howard Lutnick",
-   "summary": "Accusations of treason may be overblown, but the commerce secretary may have violated the Espionage Act.",
-   "link": "https://thedispatch.com/article/howard-lutnick-nvidia-espionage-investigation/",
-   "published": "2026-12-23T06:00:00+00:00"
+   "headline": "The Trouble With Christmas TV on Demand",
+   "summary": "Charles Dickens, Steve Urkel, and the pleasures of being on someone else’s schedule.",
+   "link": "https://thedispatch.com/article/christmas-tv-time-family/",
+   "published": "2026-12-24T06:00:00+00:00"
   },
   {
    "outlet": "The Dispatch",
-   "headline": "Jesus Wasn’t Like Modern Refugees. Welcome Them Anyway.",
-   "summary": "Ignore these spats about the flight to Egypt. It’s good, merciful, and deeply American to receive people fleeing tyranny and persecution.",
-   "link": "https://thedispatch.com/article/jesus-refugee-christmas-trump-persecuted-christians/",
-   "published": "2026-12-23T06:01:00+00:00"
+   "headline": "Born to Raise the Sons of Earth",
+   "summary": "‘At first glance, man doesn’t tell you anything.’",
+   "link": "https://thedispatch.com/article/christmas-religion-music-pageants-jesus/",
+   "published": "2026-12-24T06:01:00+00:00"
   },
   {
    "outlet": "The Dispatch",
-   "headline": "Democrats Should Be Cautious About Ending the Iran War",
-   "summary": "The mess is entirely Donald Trump’s, but walking away would have consequences for all of us.",
-   "link": "https://thedispatch.com/article/iran-war-democratic-congress-defunding/",
-   "published": "2026-12-23T06:01:00+00:00"
+   "headline": "George MacDonald’s Christmas Gift",
+   "summary": "A Christmas story that evokes a picture of Good Friday.",
+   "link": "https://thedispatch.com/article/george-macdonald-gifts-child-christ/",
+   "published": "2026-12-24T06:02:00+00:00"
   },
   {
    "outlet": "The Dispatch",
-   "headline": "Don’t Bet on Democrats Making Nice With MAHA",
-   "summary": "Political headwinds facing RFK Jr.’s movement make Democratic collaboration unlikely.",
-   "link": "https://thedispatch.com/article/maha-rfk-jr-democrats-coalition-vaccines/",
-   "published": "2026-12-23T06:02:00+00:00"
+   "headline": "Live From Houston: Football, Originalism, and Expanding the Supreme Court",
+   "summary": "Looking for group!",
+   "link": "https://thedispatch.com/podcast/advisoryopinions/live-from-houston-football-originalism-and-expanding-the-supreme-court/",
+   "published": "2026-12-24T08:00:00+00:00"
   },
   {
    "outlet": "The Dispatch",
-   "headline": "‘LFG’ | Interview: Sarah Isgur",
-   "summary": "Are there prunes in Dr. Pepper?",
-   "link": "https://thedispatch.com/podcast/remnant/lfg-interview-sarah-isgur/",
-   "published": "2026-12-23T08:00:00+00:00"
-  },
-  {
-   "outlet": "The Dispatch",
-   "headline": "A Dispatch Christmas",
-   "summary": "Plus: Jack Reed summons Pete Hegseth to testify on the Iran war, Trump’s AI task force says existing laws can tackle the technology’s dangers, and Santa Claus on a cruise missile.",
-   "link": "https://thedispatch.com/newsletter/morning/a-dispatch-christmas/",
-   "published": "2026-12-23T11:23:16+00:00"
-  },
-  {
-   "outlet": "The Dispatch",
-   "headline": "The VP Gets Boos in Phoenix, Cheers in the Vanceguard Media",
-   "summary": "In J.D. Vance’s circle, some news outlets count a lot more than others.",
-   "link": "https://thedispatch.com/newsletter/next-right/vance-media-ecosystem-turning-point-usa/",
-   "published": "2026-12-23T16:17:09+00:00"
-  },
-  {
-   "outlet": "The Dispatch",
-   "headline": "Vance Dances the Populist Two-Step",
-   "summary": "First step: Blame capitalism.",
-   "link": "https://thedispatch.com/newsletter/dispatch-markets/vance-populism-blame-capitalism-globalism/",
-   "published": "2026-12-23T16:38:06+00:00"
-  },
-  {
-   "outlet": "The Dispatch",
-   "headline": "The Third Man",
-   "summary": "Where does Ron DeSantis fit in 2028?",
-   "link": "https://thedispatch.com/newsletter/boilingfrogs/ron-desantis-2028-presidential-run-vance-rubio/",
-   "published": "2026-12-23T22:30:05+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
-   "summary": "Pyongyang issues statement days after Japan announced a national security overhaul and defence budget increase North Korea has denounced Japan’s new security strategy, describing i",
-   "link": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
-   "published": "2026-12-23T05:12:59+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
-   "summary": "Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts form Ancient continental plates are the most stable places on the planet",
-   "link": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
-   "published": "2026-12-23T06:00:25+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "‘Feisty little things’: chiffchaffs adapt to warmer winters – by moving to Scotland",
-   "summary": "Songbird’s numbers have risen 1,400% in past 30 years, in what RSPB says is nonetheless a concerning trend Chiffchaff populations have increased by more than 1,400% in Scotland ove",
-   "link": "https://www.theguardian.com/environment/2026/dec/23/chiffchaffs-scotland-warmer-winters-climate-crisis",
-   "published": "2026-12-23T08:00:28+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "New Zealand mayor vows to stop drinking at events after threatening journalist",
-   "summary": "Auckland’s Wayne Brown apologises to Anna Fifield and says he will attend anger management counselling The mercurial mayor of New Zealand’s largest city has promised to stop drinki",
-   "link": "https://www.theguardian.com/world/2026/dec/23/new-zealand-mayor-auckland-wayne-brown-stop-drinking-threatening-journalist",
-   "published": "2026-12-23T08:28:44+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Christmas on the island will just be us … and the dog, 300 sheep and hundreds of Atlantic grey seals",
-   "summary": "After moving to Ynys Enlli, off the north Wales coast, we are getting to grips with the isolation of our new life as farmers and custodians of a very special ecosystem To read the ",
-   "link": "https://www.theguardian.com/environment/2026/dec/23/bardsey-ynys-enlli-wales-christmas-georgina-rannard-gwyndaf-hughes-aoe",
-   "published": "2026-12-23T09:00:28+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
-   "summary": "Campaigners say they fear for life of Jimmy Lai, who is serving 20-year sentence under Beijing-imposed national security law Campaigners and Conservative politicians have urged the",
-   "link": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
-   "published": "2026-12-23T10:30:22+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
-   "summary": "Having backed Israel’s former PM in election, Trump talked of him in past tense while hosting ‘other guy’ at Mar-a-Lago Donald Trump’s first meeting as president with an Israeli pr",
-   "link": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
-   "published": "2026-12-23T11:55:29+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Outcry as Mexican vampire author charged with inciting real-life murder",
-   "summary": "President questions arrest of Sergio-Jesús Rodríguez over allegations one of his books inspired a reader to kill Mexican prosecutors have arrested and charged a horror author after",
-   "link": "https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico",
-   "published": "2026-12-23T12:38:02+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "‘What has been achieved is remarkable’: has an English seaside town found the answer to tackling children’s mental health?",
-   "summary": "Thrive Fleetwood, a community-led initiative, has seen the number of A&E attendances for mental health in under-16s in the Lancashire town drop by 59% Tommy Turner would not recomm",
-   "link": "https://www.theguardian.com/environment/2026/dec/23/english-seaside-town-childrens-mental-health-thrive-fleetwood",
-   "published": "2026-12-23T12:39:47+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Mistletoe claims world record for largest genome ever assembled",
-   "summary": "Scientists reconstruct 94bn DNA base pairs of parasitic plant, about 30 times bigger than the human genome A distracting thought for those dragged under the mistletoe this Christma",
-   "link": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled",
-   "published": "2026-12-23T13:20:10+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "US military kills two people in strike on alleged drug boat in Caribbean",
-   "summary": "Latest attack brings number killed in boat strikes to at least 259 since Trump administration began campaign in 2025 The US military said it killed two people in a strike on Tuesda",
-   "link": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
-   "published": "2026-12-23T13:35:13+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "A supermoon will light up the night sky on Christmas Eve – here’s the best time to view it in Australia",
-   "summary": "The first supermoon to fall on Christmas eve since 1787 will be an early treat for budding stargazers, but timing is key Get our breaking news email , free app or daily news podcas",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/24/supermoon-australia-time-vantage-point-sunset-moon-rising-sydney-brisbane-melbourne-adelaide-hobart-darwin-perth",
-   "published": "2026-12-23T14:00:37+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "The number of Australians on jobseeker payments long term is at a 10-year high. Tracey is one of them",
-   "summary": "Exclusive: Almost 73,000 people on jobseeker payments for a decade or more as access to age and disability pensions restricted, Anglicare finds Get our breaking news email , free a",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/24/australians-on-jobseeker-long-term-anglicare",
-   "published": "2026-12-23T14:00:38+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-   "summary": "Brent crude slips about 3% to $91.01 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for",
-   "link": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
-   "published": "2026-12-23T14:22:17+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Professor accused of ‘Nobel-style’ medal hoax to stand trial in France",
-   "summary": "Florent Montaclair arranged prize-giving ceremony at French national assembly attended by senior politicians and top scientists A French professor who awarded himself a medal in wh",
-   "link": "https://www.theguardian.com/world/2026/dec/23/florent-montaclair-professor-accused-nobel-style-medal-hoax-trial-france",
-   "published": "2026-12-23T14:53:08+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "A New Orleans backyard staple, almost erased by Hurricane Katrina, stages a comeback",
-   "summary": "After the storm drowned the mirliton vines that once flourished throughout the city, residents are working to keep the vegetable, and tradition, alive Download Feast , with more th",
-   "link": "https://www.theguardian.com/environment/2026/dec/23/mirliton-squash-new-orleans-hurricane-katrina",
-   "published": "2026-12-23T15:00:37+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Step away from the vol-au-vent! Why I say you should rethink smoked salmon this Christmas | Cody Dahler",
-   "summary": "That nice bit of fish inside your puff pastry? It’s actually factory-farmed, dyed pink and bathed in chemicals. Time to take a stand Right, we need to talk about your mum’s festive",
-   "link": "https://www.theguardian.com/commentisfree/2026/dec/23/smoked-salmon-fish-christmas-factory-farm-chemicals",
-   "published": "2026-12-23T15:31:30+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
-   "summary": "Claudio Orrego says ‘nobody believes’ what firm says about pollution from copper mine contaminating Mapocho River The governor of Santiago has told the Guardian he wants the operat",
-   "link": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
-   "published": "2026-12-23T15:37:13+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
-   "summary": "Andrés says new Israeli government has yet to ease the restrictions, and it’s making a desperate life even harder José Andrés, the chef whose World Central Kitchen is serving hundr",
-   "link": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza",
-   "published": "2026-12-23T16:12:28+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Lawyers for wealthy US activist ask Irish court to rule raid on Dublin home illegal",
-   "summary": "James ‘Fergie’ Chambers, a donor to Palestinian causes who is fighting extradition, petitions high court Lawyers for James “Fergie” Chambers have petitioned the Irish high court to",
-   "link": "https://www.theguardian.com/world/2026/dec/23/james-fergie-chambers-dublin-raid-extradition",
-   "published": "2026-12-23T16:23:09+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Greek court orders detention of PM’s former aide over wiretapping scandal",
-   "summary": "Grigoris Dimitriadis, who lost his job over the scandal in 2022, refused to testify on grounds of national security A Greek court ordered the detention of a former aide to the prim",
-   "link": "https://www.theguardian.com/world/2026/dec/23/greece-pm-wiretapping-scandal-grigoris-dimitriadis-court-order-detention",
-   "published": "2026-12-23T16:32:16+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "China reportedly considering rare earth export ban after US curbs on AI chips",
-   "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export res",
-   "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-   "published": "2026-12-23T17:14:53+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
-   "summary": "Missile and drone strikes launched hours before Moscow and Kyiv scheduled to begin first of three holiday ceasefires Russia pounded Ukraine with missiles and drones overnight and i",
-   "link": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-   "published": "2026-12-23T17:21:09+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Six people arrested in Panama over deaths of two American women",
-   "summary": "Lyn Bishop and Desiree Wells were found shot dead on 14 November in suspected ‘femicide’ on Bishop’s cacao farm Six people were arrested in Panama in connection to the deaths of tw",
-   "link": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama",
-   "published": "2026-12-23T18:40:47+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-   "summary": "At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service SpaceX said it imposed speed ⁠limits on Ukraine’s access to Starlink",
-   "link": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-   "published": "2026-12-23T19:28:27+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-   "summary": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration",
-   "link": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-   "published": "2026-12-23T20:55:41+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
-   "summary": "San Francisco and the Bay Area could see some of the coldest temperatures the region has ever recorded Millions of Californians are bracing for a major high tide event over the hol",
-   "link": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
-   "published": "2026-12-23T21:46:48+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Sydney on track for coolest Christmas in more than a decade as heatwave gives way to severe storms",
-   "summary": "Bureau of Meteorology issues warning for hazardous surf conditions along NSW coast as cool change eases bushfire conditions in south-eastern states Get our breaking news email , fr",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
-   "published": "2026-12-23T22:12:05+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-   "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash fl",
-   "link": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-   "published": "2026-12-23T22:46:32+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Isla Bell’s former accused killer admits hiding Melbourne teen’s remains and lying to police about death",
-   "summary": "Marat Ganiev, 55, pleaded guilty to attempting to pervert course of justice after initially telling police 19-year-old had run off from his car in 2024 Get our breaking news email ",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/24/isla-bell-former-accused-killer-admits-hiding-remains-ntwnfb",
-   "published": "2026-12-24T00:40:01+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Victoria’s Coalition is ditching the ban on gas appliances. But that won’t fix the state’s looming energy problem",
-   "summary": "The Wilson government says it will allow more gas exploration but experts say it won’t address the shortage and household bills will be higher Sign up for climate and environment e",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/24/victoria-coalition-ditch-gas-appliance-ban-politics-analysis",
-   "published": "2026-12-24T01:07:00+00:00"
+   "headline": "The GOP Can’t Win by Pandering to the Far Right",
+   "summary": "Embracing extremists drives away more voters than it attracts.",
+   "link": "https://thedispatch.com/newsletter/gfile/tucker-carlson-tpusa-vance-republicans/",
+   "published": "2026-12-24T17:00:00+00:00"
   },
   {
    "outlet": "The Guardian",
@@ -1023,25 +446,403 @@
    "published": "2026-12-24T02:00:38+00:00"
   },
   {
-   "outlet": "The Intercept",
-   "headline": "This Decades-Old Essay Predicted Everything That Would Go Wrong in Trump’s Iran War",
-   "summary": "Tom Engelhardt predicted 20 years ago that in a war on Iran, the “nature of the catastrophe will be evident on day one.” He was right. The post This Decades-Old Essay Predicted Eve",
-   "link": "https://theintercept.com/2026/12/23/tomdispatch-iran-war/",
-   "published": "2026-12-23T12:00:00+00:00"
+   "outlet": "The Guardian",
+   "headline": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
+   "summary": "Police say driver exhibited signs of ‘altered state of mind’ in rare incident in city state known for its public safety Singapore police fatally shot a driver who ploughed his empl",
+   "link": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
+   "published": "2026-12-24T04:17:18+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "‘Sixty litres of custard’: Woolworths’ ‘weird’ Christmas Eve bargains after weeks of cyber-attack drama",
+   "summary": "Staff take to social media to describe ‘40 years worth of coriander paste’ and crates of broccoli In one Woolworths store, crates of milk are crammed into the cool rooms. In anothe",
+   "link": "https://www.theguardian.com/business/2026/dec/24/sixty-litres-of-custard-woolworths-weird-christmas-eve-bargains-after-weeks-of-cyber-attack-drama",
+   "published": "2026-12-24T06:59:34+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals",
+   "summary": "US group Altria and Japan Tobacco submit joint proposal that values FTSE 100 firm at £30.2bn Look through the boardroom fug: Imperial Brands has capitulated too cheaply Imperial Br",
+   "link": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
+   "published": "2026-12-24T07:55:50+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Bodies of three children found in search for missing boat off Tasmania’s east coast",
+   "summary": "Police say the group of five, including children aged 11, 12 and 14, was checking cray pots when it set out from Bicheno Get our breaking news email , free app or daily news podcas",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/24/three-bodies-found-in-search-for-missing-boat-carrying-children-off-tasmanias-east-coast",
+   "published": "2026-12-24T08:50:31+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "‘It’s an odd feeling to be studied by a wild animal’: life at a remote penguin research station in Antarctica",
+   "summary": "Close encounters, a chick’s first cry and heartbreaking loss, one researcher describes the highs and lows of monitoring emperor and Adélie colonies on Petrel Island as Christmas ap",
+   "link": "https://www.theguardian.com/environment/2026/dec/24/remote-penguin-research-station-antarctica-petrel-island",
+   "published": "2026-12-24T09:00:01+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Charity plans to restore Devon rainforest ‘where wildlife doesn’t just survive but thrives’",
+   "summary": "Devon Wildlife Trust given first option to buy 50-hectare Muxworthy site in Exmoor national park, where it proposes to plant 39,000 trees A wooded ravine in Exmoor national park co",
+   "link": "https://www.theguardian.com/environment/2026/dec/24/devon-plans-for-39000-trees-to-restore-rainforest",
+   "published": "2026-12-24T11:00:04+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow?",
+   "summary": "Scientists in Norway fit camera traps with CO 2 sensors to find out why the rodents sometimes abandon their winter tunnels en masse Lemmings are notorious for supposedly throwing t",
+   "link": "https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow",
+   "published": "2026-12-24T11:45:47+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
+   "summary": "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear. Some experts say it is worth the costs Sending datacenters out to sea could be the solution",
+   "link": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
+   "published": "2026-12-24T12:00:22+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Trump administration to scrap rules around preventing methane emissions",
+   "summary": "EPA proposes abolishing methane super emitter program, which was put in place under Biden’s administration The Trump administration is set to eliminate rules for industry to detect",
+   "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
+   "published": "2026-12-24T13:00:25+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+   "summary": "Proposal for two-week Christmas ceasefire comes as Kyiv and Moscow accuse each other of violating initial truce The Ukrainian president, Volodymyr Zelenskyy, and European leaders h",
+   "link": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+   "published": "2026-12-24T13:52:43+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "When will house prices stop falling in Australia? Your burning property questions, answered",
+   "summary": "As property prices in Australia’s capital cities and elsewhere continue dropping, there are key questions prospective home buyers, current owners and renters alike want answered Ge",
+   "link": "https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin",
+   "published": "2026-12-24T14:00:26+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Labour faces legal challenge after exempting most brownfield sites from biodiversity rules",
+   "summary": "Conservation group says UK government’s exclusion of housing sites from nature recovery regime is unlawful The UK government is facing legal action over a decision to remove almost",
+   "link": "https://www.theguardian.com/environment/2026/dec/24/labour-faces-legal-challenge-after-removing-most-brownfield-sites-from-biodiversity-rules",
+   "published": "2026-12-24T14:00:26+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "What might Grand Theft Auto set in Australia look like? New game Second Melbourne offers a glimpse",
+   "summary": "Bryce Adams creates a beautiful virtual homage to his home city – just don’t expect missions, a story or GTA’s trademark satire Get our breaking news email , free app or daily news",
+   "link": "https://www.theguardian.com/games/2026/dec/25/second-melbourne-game-3d-browser-bryce-adams-australia",
+   "published": "2026-12-24T14:00:27+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+   "summary": "Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’ A Dutch court on Thursday ordered an immediate ban on the sale of M",
+   "link": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+   "published": "2026-12-24T14:01:14+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
+   "summary": "Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from drones Zelenskyy calls for two-week Christmas ceasefire",
+   "link": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+   "published": "2026-12-24T14:06:53+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "‘Christmastown USA’ built its economy on a snowy fantasy. Warming winters are rewriting the script",
+   "summary": "Leavenworth, Washington, has built its entire identity, and its economy, around delivering a winter fantasy For millions of Americans, the quintessential holiday postcard includes ",
+   "link": "https://www.theguardian.com/us-news/2026/dec/24/christmastown-leavenworth-washington-climate-change",
+   "published": "2026-12-24T15:00:27+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Judge tosses legal challenge to Trump’s planned Miami presidential library",
+   "summary": "Win for president as Trump appointee tells plaintiffs ‘just because you dislike something doesn’t mean you can sue’ A lawsuit challenging Florida’s gift of land in downtown Miami f",
+   "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-presidential-library-miami",
+   "published": "2026-12-24T15:06:36+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+   "summary": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bol",
+   "link": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+   "published": "2026-12-24T15:23:55+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Planned strike by tube workers on New Year’s Eve called off",
+   "summary": "Union says it has secured ‘sufficient concessions’ from TfL amid dispute over a former worker’s dismissal A planned strike by London Underground workers on New Year’s Eve has been ",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/24/planned-strike-tube-workers-new-years-eve-called-off",
+   "published": "2026-12-24T18:16:54+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Several UK festive swims cancelled over new water safety guidelines",
+   "summary": "Events in Carmarthenshire, Newquay and Cumbria reference changes to RNLI guidance on organised events Several festive swims have been cancelled because of new water safety guidelin",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines",
+   "published": "2026-12-24T18:29:53+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+   "summary": "Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies OpenAI CEO Sam Altman continues to call for more comprehensive federal",
+   "link": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
+   "published": "2026-12-24T18:55:21+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Man arrested over fatal stabbing of 17-year-old boy in south-east London",
+   "summary": "Nineteen-year-old held on suspicion of murder after Archie Cruxton found with stab wounds following car crash A 19-year-old man has been arrested on suspicion of murder after a 17-",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/24/man-arrested-in-connection-with-fatal-stabbing-17-year-old-boy-in-south-east-london",
+   "published": "2026-12-24T18:55:36+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Pedestrian, 18, dies after being hit by marked police car in south London",
+   "summary": "Man declared dead at scene of collision in Hayes Lane, Bromley An 18-year-old man has died after being hit by a police car in south London, with the police watchdog launching an in",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london",
+   "published": "2026-12-24T20:47:19+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Christmas storm brings snow and rain and threatens US holiday travelers",
+   "summary": "Tens of thousands of flights delayed amid heavy rain in north-east and blizzard-like conditions in midwest Holiday travelers in the central and eastern US saw their plans snarled b",
+   "link": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
+   "published": "2026-12-24T22:30:27+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Hegseth reportedly approves Pentagon support for ICE deportation flights",
+   "summary": "Internal memo said military brass had approved 800 flight mission hours for support for next year Pete Hegseth , the US defense secretary, has approved Pentagon support of US Immig",
+   "link": "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights",
+   "published": "2026-12-24T22:56:45+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Kate says need for connection ‘never greater’ in Christmas message",
+   "summary": "Princess of Wales hails ‘greatest gift’ of supporting others during television broadcast of her annual carol service The Princess of Wales has said the “need for genuine human conn",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/24/kate-princess-wales-need-connection-never-greater-christmas-message",
+   "published": "2026-12-24T23:31:04+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+   "summary": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdow",
+   "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+   "published": "2026-12-25T00:33:24+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
+   "summary": "Unseasonal conditions dampen festivities in Australia’s south-east but WA is hot and dry with potential for extreme fire danger Get our breaking news email , free app or daily news",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
+   "published": "2026-12-25T00:36:33+00:00"
   },
   {
    "outlet": "The Intercept",
-   "headline": "He Brought a Protest Banner to a Parade. The NYPD Launched a Terrorism Investigation.",
-   "summary": "The arrest came about a week after Mayor Zohran Mamdani disbanded the notorious SRG unit in an effort to decouple protest policing and counterterror work. The post He Brought a Pro",
-   "link": "https://theintercept.com/2026/12/23/protest-banner-nypd-terrorism-investigation-mamdani/",
-   "published": "2026-12-23T15:57:06+00:00"
+   "headline": "“I Just See Cover-Up Here”: Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law",
+   "summary": "The FBI violated a privacy safeguard untold times, said a secret court opinion that Trump refused to release despite a passed deadline. The post “I Just See Cover-Up Here”: Trump K",
+   "link": "https://theintercept.com/2026/12/24/fisa-fbi-surveillance-violations-trump-secret/",
+   "published": "2026-12-24T10:00:00+00:00"
   },
   {
    "outlet": "The Intercept",
-   "headline": "Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium",
-   "summary": "The New York governor campaigned on pausing data centers but has pushed for amendments to weaken the ban. The post Kathy Hochul Is on the Verge of Gutting Her Data Center Moratoriu",
-   "link": "https://theintercept.com/2026/12/23/kathy-hochul-data-center-moratorium-new-york/",
-   "published": "2026-12-23T19:31:04+00:00"
+   "headline": "The CIA Still Doesn’t Want You to Know About What It Did in Mexico",
+   "summary": "The fight to declassify records from the agency’s decades of meddling in Mexico continues. The post The CIA Still Doesn’t Want You to Know About What It Did in Mexico appeared firs",
+   "link": "https://theintercept.com/2026/12/24/cia-mexico-jfk-classified/",
+   "published": "2026-12-24T11:00:00+00:00"
+  },
+  {
+   "outlet": "The Intercept",
+   "headline": "Campaign Workers Sue Former NYC Mayoral Candidate Curtis Sliwa for Unpaid Wages",
+   "summary": "The beret-clad vigilante and also-ran GOP mayoral candidate Curtis Sliwa owes tens of thousands of dollars in back pay, former staffers allege. The post Campaign Workers Sue Former",
+   "link": "https://theintercept.com/2026/12/24/curtis-sliwa-nyc-mayor-lawsuit/",
+   "published": "2026-12-24T20:33:40+00:00"
+  },
+  {
+   "outlet": "The Intercept",
+   "headline": "Hegseth Picks Loyalist Who Called Abortion “Demonic Human Sacrifice” to Run Pentagon Religious Office",
+   "summary": "After a Christmas speech cheering civilian killings, Hegseth’s latest move shows the entrenchment of far-right Christian ideology within the Pentagon. The post Hegseth Picks Loyali",
+   "link": "https://theintercept.com/2026/12/24/pete-hegseth-ryan-higgins-christian-nationalism-pentagon/",
+   "published": "2026-12-24T21:41:09+00:00"
+  },
+  {
+   "outlet": "The Jerusalem Post",
+   "headline": "The loneliest man in the Knesset: How Naftali Bennett can become Israel's kingmaker - analysis",
+   "summary": "Despite his political and social isolation, Naftali Bennett holds a very valuable card: He could be the 61st vote. And not just for PM Gadi Eisenkot.",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919277",
+   "published": "2026-12-24T13:06:30+00:00"
+  },
+  {
+   "outlet": "The Jerusalem Post",
+   "headline": "Israel Police deployed en masse at anti-gov't protests across Israel following days of clashes",
+   "summary": "Demonstrations are scheduled at 51 locations across Israel on Thursday, with most beginning at 7:30 p.m., as police brace for further unrest following a series of violent anti-gove",
+   "link": "https://www.jpost.com/israel-news/article-919283",
+   "published": "2026-12-24T13:33:34+00:00"
+  },
+  {
+   "outlet": "The Jerusalem Post",
+   "headline": "Inside Netanyahu's final hours in office - and the last-minute Iran strike that never was",
+   "summary": "Netanyahu's directive called for activating preparations for a possible Iran strike and setting an \"H-hour\" for the operation, less than 24 hours before Gadi Eisenkot took office.",
+   "link": "https://www.jpost.com/middle-east/article-919294",
+   "published": "2026-12-24T14:25:59+00:00"
+  },
+  {
+   "outlet": "The Jerusalem Post",
+   "headline": "Border Police officers pose smiling beside unconscious Palestinian woman in east Jerusalem",
+   "summary": "\"What a heroic victory over an elderly Palestinian woman with heart disease... A Clockwork Orange in blue and white,\" Joint List MK Ahmad Tibi wrote on X.",
+   "link": "https://www.jpost.com/israel-news/article-919296",
+   "published": "2026-12-24T15:38:30+00:00"
+  },
+  {
+   "outlet": "The Jerusalem Post",
+   "headline": "'We can still win,' Eisenkot tells Mossad on first visit to spy agency as prime minister",
+   "summary": "Mossad Director Roman Gofman greeted Eisenkot after his meeting with US President Donald Trump, telling him, \"We are ready to fight.\"",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919308",
+   "published": "2026-12-24T16:34:02+00:00"
+  },
+  {
+   "outlet": "The Jerusalem Post",
+   "headline": "Death of Iranian scientist 'significantly damaged Iran’s chemical program,' sources tell 'Post'",
+   "summary": "Iranian scientist Reza Shahrabi Farahani was killed in an explosion targeting his car on Sunday, with Iranian authorities and media blaming Israel for the incident.",
+   "link": "https://www.jpost.com/middle-east/iran-news/article-919320",
+   "published": "2026-12-24T17:48:04+00:00"
+  },
+  {
+   "outlet": "The Jerusalem Post",
+   "headline": "Ramat Hasharon leads as Israel’s freest city, Shabbat transport remains as main issue for residents",
+   "summary": "Scoring 86 out of 100, Ramat Hasharon climbed to first place in Israel Hofsheet's annual religion-and-state index, ahead of Kfar Saba and Herzliya, while Netivot finished last agai",
+   "link": "https://www.jpost.com/israel-news/article-919322",
+   "published": "2026-12-24T18:26:19+00:00"
+  },
+  {
+   "outlet": "The Jerusalem Post",
+   "headline": "After Iran's chemicals weapons chief killed, Liberman demurs: 'We will do what needs to be done'",
+   "summary": "France, others can deploy peacekeepers on Lebanon-Syria border to stop smuggling • No new int’l force in Lebanon after UNIFIL",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-919321",
+   "published": "2026-12-24T18:31:45+00:00"
+  },
+  {
+   "outlet": "The Jerusalem Post",
+   "headline": "Zini stalls on Jewish extremist administrative detentions as Liberman's deadline approaches",
+   "summary": "Seeking to reverse a January 2025 policy halted by Netanyahu and Katz, Liberman told The Post that violent Jewish extremists have \"burned through all of our last strongholds of sup",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919323",
+   "published": "2026-12-24T18:35:09+00:00"
+  },
+  {
+   "outlet": "The Jerusalem Post",
+   "headline": "Thirteen arrested in Jerusalem, police attempt to disperse crowd as anti-gov't protests rage",
+   "summary": "Man in Rehovot arrested after pulling gun on protesters • Protester outside MK Yonatan Shalev's home arrested for threats • 'Iron Wall' protesters stand with signs outside MK Shira",
+   "link": "https://www.jpost.com/israel-news/article-919325",
+   "published": "2026-12-24T18:58:01+00:00"
+  },
+  {
+   "outlet": "The Jerusalem Post",
+   "headline": "In Christmas message, Herzog pledges to 'protect and defend' Israel's Christian communities",
+   "summary": "President Isaac Herzog and First Lady Michal Herzog toured the Jerusalem International YMCA, which serves the city's Christian, Jewish, and Muslim communities.",
+   "link": "https://www.jpost.com/israel-news/article-919312",
+   "published": "2026-12-24T19:01:02+00:00"
+  },
+  {
+   "outlet": "The Jerusalem Post",
+   "headline": "Some 140,000 Christian tourists expected in Israel for Christmas, Tourism Ministry says",
+   "summary": "Tourism Ministry launches a NIS 500,000 domestic campaign featuring 14 influencers and reuses about NIS 1 million in Nazareth decorations.",
+   "link": "https://www.jpost.com/israel-news/article-919314",
+   "published": "2026-12-24T19:05:16+00:00"
+  },
+  {
+   "outlet": "The Jerusalem Post",
+   "headline": "Editor's Notes: Before the next rally, ask the father who brought his kids why he came - comment",
+   "summary": "In 2023, I was sure the Kaplan protesters were overstating their fears, until I talked to people who were actually afraid.",
+   "link": "https://www.jpost.com/israel-news/article-919317",
+   "published": "2026-12-24T20:06:23+00:00"
+  },
+  {
+   "outlet": "The Jerusalem Post",
+   "headline": "This Christmas, Israel must reconnect with the next generation of Christians - opinion",
+   "summary": "Israel’s relationship with the Christian world could be strengthened by engaging a community too often overlooked: its own Christians.",
+   "link": "https://www.jpost.com/opinion/article-918770",
+   "published": "2026-12-24T20:39:42+00:00"
+  },
+  {
+   "outlet": "The Jerusalem Post",
+   "headline": "Merry Jewish Jesus – opinion",
+   "summary": "With Christmas just around the corner, it is important to remember that the Messiah who died on the cross was Jewish, as was the risen Savior whose name is proclaimed around the wo",
+   "link": "https://www.jpost.com/opinion/article-919132",
+   "published": "2026-12-24T20:40:05+00:00"
+  },
+  {
+   "outlet": "The Jerusalem Post",
+   "headline": "Attack on Iraqi Kataib Hezbollah kills five, two sailors go missing in Strait of Hormuz near Oman",
+   "summary": "Iraq's prime minister had given Kataib Hezbollah until Wednesday to vacate sites in Jurf al-Sakhar, the group's stronghold south of Baghdad.",
+   "link": "https://www.jpost.com/middle-east/article-919326",
+   "published": "2026-12-24T20:40:16+00:00"
+  },
+  {
+   "outlet": "The Jerusalem Post",
+   "headline": "After Trump meeting, Eisenkot, Lapid speak with Jeffries, Schumer to rebuild ties with US Democrats",
+   "summary": "Ten days before Democrats take control of both chambers of Congress, Israel’s prime minister and foreign minister spoke with Hakeem Jeffries and Chuck Schumer.",
+   "link": "https://www.jpost.com/israel-news/article-919332",
+   "published": "2026-12-24T22:11:18+00:00"
+  },
+  {
+   "outlet": "The Jerusalem Post",
+   "headline": "Trump downplays discovery of Nvidia chips in Iranian drones, renews threat against Tehran",
+   "summary": "“Well, then the chips aren’t very good because they’re not doing much damage,” Trump replied. “Iran is being decimated, so if they’re using a certain chip, the chip isn’t working v",
+   "link": "https://www.jpost.com/international/article-919334",
+   "published": "2026-12-24T22:41:40+00:00"
+  },
+  {
+   "outlet": "The Jerusalem Post",
+   "headline": "‘Oh no, that’s terrible!’ Trump’s Christmas Eve call with a child who had never heard of Melania",
+   "summary": "The president and first lady joined the annual NORAD Santa Tracker tradition from Mar-a-Lago, offering children Christmas wishes and sharing a series of lighthearted exchanges.",
+   "link": "https://www.jpost.com/international/article-919335",
+   "published": "2026-12-24T22:57:11+00:00"
+  },
+  {
+   "outlet": "The Jerusalem Post",
+   "headline": "Shin Bet probing Iranian involvement in fabricated calls to protest outside of MK Tibi’s home",
+   "summary": "Earlier on Thursday, the Shin Bet warned that Iran is covertly attempting to stoke violence and exploit existing tensions in Israel surrounding ongoing widespread anti-government p",
+   "link": "https://www.jpost.com/israel-news/article-919333",
+   "published": "2026-12-24T23:01:37+00:00"
+  },
+  {
+   "outlet": "The Moscow Times",
+   "headline": "As Christmas Truce Begins, Russia and Ukraine Trade Blame Over Ceasefire Violations",
+   "summary": "Though Ukrainian and Russian cities have been spared air strikes, both sides have accused the other of violating the ceasefire on the battlefield.",
+   "link": "https://www.themoscowtimes.com/2026/12/24/as-christmas-truce-begins-russia-and-ukraine-trade-blame-over-ceasefire-a812609",
+   "published": "2026-12-24T08:38:11+00:00"
+  },
+  {
+   "outlet": "The Moscow Times",
+   "headline": "Russia’s 2026 in Photos",
+   "summary": "From the fourth anniversary of the start of Moscow’s full-scale invasion of Ukraine to images of fuel tanks exploding in Moscow, to Novaya Gazeta closing its doors and beyond, 2026",
+   "link": "https://www.themoscowtimes.com/2026/12/24/russias-2026-in-photos-a812388",
+   "published": "2026-12-24T11:05:00+00:00"
+  },
+  {
+   "outlet": "The Moscow Times",
+   "headline": "Former British Defense Minister Says Russia Summoned Him to Military Court",
+   "summary": "The former defense minister is on Russia’s wanted list for making public calls for “terrorist activity.”",
+   "link": "https://www.themoscowtimes.com/2026/12/24/former-british-defense-minister-says-russia-summoned-him-to-military-court-a812610",
+   "published": "2026-12-24T13:27:10+00:00"
+  },
+  {
+   "outlet": "The Moscow Times",
+   "headline": "Russia Returns Bodies of 251 to Ukraine in Exchange Deal",
+   "summary": "Returning the bodies of fallen soldiers is one of the few areas of cooperation between Russia and Ukraine.",
+   "link": "https://www.themoscowtimes.com/2026/12/24/russia-returns-bodies-of-251-to-ukraine-in-exchange-deal-a812611",
+   "published": "2026-12-24T14:26:48+00:00"
+  },
+  {
+   "outlet": "The Moscow Times",
+   "headline": "Russian–Irish Dual Citizen Sentenced to 6 Years Over ‘Anti-Russian’ Phone Contents",
+   "summary": "Dmitry Simbayev was told he was arrested over anti-Russian messages on his phone, sent by his Ukrainian wife.",
+   "link": "https://www.themoscowtimes.com/2026/12/24/russian-irish-dual-citizen-sentenced-to-6-years-over-anti-russian-phone-contents-a812612",
+   "published": "2026-12-24T15:02:57+00:00"
   }
  ]
 }
