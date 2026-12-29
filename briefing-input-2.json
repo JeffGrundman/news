@@ -1,5 +1,5 @@
 {
- "built": "2026-12-29T03:41:16.855122+00:00",
+ "built": "2026-12-29T04:38:32.656530+00:00",
  "window_hours": 24,
  "part": "briefing-input-2.json",
  "all_parts": [
@@ -8,6 +8,7 @@
   "briefing-input-3.json"
  ],
  "outlets_here": [
+  "NPR",
   "PBS NewsHour",
   "Politico",
   "ProPublica",
@@ -20,10 +21,9 @@
   "The Diplomat",
   "The Dispatch",
   "The Guardian",
-  "The Intercept",
-  "The Jerusalem Post"
+  "The Intercept"
  ],
- "story_count": 141,
+ "story_count": 131,
  "feeds_with_problems": [
   "https://san.com/feed/: no items (page began: <!doctype html> <html lang=\"en\"> <head> \t<meta charset=\"utf-8\"> \t<meta name=\"vie)",
   "https://www.positive.news/feed/: HTTP 403",
@@ -34,6 +34,76 @@
   "https://www.haaretz.com/cmlink/1.4605090: HTTP 403"
  ],
  "stories": [
+  {
+   "outlet": "NPR",
+   "headline": "Trump says 'we're not finished' after U.S. strikes Cuba",
+   "summary": "Trump said the U.S. struck the military facility in Havana to \"eliminate its offensive drone and missile program.\" Cuba's president says the regime seeks to avoid military escalati",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+   "published": "2026-12-28T08:20:42+00:00"
+  },
+  {
+   "outlet": "NPR",
+   "headline": "Sudan accuses Ethiopia of civil war involvement, threatening regional stability",
+   "summary": "Sudan accuses neighboring Ethiopia of involvement in its devastating civil war, raising fears of a dangerous new regional conflict in the Horn of Africa.",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6093261/sudan-accuses-ethiopia-of-civil-war-involvement-threatening-regional-stability",
+   "published": "2026-12-28T09:46:18+00:00"
+  },
+  {
+   "outlet": "NPR",
+   "headline": "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack",
+   "summary": "Amid the wars, data shows Americans' support for direct intervention in a potential Chinese invasion of Taiwan dropped this year. Though overall support stays high, experts cite co",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6085695/poll-americans-support-for-u-s-involvement-in-china-taiwan-conflict-has-dropped",
+   "published": "2026-12-28T09:49:18+00:00"
+  },
+  {
+   "outlet": "NPR",
+   "headline": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
+   "summary": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.",
+   "link": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
+   "published": "2026-12-28T12:24:34+00:00"
+  },
+  {
+   "outlet": "NPR",
+   "headline": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+   "summary": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+   "published": "2026-12-28T15:00:24+00:00"
+  },
+  {
+   "outlet": "NPR",
+   "headline": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
+   "summary": "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana.",
+   "link": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
+   "published": "2026-12-28T16:42:44+00:00"
+  },
+  {
+   "outlet": "NPR",
+   "headline": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
+   "summary": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whol",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
+   "published": "2026-12-28T19:34:09+00:00"
+  },
+  {
+   "outlet": "NPR",
+   "headline": "Cuba vows defiance after U.S. military strikes",
+   "summary": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capabi",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+   "published": "2026-12-28T21:59:07+00:00"
+  },
+  {
+   "outlet": "NPR",
+   "headline": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+   "summary": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that ",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+   "published": "2026-12-28T23:12:47+00:00"
+  },
+  {
+   "outlet": "NPR",
+   "headline": "How Berlin is trying to get ahead of New Year's Eve fireworks accidents",
+   "summary": "New Year's Eve in Berlin descends into explosive chaos every year. Emergency responders are calling for a fireworks ban, and a hospital has launched a program to educate kids about",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6087803/how-berlin-is-trying-to-get-ahead-of-new-years-eve-fireworks-accidents",
+   "published": "2026-12-29T00:44:56+00:00"
+  },
   {
    "outlet": "PBS NewsHour",
    "headline": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of 2nd planned ceasefire",
@@ -820,24 +890,10 @@
   },
   {
    "outlet": "The Guardian",
-   "headline": "Catastrophic fire danger in Victoria and South Australia as Melbourne forecast to hit 41C",
-   "summary": "Total fire ban in place as BoM says hot and windy weather, dry air and high fuel loads contributing to extreme to catastrophic conditions in the two states Follow our Australia pol",
-   "link": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
-   "published": "2026-12-29T00:40:40+00:00"
-  },
-  {
-   "outlet": "The Guardian",
    "headline": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
    "summary": "President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked Cuba? Donald Trump has w",
    "link": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
    "published": "2026-12-29T00:42:34+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "‘Loved by everyone’: man and girl killed by jetski at Melbourne beach mourned as police investigate deaths",
-   "summary": "Dallas man Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by an out-of-control jetski at Altona beach Get our breaking news email , free app or daily n",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
-   "published": "2026-12-29T01:33:04+00:00"
   },
   {
    "outlet": "The Guardian",
@@ -861,6 +917,20 @@
    "published": "2026-12-29T03:38:53+00:00"
   },
   {
+   "outlet": "The Guardian",
+   "headline": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
+   "summary": "Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by a jetski at Altona beach on Monday Get our breaking news email , free app or daily news podcast Witne",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
+   "published": "2026-12-29T03:55:55+00:00"
+  },
+  {
+   "outlet": "The Guardian",
+   "headline": "Temperatures soar past 40C as Victoria and SA face catastrophic fire conditions ahead of cool change",
+   "summary": "BoM issues severe weather warnings in both states as Melbourne waits for intense heat to ease later on Tuesday Follow our Australia politics live blog for latest updates Temperatur",
+   "link": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+   "published": "2026-12-29T04:09:26+00:00"
+  },
+  {
    "outlet": "The Intercept",
    "headline": "U.S. Official Condemns Trump Attack: “In No Universe Is Cuba a Threat”",
    "summary": "The self-proclaimed peace president has attacked more than 20 countries in his two terms. A U.S. official called his rationale for striking Cuba “an outright lie.” The post U.S. Of",
@@ -880,146 +950,6 @@
    "summary": "Trump plunged Cuba into rolling blackouts with a blockade before he attacked. He accused the cash-strapped country of “funding and fueling” anti-ICE protests in Minnesota and Black",
    "link": "https://theintercept.com/2026/12/28/trump-cuba-black-lives-matter-minnesota/",
    "published": "2026-12-28T20:20:31+00:00"
-  },
-  {
-   "outlet": "The Jerusalem Post",
-   "headline": "Liberman, Zamir appoint new IDF Central Command, HR chiefs, leaving Avi Bluth's future unclear",
-   "summary": "An IDF statement did not mentioמ Bluth's future role, and multiple IDF sources said that this could be an open question for months.",
-   "link": "https://www.jpost.com/israel-news/defense-news/article-919559",
-   "published": "2026-12-28T09:24:46+00:00"
-  },
-  {
-   "outlet": "The Jerusalem Post",
-   "headline": "What has changed on six military fronts since Eisenkot became PM? - analysis",
-   "summary": "Leading into the third week of the term of Prime Minister Gadi Eisenkot, more developments and non-moves are starting to color the beginning of his term.",
-   "link": "https://www.jpost.com/israel-news/defense-news/article-919576",
-   "published": "2026-12-28T12:04:39+00:00"
-  },
-  {
-   "outlet": "The Jerusalem Post",
-   "headline": "Finance Minister to propose 2027-2028 budgets to ensure economic, political stability",
-   "summary": "Avisar Ben-Horin said the budget would address mounting defense spending demands and Israel's fiscal deficit while providing relief to working Israelis.",
-   "link": "https://www.jpost.com/israel-news/article-919599",
-   "published": "2026-12-28T15:22:47+00:00"
-  },
-  {
-   "outlet": "The Jerusalem Post",
-   "headline": "Former Mossad chief Barnea was 'deeply entangled' in Qatargate, Caspit accuses, inviting lawsuit",
-   "summary": "The heated exchange erupted in the wake of Barnea's interview with Ilana Dayan on N12's Uvda program, in which he praised former prime minister Benjamin Netanyahu and made comments",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919593",
-   "published": "2026-12-28T15:36:10+00:00"
-  },
-  {
-   "outlet": "The Jerusalem Post",
-   "headline": "'They can't do a damn thing about it': Trump renews threat to strike Iran's Pickaxe Mountain",
-   "summary": "Speaking at Mar-a-Lago following US strikes in Havana, Trump said Washington was weighing action against another Iranian nuclear-linked site and warned Cuba that its regime could c",
-   "link": "https://www.jpost.com/middle-east/iran-news/article-919604",
-   "published": "2026-12-28T16:28:10+00:00"
-  },
-  {
-   "outlet": "The Jerusalem Post",
-   "headline": "What role did Iran play in Cuba's military buildup ahead of US strikes? - explainer",
-   "summary": "A US State Department report published in July cited intelligence suggesting that Cuba had acquired attack drones from Iran and that Cuban military officials had consulted Iranian ",
-   "link": "https://www.jpost.com/middle-east/iran-news/article-919607",
-   "published": "2026-12-28T16:47:38+00:00"
-  },
-  {
-   "outlet": "The Jerusalem Post",
-   "headline": "Why Trump's Cuba offensive is both an opportunity and a risk for Israel - analysis",
-   "summary": "Trump's strikes on Cuba undercut claims Israel drags the US into wars and hit an Iranian ally, but risk draining munitions, political capital, and focus needed to finish the job in",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919615",
-   "published": "2026-12-28T18:02:42+00:00"
-  },
-  {
-   "outlet": "The Jerusalem Post",
-   "headline": "US hit Cuban military plant that officials said in April made fuel-saving stoves, docks",
-   "summary": "Cuban President Diaz-Canel said on Monday that the US government is seeking to \"exterminate\" his country and that Cuba's leadership will not stop in defense of their country.",
-   "link": "https://www.jpost.com/international/article-919626",
-   "published": "2026-12-28T19:40:27+00:00"
-  },
-  {
-   "outlet": "The Jerusalem Post",
-   "headline": "Former hostage Yarden Bibas rescues family one day after meeting child named for his son",
-   "summary": "The Namdar family, which documents its life online under the name That Jewish Family and has more than 340,000 followers, found its car stuck deep in the mud in an open field on Su",
-   "link": "https://www.jpost.com/israel-news/article-919609",
-   "published": "2026-12-28T19:44:49+00:00"
-  },
-  {
-   "outlet": "The Jerusalem Post",
-   "headline": "Attorney-General decides to indict MK Tally Gotliv again for outing senior Shin Bet employee",
-   "summary": "Itamar Ben-Gvir accused the attorney-general of selective enforcement on Monday after she decided to indict Otzma Yehudit MK Tally Gotliv a second time over a Shin Bet post.",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919629",
-   "published": "2026-12-28T20:23:24+00:00"
-  },
-  {
-   "outlet": "The Jerusalem Post",
-   "headline": "Fatal car accidents decreased in 2026 due to Iran war, Israel Police to use AI traffic cams",
-   "summary": "Excluding March, when Operation Roaring Lion kept Israelis in safe rooms and off the roads, road deaths in 2026 saw no decrease despite increased investment in traffic enforcement.",
-   "link": "https://www.jpost.com/israel-news/article-919627",
-   "published": "2026-12-28T20:43:24+00:00"
-  },
-  {
-   "outlet": "The Jerusalem Post",
-   "headline": "Karhi proposes nationwide pork ban to strengthen Israel’s Jewish identity",
-   "summary": "The former communications minister argued that banning pig farming and the sale and import of pork products would help preserve Israel’s Jewish identity.",
-   "link": "https://www.jpost.com/israel-news/article-919631",
-   "published": "2026-12-28T22:12:42+00:00"
-  },
-  {
-   "outlet": "The Jerusalem Post",
-   "headline": "Two tankers struck by projectiles near Oman while transiting Hormuz, UKMTO says",
-   "summary": "One crew member was injured after two tankers were struck by unidentified projectiles off Oman's Musandam Peninsula.",
-   "link": "https://www.jpost.com/middle-east/iran-news/article-919633",
-   "published": "2026-12-28T22:39:35+00:00"
-  },
-  {
-   "outlet": "The Jerusalem Post",
-   "headline": "Twenty-four exposed to rabies after infected puppy adopted by Hod Hasharon family",
-   "summary": "Authorities have so far identified 24 people who were exposed to the infected animal and referred them for preventive treatment against the disease.",
-   "link": "https://www.jpost.com/israel-news/article-919632",
-   "published": "2026-12-28T22:42:09+00:00"
-  },
-  {
-   "outlet": "The Jerusalem Post",
-   "headline": "Houthi-run Saba says at least 15 killed in Saudi strike on Yemen's Mocha",
-   "summary": "The Saudi government media office did not immediately respond to a request for comment.",
-   "link": "https://www.jpost.com/middle-east/article-919634",
-   "published": "2026-12-28T22:59:48+00:00"
-  },
-  {
-   "outlet": "The Jerusalem Post",
-   "headline": "US used mix of aircraft, ships, overhead intelligence assets to strike Cuba - report",
-   "summary": "The Trump administration described the attack on the Cuban naval shipyard military facility as “speedy, precise, and professional.\"",
-   "link": "https://www.jpost.com/international/article-919636",
-   "published": "2026-12-29T00:00:31+00:00"
-  },
-  {
-   "outlet": "The Jerusalem Post",
-   "headline": "Social media personality Dennis Charkov arrested over online threats against MK Ahmad Tibi",
-   "summary": "In an Instagram comment, Charkov implied that Tibi should die and appeared to reference Yigal Amir, the assassin of former prime minister Yitzhak Rabin.",
-   "link": "https://www.jpost.com/israel-news/article-919635",
-   "published": "2026-12-29T00:06:00+00:00"
-  },
-  {
-   "outlet": "The Jerusalem Post",
-   "headline": "American Air suspends Cuba flights through New Year's after US strikes",
-   "summary": "The closure of Cuban airspace has forced international airlines to reroute flights, raising concerns over wider disruptions to the tourist-dependent region.",
-   "link": "https://www.jpost.com/international/article-919637",
-   "published": "2026-12-29T00:47:46+00:00"
-  },
-  {
-   "outlet": "The Jerusalem Post",
-   "headline": "Alan Gross, Cuba prison survivor, calls US airstrikes a ‘terrible loss’",
-   "summary": "Gross, who was accused of spying by the Cuban government in 2009, said Trump “certainly has not helped the people of Cuba” with military strikes.",
-   "link": "https://www.jpost.com/international/article-919638",
-   "published": "2026-12-29T01:16:21+00:00"
-  },
-  {
-   "outlet": "The Jerusalem Post",
-   "headline": "Probe of fatal mass stabbing in Florida reveals history of domestic violence",
-   "summary": "Police and domestic violence support officials revealed a history of alleged abuse in the couple's relationship, including two previous arrests.",
-   "link": "https://www.jpost.com/international/article-919641",
-   "published": "2026-12-29T03:12:04+00:00"
   }
  ]
 }
