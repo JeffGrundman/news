@@ -1,5 +1,5 @@
 {
- "built": "2027-01-02T01:58:01.929176+00:00",
+ "built": "2027-01-02T03:27:42.222438+00:00",
  "window_hours": 24,
  "part": "briefing-input.json",
  "all_parts": [
@@ -29,7 +29,7 @@
   "The Diplomat",
   "The Dispatch"
  ],
- "story_count": 144,
+ "story_count": 143,
  "feeds_with_problems": [
   "https://san.com/feed/: no items (page began: <!doctype html> <html lang=\"en\"> <head> \t<meta charset=\"utf-8\"> \t<meta name=\"vie)",
   "https://www.positive.news/feed/: HTTP 403",
@@ -91,9 +91,23 @@
   },
   {
    "outlet": "Associated Press, via ABC News",
+   "headline": "UN peacekeepers' nearly 50-year mandate in Lebanon is ending, and other Mideast news",
+   "summary": "The nearly 50-year mandate of the U.N. peacekeeping force in southern Lebanon is ending with the last day of the year",
+   "link": "https://abcnews.com/International/wireStory/peacekeepers-50-year-mandate-lebanon-ending-mideast-news-139278281",
+   "published": "2027-01-01T06:58:35+00:00"
+  },
+  {
+   "outlet": "Associated Press, via ABC News",
    "headline": "Taiwan's Lai calls for peace with China as Xi urges reunification",
    "summary": "Taiwan's President Lai Ching-te calls for peace with China and preservation of the status quo in his New Year's address",
    "link": "https://abcnews.com/International/wireStory/taiwans-lai-calls-peace-china-xi-urges-reunification-139294734",
+   "published": "2027-01-01T08:58:20+00:00"
+  },
+  {
+   "outlet": "Associated Press, via ABC News",
+   "headline": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+   "summary": "Russia and Ukraine have started a 48-hour ceasefire to mark New Year's and exchanged 700 prisoners of war",
+   "link": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131",
    "published": "2027-01-01T08:58:20+00:00"
   },
   {
@@ -123,6 +137,13 @@
    "summary": "Rescuers are searching through snow in Indian-controlled Kashmir for survivors and bodies after a massive avalanche buried a remote Himalayan village",
    "link": "https://abcnews.com/International/wireStory/rescuers-search-survivors-after-avalanche-buries-village-kashmir-139295534",
    "published": "2027-01-01T14:10:20+00:00"
+  },
+  {
+   "outlet": "Associated Press, via ABC News",
+   "headline": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire",
+   "summary": "Families, friends and authorities are marking the anniversary of a deadly nightclub fire in a Swiss Alpine resort",
+   "link": "https://abcnews.com/International/wireStory/mourners-gather-swiss-alpine-ski-resort-mark-anniversary-139295723",
+   "published": "2027-01-01T14:10:26+00:00"
   },
   {
    "outlet": "Associated Press, via ABC News",
@@ -179,13 +200,6 @@
    "summary": "President Donald Trump says the U.S. and Israel have launched new joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old conf",
    "link": "https://abcnews.com/International/wireStory/president-trump-us-israel-launched-joint-campaign-iran-139302281",
    "published": "2027-01-02T00:08:13+00:00"
-  },
-  {
-   "outlet": "BBC News",
-   "headline": "California's Rose Parade postponed for first time ever over relentless storm",
-   "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-   "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-01T02:43:08+00:00"
   },
   {
    "outlet": "BBC News",
@@ -336,13 +350,6 @@
   },
   {
    "outlet": "BNO News",
-   "headline": "About 20 injured in explosion at New Year’s Eve bonfire in northern France",
-   "summary": "About 20 people have been injured in an explosion as a bonfire was being lit during New Year’s Eve celebrations in northern France, according to local officials. Several people rep",
-   "link": "https://bnonews.com/index.php/2026/12/about-20-injured-in-explosion-at-new-years-eve-bonfire-in-northern-france/",
-   "published": "2027-01-01T02:31:58+00:00"
-  },
-  {
-   "outlet": "BNO News",
    "headline": "France takes government websites offline over ‘exceptional’ cyber threat",
    "summary": "France has temporarily taken several government websites and online services offline in response to a cyber threat of “exceptional intensity.” French Interior Minister Laurent Nuñe",
    "link": "https://bnonews.com/index.php/2026/12/france-takes-government-websites-offline-over-exceptional-cyber-threat/",
@@ -354,13 +361,6 @@
    "summary": "UK electricity demand rose for the third year in a row in 2026, after electric vehicle (EV) use surged, data… The post Analysis: EVs, data centres and summer heat lifts UK electric",
    "link": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
    "published": "2027-01-01T06:00:00+00:00"
-  },
-  {
-   "outlet": "CBC",
-   "headline": "California court rejects Gov. Gavin Newsom's bid to commute every death sentence in the state",
-   "summary": "The California Supreme Court on Thursday rejected Gov. Gavin Newsom's request to commute hundreds of prisoners' death sentences to life in prison without the possibility of parole.",
-   "link": "https://www.cbc.ca/news/world/newsom-death-sentences-court-rejects-9.7478834?cmp=rss",
-   "published": "2027-01-01T03:26:50+00:00"
   },
   {
    "outlet": "CBC",
@@ -427,7 +427,7 @@
   },
   {
    "outlet": "CBC",
-   "headline": "Tehran fires retaliatory strikes after U.S., Israel renew strikes against Iran",
+   "headline": "Tehran fires retaliatory strikes after U.S., Israel renew attacks against Iran",
    "summary": "",
    "link": "https://www.cbc.ca/news/world/livestory/us-israel-strikes-iran-conflict-9.7479106?cmp=rss",
    "published": "2027-01-02T00:25:55+00:00"
@@ -554,7 +554,7 @@
   {
    "outlet": "DW News",
    "headline": "US, Israel launch new strikes on Iran",
-   "summary": "Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US.",
+   "summary": "Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel and countries across the Gulf i",
    "link": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-rdf",
    "published": "2027-01-01T23:52:00+00:00"
   },
@@ -585,13 +585,6 @@
    "summary": "This was much more than just the flailing of a waning president.",
    "link": "https://foreignpolicy.com/2027/01/01/trump-cuba-deeper-roots-monroe-doctrine/",
    "published": "2027-01-01T15:24:57+00:00"
-  },
-  {
-   "outlet": "Fortune",
-   "headline": "The vibecession enters its fifth year, and Democrats and Republicans finally agree: I’m doing fine, the economy isn’t",
-   "summary": "Since 2020, most Americans have told the Fed they’re doing okay and the economy isn’t. An AP-NORC poll finds they expect more of it in 2027.",
-   "link": "https://fortune.com/article/vibecession-2027-americans-optimistic-personal-finances-economy-poll/",
-   "published": "2027-01-01T13:00:00+00:00"
   },
   {
    "outlet": "Fortune",
@@ -651,10 +644,17 @@
   },
   {
    "outlet": "Fortune",
+   "headline": "U.S. drops its most powerful non-nuclear weapon on Iran, report says. ‘It is probably designed more for the psychological impact’",
+   "summary": "Bombers flew from U.S. bases and dropped “big bombs, including a MOAB,” an official told CNN on Friday night.",
+   "link": "https://fortune.com/2027/01/01/us-iran-war-moab-mother-of-all-bombs-pickaxe-mountain-nuclear-site/",
+   "published": "2027-01-02T02:00:41+00:00"
+  },
+  {
+   "outlet": "Fortune",
    "headline": "U.S. and Israel renew widespread bombing across Iran and target Supreme Leader Khamenei. Incoming House Speaker vows bill to end war early next week",
    "summary": "President Donald Trump confirmed the attacks Sunday evening in a Truth Social post, saying the U.S. attack consisted of missiles, aircraft, and drones.",
    "link": "https://fortune.com/2027/01/01/us-israel-iran-war-senior-leaders-mojtaba-khamenei-democratic-congress/",
-   "published": "2027-01-02T00:20:57+00:00"
+   "published": "2027-01-02T02:09:37+00:00"
   },
   {
    "outlet": "Good Good Good",
@@ -727,6 +727,13 @@
    "published": "2027-01-01T11:00:00+00:00"
   },
   {
+   "outlet": "National Review",
+   "headline": "War with Iran Resumes",
+   "summary": "The reasons for the latest round of U.S. strikes reflect changing political realities at home.",
+   "link": "https://www.nationalreview.com/article/war-with-iran-resumes",
+   "published": "2027-01-02T03:08:26+00:00"
+  },
+  {
    "outlet": "NPR",
    "headline": "The year ahead: What the world can expect in 2027",
    "summary": "2026 began with a U.S. military operation in Venezuela. It closed with another one in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?",
@@ -774,13 +781,6 @@
    "summary": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
    "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
    "published": "2027-01-01T23:48:46+00:00"
-  },
-  {
-   "outlet": "PBS NewsHour",
-   "headline": "Read what intelligence agencies told Congress about Cuba after U.S. strikes",
-   "summary": "A letter from the intelligence agencies, obtained by PBS News, builds on the Trump administration's efforts to justify Monday's strike in Havana, detailing intelligence indicating ",
-   "link": "https://www.pbs.org/newshour/politics/read-what-intelligence-agencies-told-congress-about-cuba-after-u-s-strikes",
-   "published": "2027-01-01T18:18:36+00:00"
   },
   {
    "outlet": "PBS NewsHour",
@@ -916,6 +916,13 @@
    "published": "2027-01-02T00:00:21+00:00"
   },
   {
+   "outlet": "PBS NewsHour",
+   "headline": "WATCH LIVE: Trump speaks after new U.S.-Israel strikes on Iran",
+   "summary": "The strikes marked a return to major operations after a months-long lull in the 10-month-old conflict.",
+   "link": "https://www.pbs.org/newshour/politics/watch-live-trump-speaks-after-new-u-s-israel-strikes-on-iran",
+   "published": "2027-01-02T02:25:34+00:00"
+  },
+  {
    "outlet": "Politico",
    "headline": "The nation’s cartoonists on the week in politics",
    "summary": "Every week political cartoonists throughout the country and across the political spectrum apply their ink-stained skills to capture the foibles, memes, hypocrisies and other head-s",
@@ -928,20 +935,6 @@
    "summary": "The post Support for Capital Punishment Is Waning. What Does That Mean for the Prisoners Left on Death Row? appeared first on ProPublica .",
    "link": "https://www.propublica.org/article/death-penalty-future-florida-california",
    "published": "2027-01-01T10:00:00+00:00"
-  },
-  {
-   "outlet": "Reason",
-   "headline": "The 2026 Year End Report",
-   "summary": "The Chief Justice's latest year end report continues to exist in a safe space.",
-   "link": "https://reason.com/volokh/2026/12/31/the-2026-year-end-report/",
-   "published": "2027-01-01T02:54:15+00:00"
-  },
-  {
-   "outlet": "Reason",
-   "headline": "Tingting Liu's LinkedIn Post is 100% AI",
-   "summary": "Perhaps the relationships were genuine but this text is not.",
-   "link": "https://reason.com/volokh/2026/12/31/tingting-lius-linkedin-post-is-100-ai/",
-   "published": "2027-01-01T03:04:36+00:00"
   },
   {
    "outlet": "Reason",
