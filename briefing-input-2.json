@@ -1,5 +1,5 @@
 {
- "built": "2027-01-01T03:47:28.840520+00:00",
+ "built": "2027-01-02T01:58:01.929176+00:00",
  "window_hours": 24,
  "part": "briefing-input-2.json",
  "all_parts": [
@@ -7,20 +7,11 @@
   "briefing-input-2.json"
  ],
  "outlets_here": [
-  "PBS NewsHour",
-  "Politico",
-  "ProPublica",
-  "Reason",
-  "Semafor",
-  "STAT",
-  "The Diplomat",
-  "The Dispatch",
   "The Guardian",
   "The Intercept",
-  "The Jerusalem Post",
-  "The Moscow Times"
+  "The Jerusalem Post"
  ],
- "story_count": 125,
+ "story_count": 54,
  "feeds_with_problems": [
   "https://san.com/feed/: no items (page began: <!doctype html> <html lang=\"en\"> <head> \t<meta charset=\"utf-8\"> \t<meta name=\"vie)",
   "https://www.positive.news/feed/: HTTP 403",
@@ -32,879 +23,382 @@
  ],
  "stories": [
   {
-   "outlet": "PBS NewsHour",
-   "headline": "PHOTOS: World greets 2027 with spectacular fireworks and celebrations",
-   "summary": "Auckland in New Zealand and Sydney in Australia became the first major cities in the world to welcome 2027, setting the stage for New Year celebrations across the globe.",
-   "link": "https://www.pbs.org/newshour/world/photos-world-greets-2027-with-spectacular-fireworks-and-celebrations",
-   "published": "2026-12-31T15:54:38+00:00"
-  },
-  {
-   "outlet": "PBS NewsHour",
-   "headline": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers",
-   "summary": "Known as the Connected Vehicle Security Act, the bill was passed with bipartisan support in December.",
-   "link": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers",
-   "published": "2026-12-31T17:46:35+00:00"
-  },
-  {
-   "outlet": "PBS NewsHour",
-   "headline": "Trump signs aviation safety bill based on lessons from 2025 midair collision",
-   "summary": "The Rotorcraft Operations Transparency and Oversight Reform Act will require all civilian and military aircraft flying in crowded airspace around airports to be equipped with syste",
-   "link": "https://www.pbs.org/newshour/politics/trump-signs-aviation-safety-bill-based-on-lessons-from-2025-midair-collision",
-   "published": "2026-12-31T17:55:31+00:00"
-  },
-  {
-   "outlet": "PBS NewsHour",
-   "headline": "Massive winter storm drenches Southern California while blizzard conditions hit the mountains",
-   "summary": "The storms promise to disrupt New Year's plans across the nation's most populous state, with several more days of soaking rains and powerful winds.",
-   "link": "https://www.pbs.org/newshour/nation/massive-winter-storm-drenches-southern-california-while-blizzard-conditions-hit-the-mountains",
-   "published": "2026-12-31T18:16:15+00:00"
-  },
-  {
-   "outlet": "PBS NewsHour",
-   "headline": "Unemployment benefit applications rise slightly but stay near historic lows",
-   "summary": "Despite widespread fears of layoffs stemming from the adoption of AI, the job market has been stable this year, with the unemployment rate at an historically low 4%.",
-   "link": "https://www.pbs.org/newshour/economy/unemployment-benefit-applications-rise-slightly-but-stay-near-historic-lows",
-   "published": "2026-12-31T18:39:13+00:00"
-  },
-  {
-   "outlet": "PBS NewsHour",
-   "headline": "Avalanche hits Himalayan village in Kashmir after heavy snowfall, killing at least 65 people",
-   "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
-   "link": "https://www.pbs.org/newshour/world/avalanche-hits-himalayan-village-in-kashmir-after-heavy-snowfall-killing-at-least-65-people",
-   "published": "2026-12-31T22:01:17+00:00"
-  },
-  {
-   "outlet": "PBS NewsHour",
-   "headline": "The influential people we lost in 2026",
-   "summary": "Here is a roll call of some of the most famous and significant figures who died this year.",
-   "link": "https://www.pbs.org/newshour/nation/the-influential-people-we-lost-in-2026",
-   "published": "2026-12-31T23:10:16+00:00"
-  },
-  {
-   "outlet": "PBS NewsHour",
-   "headline": "The iconic images of 2026 – and the photojournalists who captured them",
-   "summary": "As we close out 2026, we're looking back at some of the year's biggest stories through the lenses of photojournalists who helped capture them. From protests in Minneapolis to the w",
-   "link": "https://www.pbs.org/newshour/show/the-iconic-images-of-2026-and-the-photojournalists-who-captured-them",
-   "published": "2026-12-31T23:25:19+00:00"
-  },
-  {
-   "outlet": "PBS NewsHour",
-   "headline": "Tony Plohetski and Geoff Bennett discuss making peace with parents on 'Settle In'",
-   "summary": "Award-winning investigative journalist Tony Plohetski spent years estranged from his father after coming out as gay while in college. But rather than cut his father off, Plohetski ",
-   "link": "https://www.pbs.org/newshour/show/tony-plohetski-and-geoff-bennett-discuss-making-peace-with-parents-on-settle-in",
-   "published": "2026-12-31T23:30:18+00:00"
-  },
-  {
-   "outlet": "PBS NewsHour",
-   "headline": "Brown student finds healing in little paintings after campus shooting",
-   "summary": "December marked one year since the shooting at Brown University that killed two students and injured nine. The campus community has been figuring out how to heal ever since. Ocean ",
-   "link": "https://www.pbs.org/newshour/show/brown-student-finds-healing-in-little-paintings-after-campus-shooting",
-   "published": "2026-12-31T23:35:14+00:00"
-  },
-  {
-   "outlet": "PBS NewsHour",
-   "headline": "The growing problem of fabricated scientific research",
-   "summary": "In 2026, thousands of scientific papers were pulled after investigations found fabricated data. A report from the National Academies of Sciences noted that, according to one analys",
-   "link": "https://www.pbs.org/newshour/show/the-growing-problem-of-fabricated-scientific-research",
-   "published": "2026-12-31T23:40:11+00:00"
-  },
-  {
-   "outlet": "PBS NewsHour",
-   "headline": "Federal funding changes threaten groups fighting housing discrimination",
-   "summary": "It's been nearly six decades since Congress passed the Fair Housing Act, outlawing housing discrimination on the basis of race, color, religion or national origin. Today, some of t",
-   "link": "https://www.pbs.org/newshour/show/federal-funding-cuts-threaten-groups-fighting-housing-discrimination",
-   "published": "2026-12-31T23:45:29+00:00"
-  },
-  {
-   "outlet": "PBS NewsHour",
-   "headline": "News Wrap: Torrential rains cause flooding in California",
-   "summary": "In our news wrap Thursday, torrential rains and floodwaters turned some roads in California into waterways, President Trump signed a bill that bans Chinese vehicles from the U.S. f",
-   "link": "https://www.pbs.org/newshour/show/news-wrap-torrential-rains-cause-flooding-in-california",
-   "published": "2026-12-31T23:50:47+00:00"
-  },
-  {
-   "outlet": "PBS NewsHour",
-   "headline": "NSA issues rare public warning on AI's threat to digital security",
-   "summary": "The National Security Agency warns that advances in artificial intelligence could threaten the digital security that locks down services like online banking, messaging and web brow",
-   "link": "https://www.pbs.org/newshour/show/ai-warningsnsa-issues-rare-public-warning-on-ais-threat-to-digital-security",
-   "published": "2026-12-31T23:55:39+00:00"
-  },
-  {
-   "outlet": "PBS NewsHour",
-   "headline": "Xi calls on more people in Taiwan to join 'reunification' cause in New Year message",
-   "summary": "Chinese President Xi Jinping did not elaborate on a timeline or his plans for Taiwan, a self-ruled island Beijing claims as its own.",
-   "link": "https://www.pbs.org/newshour/world/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message",
-   "published": "2027-01-01T00:06:35+00:00"
-  },
-  {
-   "outlet": "PBS NewsHour",
-   "headline": "Cuba releases opposition activist detained after U.S. strike, placing him under house arrest",
-   "summary": "Manuel Cuesta Morúa was one of seven activists and religious leaders who civil society groups said were detained by Cuban authorities following the U.S. strike on a Cuban military ",
-   "link": "https://www.pbs.org/newshour/world/cuba-releases-opposition-activist-detained-after-u-s-strike-placing-him-under-house-arrest",
-   "published": "2027-01-01T00:11:59+00:00"
-  },
-  {
-   "outlet": "PBS NewsHour",
-   "headline": "Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners",
-   "summary": "The war will mark its fifth anniversary in February with no sign the fighting is coming to an end, despite occasional compromises.",
-   "link": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners",
-   "published": "2027-01-01T00:22:07+00:00"
-  },
-  {
-   "outlet": "PBS NewsHour",
-   "headline": "Exercising to your own playlist is sound advice, research shows. Here's what works best",
-   "summary": "Weight rooms echo with piped-in rock 'n' roll and aerobics classes throb with picked-by-the-instructor club music, but research points to extra psychological and physiological effe",
-   "link": "https://www.pbs.org/newshour/health/exercising-to-your-own-playlist-is-sound-advice-research-shows-heres-what-works-best",
-   "published": "2027-01-01T00:51:15+00:00"
-  },
-  {
-   "outlet": "PBS NewsHour",
-   "headline": "Macron says 'history will judge' his 10 years as president in last New Year's Eve address",
-   "summary": "French President Emmanuel Macron said on Thursday that \"history will judge\" his 10 years in office and that it was \"the greatest honor\" of his life to serve France as he delivered ",
-   "link": "https://www.pbs.org/newshour/world/macron-says-history-will-judge-his-10-years-as-president-in-last-new-years-eve-address",
-   "published": "2027-01-01T01:37:12+00:00"
-  },
-  {
-   "outlet": "PBS NewsHour",
-   "headline": "Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism",
-   "summary": "President Donald Trump on Thursday directed his administration to identify people or organizations whose support for the Cuban government could be prosecuted under a rarely used 19",
-   "link": "https://www.pbs.org/newshour/politics/trump-invokes-1950s-anti-communist-law-after-u-s-strikes-on-cuba-draw-criticism",
-   "published": "2027-01-01T01:48:42+00:00"
-  },
-  {
-   "outlet": "Politico",
-   "headline": "Poll: Democratic voters have a long list of deal-breakers. Republicans don’t.",
-   "summary": "New POLITICO Poll results reveal a challenge for Democratic presidential candidates seeking to stand out in a crowded primary without alienating large swaths of the primary elector",
-   "link": "https://www.politico.com/news/2026/12/30/poll-democratic-voters-have-a-long-list-of-dealbreakers-republicans-dont-01231176",
-   "published": "2026-12-31T14:00:09+00:00"
-  },
-  {
-   "outlet": "ProPublica",
-   "headline": "I Investigated Child Deaths in a Faith-Healing Sect. Oregon Offers One Way to Prevent Them.",
-   "summary": "The post I Investigated Child Deaths in a Faith-Healing Sect. Oregon Offers One Way to Prevent Them. appeared first on ProPublica .",
-   "link": "https://www.propublica.org/article/faith-healing-child-deaths-oregon-idaho",
-   "published": "2026-12-31T10:00:00+00:00"
-  },
-  {
-   "outlet": "Reason",
-   "headline": "Open Thread",
-   "summary": "What’s on your mind?",
-   "link": "https://reason.com/volokh/2026/12/31/open-thread-435/",
-   "published": "2026-12-31T08:00:00+00:00"
-  },
-  {
-   "outlet": "Reason",
-   "headline": "Brickbat: In the General Vicinity",
-   "summary": "Body camera image of Ruby Johnson in her bathrobe during a SWAT raid of her home.",
-   "link": "https://reason.com/2026/12/31/brickbat-in-the-general-vicinity/",
-   "published": "2026-12-31T09:00:39+00:00"
-  },
-  {
-   "outlet": "Reason",
-   "headline": "The Government Finally Gave Me Its Files On Me",
-   "summary": "Matthew Petti's CBP file",
-   "link": "https://reason.com/2026/12/31/the-government-finally-gave-me-its-files-on-me/",
-   "published": "2026-12-31T11:00:57+00:00"
-  },
-  {
-   "outlet": "Reason",
-   "headline": "An Astronaut Took Tree Seeds to the Moon and Back. They Were Planted on Earth—and Then Forgotten About.",
-   "summary": "Tree",
-   "link": "https://reason.com/2026/12/31/moon-trees-rediscovered/",
-   "published": "2026-12-31T12:00:42+00:00"
-  },
-  {
-   "outlet": "Reason",
-   "headline": "Today in Supreme Court History: December 31, 1884",
-   "summary": "12/31/1884: Justice Stanley Forman Reed's birthday. The post Today in Supreme Court History: December 31, 1884 appeared first on Reason.com.",
-   "link": "https://reason.com/volokh/2026/12/31/today-in-supreme-court-history-december-31-1884-8/",
-   "published": "2026-12-31T12:00:53+00:00"
-  },
-  {
-   "outlet": "Reason",
-   "headline": "SCOTUS Year in Review: Conservatives Won Big, Trump Tasted Defeat",
-   "summary": "Supreme Court building",
-   "link": "https://reason.com/2026/12/31/scotus-year-in-review-conservatives-won-big-trump-tasted-defeat/",
-   "published": "2026-12-31T12:00:56+00:00"
-  },
-  {
-   "outlet": "Reason",
-   "headline": "No Pseudonymity for Grad Students Suing Over Cancellation of USAID Fellowship Program Aimed at \"Boosting Diversity at USAID\"",
-   "summary": "From Court of Federal Claims Judge Edward Meyers yesterday in Doe Nos. 1-5 v. U.S. (for more on the program,… The post No Pseudonymity for Grad Students Suing Over Cancellation of ",
-   "link": "https://reason.com/volokh/2026/12/31/no-pseudonymity-for-grad-students-suing-over-cancellation-of-usaid-fellowship-program-aimed-at-boosting-diversity-at-usaid/",
-   "published": "2026-12-31T13:01:39+00:00"
-  },
-  {
-   "outlet": "Reason",
-   "headline": "Court Reverses Order Forbidding Brother from Mentioning His Sister Online",
-   "summary": "From Hardy v. Head, decided yesterday by Georgia Court of Appeals Judge Brian Epps, joined by Chief Judge Trenton Brown… The post Court Reverses Order Forbidding Brother from Menti",
-   "link": "https://reason.com/volokh/2026/12/31/court-reverses-order-forbidding-brother-from-mentioning-his-sister-online/",
-   "published": "2026-12-31T13:33:20+00:00"
-  },
-  {
-   "outlet": "Reason",
-   "headline": "2026 Was a Strange and Extraordinary Year for the Death Penalty in America",
-   "summary": "death penalty",
-   "link": "https://reason.com/2026/12/31/2026-was-a-strange-and-extraordinary-year-for-the-death-penalty-in-america/",
-   "published": "2026-12-31T15:08:08+00:00"
-  },
-  {
-   "outlet": "Reason",
-   "headline": "2026 Was a Year of Extraordinary Human Progress—if You Ignore the Politics",
-   "summary": "Medicine and Waymo",
-   "link": "https://reason.com/2026/12/31/2026-was-a-year-of-extraordinary-human-progress-if-you-ignore-the-politics/",
-   "published": "2026-12-31T16:15:44+00:00"
-  },
-  {
-   "outlet": "Reason",
-   "headline": "Trump Signs Bill Banning Death Bets on Prediction Markets. They Were Already Effectively Banned.",
-   "summary": "Plus, offshore exchanges are still taking bets on war and U.S. military operations.",
-   "link": "https://reason.com/2026/12/31/trump-signs-bill-banning-death-bets-on-prediction-markets-they-were-already-effectively-banned/",
-   "published": "2026-12-31T16:45:04+00:00"
-  },
-  {
-   "outlet": "Reason",
-   "headline": "Despite Trump's Tariffs, America's Trade Deficit Hit a Record High",
-   "summary": "Donald Trump holding a placard showing tariff rates by country",
-   "link": "https://reason.com/2026/12/31/despite-trumps-tariffs-americas-trade-deficit-hit-a-record-high/",
-   "published": "2026-12-31T17:15:21+00:00"
-  },
-  {
-   "outlet": "Reason",
-   "headline": "NYT AI-Aided Analysis of 1,000 SCOTUS Appearances Completely Misses The Point",
-   "summary": "The real takeaway here is that liberal justices are welcome in mainstream outlets, but conservatives are not.",
-   "link": "https://reason.com/volokh/2026/12/31/nyt-ai-aided-analysis-of-1000-scotus-appearances-completely-misses-the-point/",
-   "published": "2026-12-31T18:53:50+00:00"
-  },
-  {
-   "outlet": "Reason",
-   "headline": "RFK Jr.'s HHS Is Easing Peptide Restrictions. Many Users Are Still Stuck in the Gray Market.",
-   "summary": "Robert F. Kennedy, Jr.",
-   "link": "https://reason.com/2026/12/31/rfk-jr-s-hhs-is-easing-peptide-restrictions-many-users-are-still-stuck-in-the-gray-market/",
-   "published": "2026-12-31T19:39:29+00:00"
-  },
-  {
-   "outlet": "Reason",
-   "headline": "Russian Government's Argument Against Liability in U.S. Courts for Ukrainian's Death in the Russo-Ukrainian War",
-   "summary": "An interesting and pretty technical analysis; I'm not expert enough on the Foreign Sovereign Immunities Act to speak about it… The post Russian Government's Argument Against Liabil",
-   "link": "https://reason.com/volokh/2026/12/31/russian-governments-argument-against-liability-in-u-s-courts-for-ukrainians-death-in-the-russo-ukrainian-war/",
-   "published": "2026-12-31T20:19:56+00:00"
-  },
-  {
-   "outlet": "Reason",
-   "headline": "The Case for Selling American AI Chips to China",
-   "summary": "America’s technological dominance is better served by keeping China dependent on American technology than by incentivizing it to build an independent semiconductor industry.",
-   "link": "https://reason.com/2026/12/31/the-case-for-selling-american-ai-chips-to-china/",
-   "published": "2026-12-31T20:41:55+00:00"
-  },
-  {
-   "outlet": "Reason",
-   "headline": "Nvidia's Open-Weight AI Model Could Upend the Industry—If Congress Lets It",
-   "summary": "Jensen Huang",
-   "link": "https://reason.com/2026/12/31/nvidias-open-weight-ai-model-could-upend-the-industry-if-congress-lets-it/",
-   "published": "2026-12-31T21:05:03+00:00"
-  },
-  {
-   "outlet": "Reason",
-   "headline": "Is Virginia Required to Participate in Federal School-Choice Tax Credit Program?",
-   "summary": "Allowing Virginia families to obtain tax credits for education may be the right thing to do, but Virginia is not required to do it.",
-   "link": "https://reason.com/volokh/2026/12/31/is-virginia-required-to-participate-in-federal-school-choice-tax-credit-program/",
-   "published": "2026-12-31T21:07:08+00:00"
-  },
-  {
-   "outlet": "Reason",
-   "headline": "The 5th Circuit Mulls a Texas Law That Vaguely Aims To Protect Minors From 'Harmful Material' on Social Media",
-   "summary": "a teenager holding a smartphone",
-   "link": "https://reason.com/2026/12/31/the-5th-circuit-mulls-a-texas-law-that-vaguely-aims-to-protect-minors-from-harmful-material-on-social-media/",
-   "published": "2026-12-31T21:35:30+00:00"
-  },
-  {
-   "outlet": "Reason",
-   "headline": "The 2026 Year End Report",
-   "summary": "The Chief Justice's latest year end report continues to exist in a safe space.",
-   "link": "https://reason.com/volokh/2026/12/31/the-2026-year-end-report/",
-   "published": "2027-01-01T02:54:15+00:00"
-  },
-  {
-   "outlet": "Reason",
-   "headline": "Tingting Liu's LinkedIn Post is 100% AI",
-   "summary": "Perhaps the relationships were genuine but this text is not.",
-   "link": "https://reason.com/volokh/2026/12/31/tingting-lius-linkedin-post-is-100-ai/",
-   "published": "2027-01-01T03:04:36+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "US intel issues encryption warning",
-   "summary": "Technological advances in recent weeks, combined with a surge in high-profile hacks worldwide, have cemented concerns.",
-   "link": "https://www.semafor.com/article/12/31/2026/us-intel-issues-encryption-warning",
-   "published": "2026-12-31T11:11:38+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "Oil surges on renewed Iran risks",
-   "summary": "Several outlets said officials had discussed possible strikes during a meeting at Trump’s Florida residence, though no final decision was taken.",
-   "link": "https://www.semafor.com/article/12/31/2026/oil-surges-on-renewed-iran-risks2",
-   "published": "2026-12-31T11:47:53+00:00"
-  },
-  {
-   "outlet": "Semafor",
-   "headline": "AI labs hire outside safety auditors under White House accord",
-   "summary": "OpenAI, Anthropic, and Meta are among tech companies that agreed to police themselves under a voluntary agreement with the Trump administration.",
-   "link": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
-   "published": "2026-12-31T22:19:49+00:00"
-  },
-  {
-   "outlet": "STAT",
-   "headline": "STAT+: Inside one doctor’s efforts to preserve the lost art of breech births",
-   "summary": "One of the last doctors in the U.S. to offer women with breech babies an alternative to a C-section is planning to retire. Who will take her place?",
-   "link": "https://www.statnews.com/2026/12/31/how-to-deliver-breech-babies-vaginally-one-doctors-story/?utm_campaign=rss",
-   "published": "2026-12-31T09:30:00+00:00"
-  },
-  {
-   "outlet": "STAT",
-   "headline": "Opinion: The most-read First Opinions of 2026",
-   "summary": "STAT’s most read First Opinion essay of 2026 was no surprise.",
-   "link": "https://www.statnews.com/2026/12/31/first-opinion-stat-most-read-2026/?utm_campaign=rss",
-   "published": "2026-12-31T09:30:00+00:00"
-  },
-  {
-   "outlet": "STAT",
-   "headline": "STAT+: The top medical advances of 2026",
-   "summary": "By any measure, 2026 was a banner year for medical innovation.",
-   "link": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/?utm_campaign=rss",
-   "published": "2026-12-31T09:30:00+00:00"
-  },
-  {
-   "outlet": "STAT",
-   "headline": "3 trends to watch in trust in science",
-   "summary": "The year ahead will provide clues to whether efforts to restore trust in science and public health are paying off",
-   "link": "https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/?utm_campaign=rss",
-   "published": "2026-12-31T09:30:00+00:00"
-  },
-  {
-   "outlet": "The Diplomat",
-   "headline": "Indonesian Minister Denies Allowing the Re-export of Frontier Nvidia AI Chips",
-   "summary": "Airlangga Hartarto has attempted to calm U.S. suspicions that the country is being used as a \"transshipment\" point for cutting-edge chips.",
-   "link": "https://thediplomat.com/2026/12/indonesian-minister-denies-allowing-the-re-export-of-frontier-nvidia-ai-chips/",
-   "published": "2026-12-31T04:10:00+00:00"
-  },
-  {
-   "outlet": "The Diplomat",
-   "headline": "Can Indonesia Learn From Its Nickel Experience as It Enters the AI Era?",
-   "summary": "Jakarta's policy of industrial downstreaming boosted nickel production, but has mostly failed to develop the country's technological capabilities.",
-   "link": "https://thediplomat.com/2026/12/can-indonesia-learn-from-its-nickel-experience-as-it-enters-the-ai-era/",
-   "published": "2026-12-31T05:17:00+00:00"
-  },
-  {
-   "outlet": "The Diplomat",
-   "headline": "Imprisoned for a Book in Vietnam",
-   "summary": "The fate of a recent volume about communist leader Ho Chi Minh reflects Hanoi's determination to punish any deviation from the official narrative – even at the cost of alienating V",
-   "link": "https://thediplomat.com/2027/01/imprisoned-for-a-book-in-vietnam/",
-   "published": "2026-12-31T05:28:00+00:00"
-  },
-  {
-   "outlet": "The Diplomat",
-   "headline": "Sheikh Hasina and the Theater of the Absurd",
-   "summary": "None of the three main actors in the unfolding drama – Dhaka, Delhi or Hasina – have acted decisively to deliver what they promised to do.",
-   "link": "https://thediplomat.com/2026/12/sheikh-hasina-and-the-theater-of-the-absurd/",
-   "published": "2026-12-31T06:37:00+00:00"
-  },
-  {
-   "outlet": "The Diplomat",
-   "headline": "Will 2027 Be the Year of Arms Control in Space?",
-   "summary": "There are significant and substantive policy differences between the major space powers.",
-   "link": "https://thediplomat.com/2026/12/will-2027-be-the-year-of-arms-control-in-space/",
-   "published": "2026-12-31T13:11:00+00:00"
-  },
-  {
-   "outlet": "The Diplomat",
-   "headline": "Australia Wakes to Middle Power Potential",
-   "summary": "Foreign Minister Penny Wong recently laid out the logic of Australia’s middle power push.",
-   "link": "https://thediplomat.com/2026/12/australia-wakes-to-middle-power-potential/",
-   "published": "2026-12-31T13:40:00+00:00"
-  },
-  {
-   "outlet": "The Diplomat",
-   "headline": "Is the China-US Trade War About to Restart?",
-   "summary": "Washington’s chip restrictions might induce China to reinstitute its rare earth controls.",
-   "link": "https://thediplomat.com/2026/12/is-the-china-us-trade-war-about-to-restart/",
-   "published": "2026-12-31T13:51:00+00:00"
-  },
-  {
-   "outlet": "The Diplomat",
-   "headline": "The Middle Corridor to Further Strengthen Sino-Kazakh Relations",
-   "summary": "Following multiple negotiations and deals throughout 2026, 2027 is set to become a record year for the Trans-Caspian International Transport Route.",
-   "link": "https://thediplomat.com/2026/12/the-middle-corridor-to-further-strengthen-sino-kazakh-relations/",
-   "published": "2026-12-31T14:28:00+00:00"
-  },
-  {
-   "outlet": "The Diplomat",
-   "headline": "Trump’s China-Friendly Remarks May Be Less Than Meets the Eye",
-   "summary": "Trump has made some concerning statements on Taiwan lately, but actions speak louder than words.",
-   "link": "https://thediplomat.com/2026/12/trumps-china-friendly-remarks-may-be-less-than-meets-the-eye/",
-   "published": "2026-12-31T14:29:00+00:00"
-  },
-  {
-   "outlet": "The Diplomat",
-   "headline": "Why Pakistan Established the Defense Industrial Production and Regulatory Authority",
-   "summary": "The May 2025 conflict with India was the driving force behind Pakistan’s defense industry shake-up. But it's not the only motivation.",
-   "link": "https://thediplomat.com/2027/01/why-pakistan-established-the-defense-industrial-production-and-regulatory-authority/",
-   "published": "2026-12-31T15:04:00+00:00"
-  },
-  {
-   "outlet": "The Diplomat",
-   "headline": "What the US Strike on Cuba Means for Taiwan",
-   "summary": "Trump's Cuba misadventure should worry much of Asia.",
-   "link": "https://thediplomat.com/2027/01/what-the-us-strike-on-cuba-means-for-taiwan/",
-   "published": "2026-12-31T15:20:00+00:00"
-  },
-  {
-   "outlet": "The Diplomat",
-   "headline": "China’s Expanding Hollywood Censorship, From ‘Kundun’ to ‘Dune’",
-   "summary": "Beijing’s efforts to dictate what the world can see, hear, and know about the present Dalai Lama should serve as a warning.",
-   "link": "https://thediplomat.com/2027/01/chinas-expanding-hollywood-censorship-from-kundun-to-dune/",
-   "published": "2026-12-31T15:28:00+00:00"
-  },
-  {
-   "outlet": "The Diplomat",
-   "headline": "China-US Relations in 2026: Surprises and the Status Quo",
-   "summary": "The state of the China-U.S. relationship was among the highlights of the year, according to China's foreign minister.",
-   "link": "https://thediplomat.com/2027/01/china-us-relations-in-2026-surprises-and-the-status-quo/",
-   "published": "2026-12-31T16:18:00+00:00"
-  },
-  {
-   "outlet": "The Diplomat",
-   "headline": "Deadly Avalanche Swallows an Entire Village in Indian Kashmir",
-   "summary": "Gund Gul Sheikh village in Gurez Valley, which was hit by a moving wall of snow early this week, lies along the Line of Control between Indian- and Pakistani-administered Kashmir.",
-   "link": "https://thediplomat.com/2027/01/deadly-avalanche-swallows-an-entire-village-in-indian-kashmir/",
-   "published": "2026-12-31T17:38:00+00:00"
-  },
-  {
-   "outlet": "The Diplomat",
-   "headline": "Don’t Be Fooled by Political Gridlock – Taiwanese Will Fight for Taiwan",
-   "summary": "Resolve is strongest among Taiwanese who see their country as just that – a country.",
-   "link": "https://thediplomat.com/2027/01/dont-be-fooled-by-political-gridlock-taiwanese-will-fight-for-taiwan/",
-   "published": "2026-12-31T17:45:00+00:00"
-  },
-  {
-   "outlet": "The Diplomat",
-   "headline": "A Page in the History Book Kazakhstan Would Have Us Forget",
-   "summary": "Five years ago more than 230 were killed amid nationwide protests. The violence of that period has never been fully addressed, and government repression continues.",
-   "link": "https://thediplomat.com/2027/01/a-page-in-the-history-book-kazakhstan-would-have-us-forget/",
-   "published": "2027-01-01T18:32:00+00:00"
-  },
-  {
-   "outlet": "The Dispatch",
-   "headline": "What We Loved in 2026",
-   "summary": "A roundup of what the Dispatch staff consumed and liked this past year.",
-   "link": "https://thedispatch.com/article/what-we-loved-in-2026/",
-   "published": "2026-12-31T06:00:00+00:00"
-  },
-  {
-   "outlet": "The Dispatch",
-   "headline": "What Mattered in Culture in 2026",
-   "summary": "We went back to the movies, celebrated a big birthday, and marked the passing of cultural icons.",
-   "link": "https://thedispatch.com/article/culture-2026-year-in-review/",
-   "published": "2026-12-31T06:03:00+00:00"
-  },
-  {
-   "outlet": "The Dispatch",
-   "headline": "Live from Austin: Constitutions, Influential SCOTUS Decisions, and Structural Reform",
-   "summary": "Don’t mess with Texas.",
-   "link": "https://thedispatch.com/podcast/advisoryopinions/live-from-austin-constitutions-influential-scotus-decisions-and-structural-reform/",
-   "published": "2026-12-31T08:00:00+00:00"
+   "outlet": "The Guardian",
+   "headline": "NSW woman accused of siphoning $1.1m from elderly friend’s bank accounts",
+   "summary": "Karen Maree Richardson, 56, who was allegedly entrusted to pay old friend’s bills, charged with 18 counts of fraud and denied bail Get our breaking news email , free app or daily n",
+   "link": "https://www.theguardian.com/australia-news/2027/jan/01/nsw-woman-accused-of-siphoning-11m-from-elderly-friends-bank-accounts",
+   "published": "2027-01-01T04:55:18+00:00"
   },
   {
    "outlet": "The Guardian",
-   "headline": "‘51 years’ of US-Iran tension: why Trump’s timeline has shifted",
-   "summary": "President believes hostility stretches back before Islamic revolution – and oil appears to have much to do with it At face value, it’s just a number. But the discrepancy between 47",
-   "link": "https://www.theguardian.com/world/2026/dec/31/trump-iran-us-president-timeline",
-   "published": "2026-12-31T05:00:40+00:00"
+   "headline": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
+   "summary": "Latoya Fulupualasi Tonuia, 16, and Hajj Walid Akoumi, 66, died after jetski collision at Altona Beach in Victoria Get our breaking news email , free app or daily news podcast The m",
+   "link": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb",
+   "published": "2027-01-01T05:27:42+00:00"
   },
   {
    "outlet": "The Guardian",
-   "headline": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
-   "summary": "Ruling junta’s ‘unlawful’ order could leave Mahamid nomads stateless, say rights groups Tens of thousands of Arab nomads have fled Niger ahead of a 31 December deadline for them to",
-   "link": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
-   "published": "2026-12-31T05:00:42+00:00"
+   "headline": "EVs cause electricity use in Great Britain to climb for third year in a row",
+   "summary": "Growing appetite for AI and air conditioning also behind rising power consumption, says Carbon Brief Decades of falling electricity use have come to an end in Great Britain after t",
+   "link": "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning",
+   "published": "2027-01-01T06:00:13+00:00"
   },
   {
    "outlet": "The Guardian",
-   "headline": "Chinese engines are powering new wave of Russian drones, experts say",
-   "summary": "Many of latest jet-powered drones wreaking havoc in Ukraine appear to include Chinese dual-use technologies A new generation of jet-powered drones wreaking havoc on Ukraine are pow",
-   "link": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
-   "published": "2026-12-31T05:00:43+00:00"
+   "headline": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
+   "summary": "Hackers accessed 4,300 Australian and New Zealand customers’ details, as sleepwear brand Peter Alexander also notifies customers of website breach Get our breaking news email , fre",
+   "link": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
+   "published": "2027-01-01T06:58:16+00:00"
   },
   {
    "outlet": "The Guardian",
-   "headline": "Greek cabinet ministers barred from testifying in Predator spyware trial",
-   "summary": "Government says ban is necessary to safeguard national security as appeal by surveillance firm founder is heard Greece’s government has banned cabinet ministers from testifying at ",
-   "link": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance",
-   "published": "2026-12-31T06:00:43+00:00"
+   "headline": "Could we fix the climate crisis by 2050? This is what it would take",
+   "summary": "Humanity could turn things around and temperatures could start falling by 2050. But what would that involve, and how could we get there? Ajit Niranjan spoke to experts to find out ",
+   "link": "https://www.theguardian.com/environment/2027/jan/01/could-we-fix-the-climate-crisis-by-2050-what-it-would-take",
+   "published": "2027-01-01T07:00:13+00:00"
   },
   {
    "outlet": "The Guardian",
-   "headline": "After 30 years, is the ANC’s domination of South African politics fading?",
-   "summary": "Failure to improve people’s lives and persistent corruption allegations cost the party dearly in recent elections As the dust settled on November’s local elections, South Africans ",
-   "link": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
-   "published": "2026-12-31T06:00:44+00:00"
+   "headline": "Week in wildlife: Rare white humpback whale, courting flamingos and a hungry fox",
+   "summary": "This week’s best wildlife photographs from around the world Continue reading...",
+   "link": "https://www.theguardian.com/environment/gallery/2027/jan/01/week-in-wildlife-rare-white-humpback-whale-courting-flamingos-and-a-hungry-fox",
+   "published": "2027-01-01T08:00:14+00:00"
   },
   {
    "outlet": "The Guardian",
-   "headline": "Rock dust could remove millions of tonnes of CO2 from UK every year",
-   "summary": "Several field trials are under way to explore potential of enhanced rock weathering for carbon storage Enhanced rock weathering is a CO 2 storage technique that has been talked abo",
-   "link": "https://www.theguardian.com/news/2026/dec/31/enhanced-rock-weathering-co2-carbon-capture",
-   "published": "2026-12-31T06:00:44+00:00"
+   "headline": "Heavy snow hampers rescue efforts after deadly Kashmir avalanche",
+   "summary": "Dozens missing after Himalayan avalanche kills at least 30. Plus, a powerful storm batters California At least 30 people have died and dozens more remain missing after an avalanche",
+   "link": "https://www.theguardian.com/world/2027/jan/01/heavy-snow-hampers-rescue-efforts-after-deadly-kashmir-avalanche",
+   "published": "2027-01-01T09:47:06+00:00"
   },
   {
    "outlet": "The Guardian",
-   "headline": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
-   "summary": "Crash occurred as coach bound for Georgia to celebrate New Year lost control on icy road and fell about 50 metres, governor says A coach carrying tourists from eastern Turkey to Ge",
-   "link": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed",
-   "published": "2026-12-31T06:57:46+00:00"
+   "headline": "The linguistic finesse of a sentence that changed Irish and UK history for ever",
+   "summary": "New book highlights intense diplomacy and personalities behind declaration that drew line under Troubles The sentence had 52 words, with numerous sub-clauses, and is now largely fo",
+   "link": "https://www.theguardian.com/uk-news/2027/jan/01/linguistic-finesse-sentence-that-changed-irish-uk-history-for-ever",
+   "published": "2027-01-01T10:00:15+00:00"
   },
   {
    "outlet": "The Guardian",
-   "headline": "Wildcats breed in English countryside for first time in more than a century",
-   "summary": "Kittens spotted in woods in Forest of Selwood in Somerset after landowners released 36 native animals into the wild Wildcats have bred freely in the English countryside for the fir",
-   "link": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century",
-   "published": "2026-12-31T07:00:45+00:00"
+   "headline": "Nature boys and girls – here’s your chance to get published in the Guardian",
+   "summary": "Our wildlife series Young Country Diary is looking for articles about nature in winter – and the age range now includes 15- and 16-years-olds Once again, the Young Country Diary se",
+   "link": "https://www.theguardian.com/environment/2021/aug/27/nature-lovers-guardian-young-country-diary-writers",
+   "published": "2027-01-01T10:00:45+00:00"
   },
   {
    "outlet": "The Guardian",
-   "headline": "Blocked GPS, arrests and cancelled dives: how the Russia-Ukraine war is interfering with scientific work at sea",
-   "summary": "Incidences of jamming and spoofing are increasingly impeding research in the Baltic, including into chemical munitions dumped during the second world war The Oceania is swaying gen",
-   "link": "https://www.theguardian.com/environment/2026/dec/31/russia-scientists-baltic-sea-chemical-munitions-gps-interference",
-   "published": "2026-12-31T10:00:48+00:00"
+   "headline": "Manhunt under way in WA after woman dies and another hospitalised following alleged attack",
+   "summary": "Western Australian police are searching for Tristan Lemuel Archer, 37, in the Wagin and Dumbleyung area south of Perth Get our breaking news email , free app or daily news podcast ",
+   "link": "https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb",
+   "published": "2027-01-01T10:56:01+00:00"
   },
   {
    "outlet": "The Guardian",
-   "headline": "Trump signs bill banning Chinese car sales in US until at least 2042",
-   "summary": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step fra",
-   "link": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
-   "published": "2026-12-31T10:27:05+00:00"
+   "headline": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
+   "summary": "Former president gives first message since US strikes, as Donald Trump predicts Castros will leave island Raúl Castro has expressed confidence that Cubans can “overcome all obstacl",
+   "link": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
+   "published": "2027-01-01T13:24:26+00:00"
   },
   {
    "outlet": "The Guardian",
-   "headline": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
-   "summary": "Cuban American congressman Mario Díaz-Balart says country has no Delcy Rodríguez equivalent but predicts government will fall before Trump leaves office A senior Republican congres",
-   "link": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
-   "published": "2026-12-31T11:00:49+00:00"
+   "headline": "Russia violated new year ceasefire killing six people, says Ukraine",
+   "summary": "Army reports local attacks across frontline as Zelenskyy praises Ukrainian resolve despite ‘betrayal’ by ‘some people’ Russia has violated a new year ceasefire and killed six peopl",
+   "link": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+   "published": "2027-01-01T13:26:36+00:00"
   },
   {
    "outlet": "The Guardian",
-   "headline": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
-   "summary": "Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in February Iran has said it is “locked and loaded” and ready to wage war if Do",
-   "link": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
-   "published": "2026-12-31T11:43:09+00:00"
+   "headline": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
+   "summary": "Survivors, relatives and emergency workers attend ceremony marking a year since blaze that killed 41 people Switzerland’s president has told survivors and bereaved families they ha",
+   "link": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
+   "published": "2027-01-01T13:49:01+00:00"
   },
   {
    "outlet": "The Guardian",
-   "headline": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
-   "summary": "Cabinet papers reveal Howard government lobbied the UN for Australia to lead military and policing operations during political crisis, despite opposition from Timor-Leste leaders C",
-   "link": "https://www.theguardian.com/australia-news/2027/jan/01/john-howard-australia-timor-leste-security-mission",
-   "published": "2026-12-31T13:05:51+00:00"
+   "headline": "London offers ‘message of togetherness’ as world welcomes in new year",
+   "summary": "Sadiq Khan offers apparent riposte to city’s critics in display that included ‘critical warning’ from David Attenborough London’s annual new year fireworks display were intended to",
+   "link": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
+   "published": "2027-01-01T14:59:01+00:00"
   },
   {
    "outlet": "The Guardian",
-   "headline": "Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash",
-   "summary": "Former Liberal minister says he is not a conspiracy theorist, but promotes false claim no wreckage was found and says suggestion it was an inside job is an ‘interesting question’ C",
-   "link": "https://www.theguardian.com/us-news/2027/jan/01/nick-minchin-911-attacks-pentagon-crash-comments-ntwnfb",
-   "published": "2026-12-31T13:05:51+00:00"
+   "headline": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+   "summary": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have",
+   "link": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+   "published": "2027-01-01T15:49:49+00:00"
   },
   {
    "outlet": "The Guardian",
-   "headline": "Australian military was authorised to shoot down hijacked planes at 2006 Commonwealth Games, cabinet papers reveal",
-   "summary": "Despite assessing likelihood of an airborne terrorist attack on Melbourne as low, government warned its consequences could be catastrophic Cabinet papers: Nick Minchin casts doubt ",
-   "link": "https://www.theguardian.com/australia-news/2027/jan/01/australian-military-were-authorised-to-shoot-down-hijacked-planes-at-2006-commonwealth-games-cabinet-papers-reveal",
-   "published": "2026-12-31T13:05:52+00:00"
+   "headline": "Israeli strikes in Gaza kill at least 20 Palestinians",
+   "summary": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 20 Palestinians, officials ",
+   "link": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+   "published": "2027-01-01T15:56:35+00:00"
   },
   {
    "outlet": "The Guardian",
-   "headline": "Palestinian-American goes on hunger strike in Israeli detention",
-   "summary": "Hatem Mohtaseb being held without charge in West Bank prison after visiting family in East Jerusalem A Palestinian-American citizen held without charge by Israeli authorities after",
-   "link": "https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention",
-   "published": "2026-12-31T13:24:24+00:00"
+   "headline": "GWR train drivers offered 18% pay rise and end to Sunday premium",
+   "summary": "DfT says cost of agreement would be mitigated by service no longer having to pay more for Sunday working The government has proposed an 18% pay increase for Great Western Railway (",
+   "link": "https://www.theguardian.com/uk-news/2027/jan/01/aslef-members-vote-pay-rise-gwr-train-drivers-sunday-working",
+   "published": "2027-01-01T16:46:48+00:00"
   },
   {
    "outlet": "The Guardian",
-   "headline": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
-   "summary": "Prime minister Péter Magyar returns from holiday after attack by suspect believed to have made racist threats A 56-year-old man suspected of posting racist threats online has been ",
-   "link": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
-   "published": "2026-12-31T13:41:41+00:00"
+   "headline": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
+   "summary": "Groom reportedly wore blue tuxedo and union flag shoes and guests were not told in advance that it was a wedding Nigel Farage has married his longtime partner, Laure Ferrari, on Ne",
+   "link": "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
+   "published": "2027-01-01T16:54:55+00:00"
   },
   {
    "outlet": "The Guardian",
-   "headline": "China accused of crackdown on unofficial Christian groups in 2026",
-   "summary": "Guardian review of data from church and rights groups reveals raids and arrests across the country China has been accused by rights organisations and churches of steadily pursuing ",
-   "link": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests",
-   "published": "2026-12-31T14:18:30+00:00"
+   "headline": "Police Christmas cards prompt suspects to hand themselves in",
+   "summary": "Bedfordshire police sent cards to 50 people on wanted list urging them to surrender or be arrested A select few opened their Christmas cards to discover they were on a special list",
+   "link": "https://www.theguardian.com/uk-news/2027/jan/01/bedfordshire-police-christmas-cards-prompt-wanted-suspects-to-hand-themselves-in",
+   "published": "2027-01-01T17:02:25+00:00"
   },
   {
    "outlet": "The Guardian",
-   "headline": "Conservationists optimistic Florida flamingos can flourish after long absence",
-   "summary": "Wildlife groups hopeful that return of birds almost hunted to extinction will be followed by evidence of breeding Wildlife groups in Florida are increasingly hopeful that the retur",
-   "link": "https://www.theguardian.com/us-news/2026/dec/31/flamingos-florida-breeding",
-   "published": "2026-12-31T14:43:00+00:00"
+   "headline": "How £72m from crypto billionaires is transforming Reform UK’s gameplan",
+   "summary": "Hiring spree focused on professionalising infrastructure and creating media operation as it bids to make comeback Reform rapidly increases online advertising and goes on hiring spr",
+   "link": "https://www.theguardian.com/politics/2027/jan/01/how-72m-from-crypto-billionaires-is-transforming-reforms-gameplan",
+   "published": "2027-01-01T17:05:16+00:00"
   },
   {
    "outlet": "The Guardian",
-   "headline": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
-   "summary": "More than 50 Maharashtra farmers beg minister for help over failed soya, cotton and black gram More than 50 farmers in India have threatened to kill themselves as El Niño devastate",
-   "link": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops",
-   "published": "2026-12-31T14:49:08+00:00"
+   "headline": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
+   "summary": "Party has ‘bulked up beyond belief’ according to one insider as Farage tries to reverse decline in polling figures How £72m from crypto billionaires is transforming Reform’s gamepl",
+   "link": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
+   "published": "2027-01-01T17:06:05+00:00"
   },
   {
    "outlet": "The Guardian",
-   "headline": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
-   "summary": "The government has offered innovative tax breaks as home installation of renewables technology has grown rapidly As wars in Ukraine and Iran continue to drive up energy prices Spai",
-   "link": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
-   "published": "2026-12-31T15:38:06+00:00"
+   "headline": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+   "summary": "At least 72 people killed by avalanches including one that ​buried Gund Gul Sheikh village, with at least 10 missing Deep snow and freezing temperatures are hampering rescue effort",
+   "link": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+   "published": "2027-01-01T18:28:40+00:00"
   },
   {
    "outlet": "The Guardian",
-   "headline": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-   "summary": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after re",
-   "link": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-   "published": "2026-12-31T17:05:15+00:00"
+   "headline": "California supreme court blocks Newsom’s mass commutations for death row inmates",
+   "summary": "Governor responds by resubmitting request to commute death sentences of all 548 people on state’s death row California ’s supreme court has blocked the outgoing governor, Gavin New",
+   "link": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row",
+   "published": "2027-01-01T21:32:45+00:00"
   },
   {
    "outlet": "The Guardian",
-   "headline": "Cuba releases dissident arrested shortly after US attack on Havana base",
-   "summary": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists Authorities in Cuba have released a prominent political activist whose a",
-   "link": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
-   "published": "2026-12-31T18:24:38+00:00"
+   "headline": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
+   "summary": "Dassey, 37, who was featured in Netflix true crime series, will now leave prison in 2036 Governor Tony Evers of Wisconsin on Friday commuted the life sentence of a man who was conv",
+   "link": "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin",
+   "published": "2027-01-01T21:54:17+00:00"
   },
   {
    "outlet": "The Guardian",
-   "headline": "Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework",
-   "summary": "Crowds welcome the start of 2027 despite grim weather, while 500,000 packed into Melbourne and pyrotechnics also entertained crowds in other capitals Get our breaking news email , ",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
-   "published": "2026-12-31T19:04:51+00:00"
+   "headline": "Man in custody after woman dies and another hospitalised following alleged attack in WA",
+   "summary": "Public helps track down Tristan Lemuel Archer, 37, after Friday morning incident Get our breaking news email , free app or daily news podcast A major manhunt is over after the publ",
+   "link": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
+   "published": "2027-01-01T21:59:00+00:00"
   },
   {
    "outlet": "The Guardian",
-   "headline": "Trump says US working to get stranded Americans out of Cuba",
-   "summary": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get America",
-   "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
-   "published": "2026-12-31T20:27:00+00:00"
+   "headline": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
+   "summary": "Britain withdraws staff from Tehran and Israeli military on high alert amid flurry of diplomatic activity Donald Trump reportedly met with top national security advisers on Friday ",
+   "link": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+   "published": "2027-01-01T22:48:52+00:00"
   },
   {
    "outlet": "The Guardian",
-   "headline": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-   "summary": "With conflict nearing fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of ",
-   "link": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
-   "published": "2026-12-31T22:45:18+00:00"
+   "headline": "JetBlue plane slides partially off Florida runway after nose gear failure",
+   "summary": "Passengers used slides to get off plane at Fort Lauderdale-Hollywood international airport A JetBlue plane slid partially off a Florida airport runway on Friday after landing with ",
+   "link": "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure",
+   "published": "2027-01-02T00:17:54+00:00"
   },
   {
    "outlet": "The Guardian",
-   "headline": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
-   "summary": "Republican ally to replace Mike Waltz, who is leaving UN envoy role to become White House press secretary Donald Trump has announced that Lee Zeldin, the administrator of the Envir",
-   "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
-   "published": "2026-12-31T22:48:10+00:00"
+   "headline": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
+   "summary": "Former Trump ally Marjorie Taylor Greene joins criticism: ‘Americans voted to end war’ Middle East crisis – latest updates Reaction to a new round of US-Israel joint strikes on Ira",
+   "link": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
+   "published": "2027-01-02T00:30:16+00:00"
   },
   {
    "outlet": "The Guardian",
-   "headline": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-   "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles a",
-   "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-   "published": "2026-12-31T23:20:27+00:00"
+   "headline": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+   "summary": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad Middle East crisis live The United States and Israel launched a new roun",
+   "link": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+   "published": "2027-01-02T00:48:25+00:00"
   },
   {
    "outlet": "The Guardian",
-   "headline": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
-   "summary": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’ Donald Trump has directed his administration to identify pe",
-   "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
-   "published": "2027-01-01T01:02:27+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "‘Completely and totally inappropriate’: Taipans NBL coach facing ban after foul-mouthed rant at official",
-   "summary": "Adam Forde swore repeatedly at referee Ruben Woolcock Taipans go down 104-83 to New Zealand Breakers Cairns head coach Adam Forde has been stood down by the club and is facing a le",
-   "link": "https://www.theguardian.com/sport/2027/jan/01/completely-and-totally-inappropriate-taipans-nbl-coach-facing-ban-after-foul-mouthed-rant-at-official",
-   "published": "2027-01-01T02:11:14+00:00"
-  },
-  {
-   "outlet": "The Guardian",
-   "headline": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
-   "summary": "Hawthorn star, 31, died this week after speedboat capsized on the Murray River Warning: This article contains references to an Indigenous Australian who has died Victoria police’s ",
-   "link": "https://www.theguardian.com/sport/2027/jan/01/jarman-impey-speedboat-death-examined-victoria-police-marine-investigation-unit-ntwnfb",
-   "published": "2027-01-01T02:26:31+00:00"
+   "headline": "Middle East crisis live: Trump says US conducted major strikes on Iran",
+   "summary": "President claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat Sign up for the",
+   "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+   "published": "2027-01-02T01:40:08+00:00"
   },
   {
    "outlet": "The Intercept",
-   "headline": "Trump’s Red Scare Suffers Another Defeat. Let’s Make 2027 the Year of Many More.",
-   "summary": "The overturned Spokane 3 convictions are a glimmer of hope. We must free all Trump-era political prisoners, including the Prairieland defendants. The post Trump’s Red Scare Suffers",
-   "link": "https://theintercept.com/2026/12/31/spokane-prairieland-trump-antifa-ice-protest/",
-   "published": "2026-12-31T10:00:00+00:00"
+   "headline": "A Treaty to Ban Nuclear Weapons Takes on the Threat of Artificial Intelligence",
+   "summary": "A majority of countries in the world have signed onto a nuclear weapons ban as the U.S. commits to record spending on its arsenal. The post A Treaty to Ban Nuclear Weapons Takes on",
+   "link": "https://theintercept.com/2027/01/01/nuclear-weapons-ban-treaty-ican/",
+   "published": "2027-01-01T10:00:00+00:00"
   },
   {
    "outlet": "The Intercept",
-   "headline": "Top Atlanta Police Official Resigns Under Cloud of Corruption Probe",
-   "summary": "Marshall Freeman, who didn’t disclose his interest in a surveillance tech firm, quietly left his job as Atlanta’s top civilian police official. The post Top Atlanta Police Official",
-   "link": "https://theintercept.com/2026/12/31/top-atlanta-police-official-resigns-under-cloud-of-corruption-probe/",
-   "published": "2026-12-31T10:00:00+00:00"
+   "headline": "Ranking All the Democrats Definitely, Probably, Maybe Not Running for President",
+   "summary": "No one wants to admit their 2028 presidential aspirations too early. But they’re running. The post Ranking All the Democrats Definitely, Probably, Maybe Not Running for President a",
+   "link": "https://theintercept.com/2027/01/01/ranking-democrats-running-president-2028/",
+   "published": "2027-01-01T11:00:00+00:00"
   },
   {
    "outlet": "The Intercept",
-   "headline": "How a Journalist Covering the Black Panthers Fought for Press Freedom",
-   "summary": "The story of Earl Caldwell taking on the Nixon DOJ and FBI to protect the identity of his sources and his journalistic integrity. The post How a Journalist Covering the Black Panth",
-   "link": "https://theintercept.com/2026/12/31/earl-caldwell-press-freedom/",
-   "published": "2026-12-31T11:00:00+00:00"
+   "headline": "Trump Aims McCarthy-Era Law at America’s Political Left",
+   "summary": "Reviving the Communist Control Act is Trump's latest brazen effort to intimidate his political enemies, including the DSA. The post Trump Aims McCarthy-Era Law at America’s Politic",
+   "link": "https://theintercept.com/2027/01/01/trump-communist-control-act-left-dsa-nspm7/",
+   "published": "2027-01-01T17:18:42+00:00"
   },
   {
    "outlet": "The Intercept",
-   "headline": "Trump Lost in Iran. He’s Trying to Hide It by Starting a New War in Cuba.",
-   "summary": "America’s strikes on Cuba show this administration’s desperation to score a win for empire. The post Trump Lost in Iran. He’s Trying to Hide It by Starting a New War in Cuba. appea",
-   "link": "https://theintercept.com/2026/12/31/trump-cuba-attack-popularity-lame-duck/",
-   "published": "2026-12-31T16:53:55+00:00"
-  },
-  {
-   "outlet": "The Intercept",
-   "headline": "A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won’t Say Why.",
-   "summary": "Authorities say a “confrontation” led an officer to shoot and kill 26-year-old Katie Timmerman. But their story doesn't add up. The post A Cop Killed an Unarmed Woman in a Parking ",
-   "link": "https://theintercept.com/2026/12/31/katie-timmerman-shooting-burns-oregon-police/",
-   "published": "2026-12-31T17:02:08+00:00"
+   "headline": "U.S. and Israel Reignite Iran War With Air Attacks and “Decapitation Strikes”",
+   "summary": "One official told The Intercept the Trump administration targeted Iran’s supreme leader, Mojtaba Khamenei, as it did his father. The post U.S. and Israel Reignite Iran War With Air",
+   "link": "https://theintercept.com/2027/01/01/us-israel-reignite-iran-war/",
+   "published": "2027-01-02T00:43:35+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Khamenei's longtime adviser at center of secret Iranian probe into possible espionage - report",
-   "summary": "Ten months after Khamenei's assassination, Iran is secretly investigating whether longtime adviser Ali Shamkhani was working for foreign intelligence.",
-   "link": "https://www.jpost.com/middle-east/iran-news/article-919906",
-   "published": "2026-12-31T07:36:13+00:00"
+   "headline": "Barnea: More hostages could have returned alive, Netanyahu ordered Qatar funds to continue",
+   "summary": "In part two of his interview with Channel 12’s Uvda on Thursday, Barnea discussed hostage negotiations, Netanyahu's Qatar policy, and Trump's decision to halt his plan for regime c",
+   "link": "https://www.jpost.com/israel-news/article-920025",
+   "published": "2027-01-01T09:32:29+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Security cabinet wraps three-hour Iran meeting after Trump consultation in Florida",
-   "summary": "Jerusalem and Washington are both weighing a renewed campaign against Iran, with efforts to restart negotiations with Tehran so far going nowhere.",
-   "link": "https://www.jpost.com/israel-news/defense-news/article-919912",
-   "published": "2026-12-31T08:18:10+00:00"
+   "headline": "Rabbi Baruch Abuhatzeira, youngest son of 'Baba Sali,' dies at 85",
+   "summary": "Abuhatzeira helped organize the annual commemoration of his father's death in Netivot, which has drawn tens of thousands of worshippers over the years.",
+   "link": "https://www.jpost.com/judaism/article-920048",
+   "published": "2027-01-01T14:00:55+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Are the US and Israel imminently returning to all out war with Iran? - analysis",
-   "summary": "Iran has intensified its targeting of US and allied shipping in the Straits of Hormuz, something which has also set off US and Israeli officials about the possibility of Iran resta",
-   "link": "https://www.jpost.com/middle-east/article-919969",
-   "published": "2026-12-31T14:47:14+00:00"
+   "headline": "Term limits sought by Oded Forer may prevent Netanyahu from becoming prime minister again",
+   "summary": "Under the coalition agreement, Eisenkot's government committed to advancing legislation limiting a prime minister's tenure to two terms.",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-920049",
+   "published": "2027-01-01T14:50:48+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Judge orders Mamdani to submit withheld records on Israel, antisemitism policies for court review",
-   "summary": "The ruling stems from two lawsuits over Mamdani’s first-day repeal of executive orders adopting the IHRA definition of antisemitism and barring city agencies from participating in ",
-   "link": "https://www.jpost.com/diaspora/article-919970",
-   "published": "2026-12-31T15:14:02+00:00"
+   "headline": "Police refute claims of assault by MK Shapira against bereaved family member during Ramle visit",
+   "summary": "According to information provided to Shapira, a confrontation broke out between bereaved brother Yaakov Matzlawi, municipal employees, and police officers after he refused to leave",
+   "link": "https://www.jpost.com/israel-news/crime-in-israel/article-920051",
+   "published": "2027-01-01T15:13:13+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Texas red heifer becomes pregnant in Israel, renewing hopes for biblical ritual",
-   "summary": "Four years after five red heifers were flown from Texas to Israel, organizers at ancient Shiloh are hoping for the birth of an entirely red female calf.",
-   "link": "https://www.jpost.com/judaism/article-919974",
-   "published": "2026-12-31T15:33:27+00:00"
+   "headline": "Israel welcomes first new immigrants of 2027 from Germany, Argentina",
+   "summary": "David Daniel Ochchovski from Germany and Melanie Litvak from Argentina arrived in Israel early Friday morning, joining the state’s 21,127 new immigrants in 2026.",
+   "link": "https://www.jpost.com/aliyah/article-920050",
+   "published": "2027-01-01T15:20:32+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Right-wing protesters rally across Israel against Eisenkot government for third consecutive week",
-   "summary": "Police officers disperse protesters harassing KAN journalists • Truck driver arrested after attempting to plow through protesters in Arad, no wounded civilians",
-   "link": "https://www.jpost.com/israel-news/article-920002",
-   "published": "2026-12-31T18:39:33+00:00"
+   "headline": "Israeli women leaders meet US Jewish counterparts on New York mission",
+   "summary": "The WZO initiative aims to explore how women can drive social change and advance gender equality through Zionist and Jewish values.",
+   "link": "https://www.jpost.com/diaspora/article-920052",
+   "published": "2027-01-01T17:02:44+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "‘The final war’: Israeli mystic warns Iran is waiting for US to back away from Israel",
-   "summary": "Rabbi Nir Ben Artzi urged Israel’s political rivals to form a unity government as President Donald Trump weighed renewed military action against Tehran.",
-   "link": "https://www.jpost.com/israel-news/article-920006",
-   "published": "2026-12-31T19:09:41+00:00"
+   "headline": "Israel cannot strike Iran alone if US opts out, senior defense officials tell 'Post'",
+   "summary": "Israeli defense officials say Jerusalem is awaiting Trump’s decision, while preparing for possible responses by Iran and its regional allies.",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-920061",
+   "published": "2027-01-01T18:36:04+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Trump confirms Israeli intelligence briefing on Cuban drone threat to Mar-a-Lago",
-   "summary": "The president acknowledged receiving the intelligence in an interview with NBC News, while declining to reveal whether he had decided to resume military operations against Iran.",
-   "link": "https://www.jpost.com/international/article-920010",
-   "published": "2026-12-31T19:51:33+00:00"
+   "headline": "'Tension in the room': IAF officers discuss mission to assassinate Hezbollah chief of staff",
+   "summary": "Maj. \"A,\" the mission's lead pilot, described the challenges he and his team faced during the strike, emphasizing the preparation involved.",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-920057",
+   "published": "2027-01-01T19:37:32+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Palestinian American held by Israel begins hunger strike ahead of military court hearing, wife says",
-   "summary": "Jenna Hassan says her husband was detained Sunday on his way home to California, where the couple's second child is due in a few months.",
-   "link": "https://www.jpost.com/middle-east/article-920011",
-   "published": "2026-12-31T20:22:41+00:00"
+   "headline": "Ahmad Tibi is telling us the truth - are we listening? - opinion",
+   "summary": "What happens when we become so accustomed to politicians not telling the truth that we no longer know how to respond when one actually does?",
+   "link": "https://www.jpost.com/opinion/article-919948",
+   "published": "2027-01-01T19:52:48+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "US seizes nearly $475m. in Iranian crypto, pays it out to victims of Iran-backed terrorism",
-   "summary": "The funds, linked to the Central Bank of Iran, are going to more than 1,300 American service members, contractors, and Gold Star families hurt in Iranian-sponsored attacks in Iraq ",
-   "link": "https://www.jpost.com/international/article-920016",
-   "published": "2026-12-31T22:43:25+00:00"
+   "headline": "Explosions rock Iran as US, Israel launch joint strikes, target Mojtaba Khamenei",
+   "summary": "Israeli sources say Supreme Leader Mojtaba Khamenei was targeted in strikes on Mashhad • Explosions rock Tehran, as well as Ahvaz in the southwest, Karaj and Qom in the north, and ",
+   "link": "https://www.jpost.com/middle-east/iran-news/article-920067",
+   "published": "2027-01-01T22:28:39+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Chicago mayor blames budget defeat on backlash over Israel, ADL says he echoed 'antisemitic tropes'",
-   "summary": "Johnson said his opponents believed they \"raised millions of dollars because I took a position to protect the humanity of Palestinian people.\"",
-   "link": "https://www.jpost.com/american-politics/article-920018",
-   "published": "2026-12-31T22:54:29+00:00"
+   "headline": "Israel closes airspace, suspends flights as sirens sound nationwide amid Iran strikes",
+   "summary": "All passenger flights suspended following US-Israeli strikes on Iran as Home Front Command issues nationwide preparedness alert.",
+   "link": "https://www.jpost.com/israel-news/article-920068",
+   "published": "2027-01-01T23:19:02+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "'No American strikes in Iran tonight,' CENTCOM officials tell 'Post' amid reports of explosions",
-   "summary": "The denial came after Iranian media reported explosions at several locations in the country and a strike on the air force base in Bandar Abbas.",
-   "link": "https://www.jpost.com/middle-east/iran-news/article-920017",
-   "published": "2026-12-31T23:36:00+00:00"
+   "headline": "US-Israeli strikes on Iran planned during Trump-Eisenkot Mar-a-Lago meeting, sources say",
+   "summary": "The campaign is focused on Iran’s nuclear and unconventional weapons capabilities, amid Israeli assessments that the regime has accelerated development in both areas in recent mont",
+   "link": "https://www.jpost.com/middle-east/iran-news/article-920069",
+   "published": "2027-01-01T23:39:41+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Mansour Abbas: Hamas 'absolutely' a terrorist group, Israel a Jewish, democratic state - report",
-   "summary": "Abbas defended Arab MKs' decision not to sing Hatikva at the Knesset's swearing-in, saying, \"We must respect Hatikva, but it is a special song because it represents the Jewish peop",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-920019",
-   "published": "2027-01-01T00:36:15+00:00"
+   "headline": "IDF targets Iran’s chemical weapons program, weighs strikes on energy sites",
+   "summary": "Military chiefs spoke several times a week as Israel and the US prepared for the operation.",
+   "link": "https://www.jpost.com/middle-east/iran-news/article-920070",
+   "published": "2027-01-01T23:49:47+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "One person murdered every 33 hours in Israel in 2026 as annual toll falls to 268, police data shows",
-   "summary": "Public Security Minister Yair Golan announced Thursday that a crime cabinet headed by Gadi Eisenkot is to be approved Sunday, drawing a furious response from Itamar Ben-Gvir.",
-   "link": "https://www.jpost.com/israel-news/crime-in-israel/article-920009",
-   "published": "2027-01-01T00:46:04+00:00"
+   "headline": "Trump: US striking Iran over nuclear ambitions, assassination plots, 'increasingly brazen conduct'",
+   "summary": "Trump stressed that Iran \"can NEVER have a Nuclear Weapon,\" noting that he had given diplomacy with Tehran a chance \"MANY TIMES over.\"",
+   "link": "https://www.jpost.com/middle-east/iran-news/article-920071",
+   "published": "2027-01-01T23:52:03+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "US senator calls to suspend Israel's Visa Waiver Program participation over detention of Americans",
-   "summary": "Senator Chris Van Hollen's demand follows the arrests of two American citizens reportedly being held without charge or trial by Israeli authorities.",
-   "link": "https://www.jpost.com/international/article-920020",
-   "published": "2027-01-01T00:56:51+00:00"
+   "headline": "Joint US-Israeli strikes on Iran's Mashhad target Supreme Leader Mojtaba Khamenei, source says",
+   "summary": "The result of the strikes is unknown, with Iranian state media reporting multiple explosions heard in Mashhad and other locations in Iran.",
+   "link": "https://www.jpost.com/middle-east/iran-news/article-920072",
+   "published": "2027-01-01T23:54:11+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Israel's population reaches 10.37 million in 2026 as growth accelerates despite ongoing emigration",
-   "summary": "Israel's annual population growth rate rose from 1.4% to 1.7%, although demographers remain concerned about the economic consequences of continued emigration.",
-   "link": "https://www.jpost.com/israel-news/article-920021",
-   "published": "2027-01-01T01:19:16+00:00"
+   "headline": "‘Imperialist madness’: Israeli far-Left party condemns Trump’s Iran offensive",
+   "summary": "The Arab-Jewish movement belongs to a parliamentary bloc whose abstention helped Israeli Prime Minister Gadi Eisenkot take office three weeks ago.",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-920073",
+   "published": "2027-01-02T00:05:06+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Maccabi Tel Aviv strengthens grip on top spot as Yehezkel nets hat trick against Beersheba",
-   "summary": "Sagiv Yehezkel scored a hat trick in Maccabi Tel Aviv's 3-1 victory over Hapoel Beersheba, while Maccabi Haifa and Beitar Jerusalem recorded convincing wins.",
-   "link": "https://www.jpost.com/sports/article-920022",
-   "published": "2027-01-01T01:28:21+00:00"
+   "headline": "US B-1 bombers flew more than 15 hours in secret to join Iran strikes, official says",
+   "summary": "A senior US official expects the strikes to last days. Prime Minister Gadi Eisenkot warned that the campaign could become a “prolonged effort.”",
+   "link": "https://www.jpost.com/middle-east/iran-news/article-920074",
+   "published": "2027-01-02T00:30:57+00:00"
   },
   {
    "outlet": "The Jerusalem Post",
-   "headline": "Experimental weight-loss drug bought on Telegram sends two Israeli women to the hospital",
-   "summary": "One developed pancreatitis, the other a sharp drop in blood sugar. The Health Ministry said on Tuesday that retatrutide, still in clinical trials, is not approved anywhere in the w",
-   "link": "https://www.jpost.com/health-and-wellness/article-920003",
-   "published": "2027-01-01T01:30:40+00:00"
+   "headline": "Iran says ‘crushing response’ underway as local media report 21 explosions in Tehran",
+   "summary": "Sources told Tasnim that US and Israeli strikes also targeted Kataib Hezbollah headquarters in Iraq. Iran placed hospitals nationwide on high alert, Mehr reported.",
+   "link": "https://www.jpost.com/middle-east/iran-news/article-920075",
+   "published": "2027-01-02T00:41:37+00:00"
   },
   {
-   "outlet": "The Moscow Times",
-   "headline": "Russia and Ukraine Accuse Each Other of Violating New Year’s Ceasefire as Prisoner Swap Concludes",
-   "summary": "Ukrainian officials in the northeastern city of Kharkiv said a child was killed in a Russian drone strike on a vehicle.",
-   "link": "https://www.themoscowtimes.com/2026/12/31/russia-and-ukraine-accuse-each-other-of-violating-new-years-ceasefire-as-a812647",
-   "published": "2026-12-31T10:22:14+00:00"
+   "outlet": "The Jerusalem Post",
+   "headline": "Eisenkot confirms joint US-Israeli operation targeting Iran’s nuclear, military capabilities",
+   "summary": "Eisenkot said the operation, dubbed Operation True Alliance, came after he and US President Donald Trump concluded that diplomatic efforts to reach peace with Tehran had been “full",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-920076",
+   "published": "2027-01-02T00:56:54+00:00"
   },
   {
-   "outlet": "The Moscow Times",
-   "headline": "In New Year’s Address, Putin Thanks Russians for ‘Nationwide Support’ of War",
-   "summary": "The president offered special thanks to Russian soldiers fighting at the front, calling them the “true sons and daughters of the Fatherland.”",
-   "link": "https://www.themoscowtimes.com/2026/12/31/in-new-years-address-putin-thanks-russians-for-nationwide-support-of-war-a812649",
-   "published": "2026-12-31T13:04:20+00:00"
+   "outlet": "The Jerusalem Post",
+   "headline": "US drops ‘Mother of All Bombs’ on Iran for first time in war, US official tells CNN",
+   "summary": "The nearly 10-ton bomb explodes above ground. Its reported use could send a message to Tehran about how freely US aircraft can operate over Iran.",
+   "link": "https://www.jpost.com/middle-east/article-920077",
+   "published": "2027-01-02T01:29:04+00:00"
   }
  ]
 }
